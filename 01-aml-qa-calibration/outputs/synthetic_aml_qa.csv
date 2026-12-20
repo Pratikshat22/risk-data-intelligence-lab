@@ -1,0 +1,2401 @@
+case_id,reviewer,vendor,true_error,observed_error,qa_agree,severity,rework_hours
+AML00000,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00001,R19,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00002,R16,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00003,R11,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00004,R11,Vendor A,No error,Weak source of funds,False,0,0.0
+AML00005,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00006,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00007,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00008,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00009,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00010,R13,In-house,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML00011,R24,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00012,R18,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00013,R19,Vendor A,No error,No error,True,0,0.2
+AML00014,R18,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00015,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00016,R13,Vendor A,Sanctions name variant,No error,False,5,2.25
+AML00017,R04,Vendor B,Weak source of funds,Late escalation,False,4,1.8
+AML00018,R21,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00019,R11,Vendor A,No error,No error,True,0,0.2
+AML00020,R13,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00021,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00022,R05,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00023,R23,Vendor B,No error,No error,True,0,0.2
+AML00024,R19,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00025,R16,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00026,R10,Vendor B,No error,No error,True,0,0.2
+AML00027,R20,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00028,R14,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00029,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00030,R11,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00031,R06,Vendor B,No error,No error,True,0,0.2
+AML00032,R03,Vendor A,Wrong risk rating,Late escalation,False,4,1.8
+AML00033,R14,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00034,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00035,R02,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00036,R21,Vendor A,No error,No error,True,0,0.2
+AML00037,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00038,R07,Vendor A,No error,No error,True,0,0.2
+AML00039,R16,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00040,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00041,R19,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00042,R17,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML00043,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00044,R02,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00045,R24,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00046,R11,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00047,R22,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00048,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00049,R19,In-house,No error,No error,True,0,0.2
+AML00050,R19,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00051,R05,Vendor A,Weak source of funds,Missed adverse media,False,4,1.8
+AML00052,R09,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00053,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00054,R12,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00055,R02,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00056,R14,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00057,R04,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00058,R18,Vendor B,No error,No error,True,0,0.2
+AML00059,R17,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00060,R23,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00061,R18,Vendor B,No error,No error,True,0,0.2
+AML00062,R09,Vendor A,No error,No error,True,0,0.2
+AML00063,R24,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00064,R10,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00065,R08,In-house,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML00066,R22,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00067,R09,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00068,R02,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00069,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00070,R20,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00071,R05,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00072,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00073,R04,Vendor B,Sanctions name variant,Weak source of funds,False,5,2.25
+AML00074,R17,Vendor A,No error,No error,True,0,0.2
+AML00075,R12,Vendor A,No error,Late escalation,False,0,0.0
+AML00076,R08,Vendor A,Sanctions name variant,Missed adverse media,False,5,2.25
+AML00077,R06,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00078,R14,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00079,R17,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00080,R23,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00081,R11,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00082,R04,Vendor B,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML00083,R20,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00084,R16,In-house,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML00085,R17,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00086,R03,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00087,R08,Vendor A,No error,No error,True,0,0.2
+AML00088,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00089,R20,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00090,R11,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00091,R20,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00092,R21,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00093,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00094,R22,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00095,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00096,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00097,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00098,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00099,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00100,R20,Vendor A,No error,No error,True,0,0.2
+AML00101,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00102,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00103,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00104,R20,In-house,Missed adverse media,Wrong risk rating,False,5,2.25
+AML00105,R19,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00106,R19,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00107,R16,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00108,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00109,R17,In-house,Late escalation,Late escalation,True,3,0.2
+AML00110,R07,Vendor A,No error,No error,True,0,0.2
+AML00111,R19,In-house,Late escalation,Late escalation,True,3,0.2
+AML00112,R14,Vendor B,No error,No error,True,0,0.2
+AML00113,R12,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00114,R13,Vendor A,No error,No error,True,0,0.2
+AML00115,R14,Vendor B,No error,Weak source of funds,False,0,0.0
+AML00116,R01,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00117,R04,Vendor A,No error,Sanctions name variant,False,0,0.0
+AML00118,R06,Vendor B,No error,No error,True,0,0.2
+AML00119,R03,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00120,R11,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00121,R17,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00122,R16,Vendor A,No error,No error,True,0,0.2
+AML00123,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00124,R21,Vendor A,No error,No error,True,0,0.2
+AML00125,R14,In-house,No error,Late escalation,False,0,0.0
+AML00126,R02,Vendor A,No error,No error,True,0,0.2
+AML00127,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00128,R14,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00129,R16,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00130,R14,In-house,No error,Late escalation,False,0,0.0
+AML00131,R14,Vendor B,No error,No error,True,0,0.2
+AML00132,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00133,R14,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00134,R20,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00135,R08,In-house,No error,Wrong risk rating,False,0,0.0
+AML00136,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00137,R01,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00138,R09,In-house,No error,No error,True,0,0.2
+AML00139,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00140,R24,Vendor A,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML00141,R06,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00142,R07,Vendor B,No error,No error,True,0,0.2
+AML00143,R10,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00144,R24,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00145,R21,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00146,R01,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00147,R06,Vendor A,No error,No error,True,0,0.2
+AML00148,R20,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00149,R02,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00150,R21,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00151,R07,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00152,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00153,R08,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00154,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00155,R16,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00156,R04,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00157,R14,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00158,R13,Vendor B,No error,No error,True,0,0.2
+AML00159,R19,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00160,R24,Vendor B,No error,No error,True,0,0.2
+AML00161,R16,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00162,R10,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00163,R10,Vendor A,Weak source of funds,Wrong risk rating,False,4,1.8
+AML00164,R11,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00165,R20,Vendor B,No error,No error,True,0,0.2
+AML00166,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00167,R05,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00168,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00169,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00170,R03,Vendor A,No error,No error,True,0,0.2
+AML00171,R03,In-house,No error,No error,True,0,0.2
+AML00172,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00173,R18,In-house,No error,No error,True,0,0.2
+AML00174,R17,In-house,No error,No error,True,0,0.2
+AML00175,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00176,R18,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00177,R04,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00178,R22,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00179,R13,Vendor B,No error,No error,True,0,0.2
+AML00180,R23,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00181,R04,Vendor A,No error,No error,True,0,0.2
+AML00182,R12,Vendor B,No error,No error,True,0,0.2
+AML00183,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00184,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00185,R11,Vendor A,No error,No error,True,0,0.2
+AML00186,R04,Vendor B,No error,No error,True,0,0.2
+AML00187,R10,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00188,R06,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00189,R08,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00190,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00191,R16,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00192,R15,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00193,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00194,R24,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00195,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00196,R09,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00197,R03,In-house,Late escalation,Late escalation,True,3,0.2
+AML00198,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00199,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00200,R09,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00201,R22,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00202,R12,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00203,R17,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00204,R11,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00205,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00206,R19,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00207,R24,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00208,R07,In-house,No error,No error,True,0,0.2
+AML00209,R19,Vendor B,No error,No error,True,0,0.2
+AML00210,R07,In-house,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML00211,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00212,R19,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00213,R11,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00214,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00215,R07,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00216,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00217,R03,Vendor B,Weak source of funds,No error,False,4,1.8
+AML00218,R11,In-house,Wrong risk rating,No error,False,4,1.8
+AML00219,R22,In-house,No error,No error,True,0,0.2
+AML00220,R04,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00221,R11,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00222,R17,Vendor B,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML00223,R05,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00224,R18,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00225,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00226,R20,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00227,R14,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00228,R14,In-house,No error,No error,True,0,0.2
+AML00229,R05,Vendor B,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML00230,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00231,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00232,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00233,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00234,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00235,R18,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00236,R16,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00237,R11,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00238,R08,In-house,No error,No error,True,0,0.2
+AML00239,R16,In-house,Weak source of funds,Missed adverse media,False,4,1.8
+AML00240,R04,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00241,R15,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00242,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00243,R16,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00244,R16,Vendor A,No error,Weak source of funds,False,0,0.0
+AML00245,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00246,R19,In-house,Late escalation,Late escalation,True,3,0.2
+AML00247,R10,Vendor B,Late escalation,Weak source of funds,False,3,1.35
+AML00248,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00249,R01,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00250,R05,In-house,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00251,R12,Vendor B,Weak source of funds,No error,False,4,1.8
+AML00252,R05,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00253,R08,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00254,R16,Vendor A,Wrong risk rating,No error,False,4,1.8
+AML00255,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00256,R17,Vendor A,No error,No error,True,0,0.2
+AML00257,R03,Vendor B,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00258,R05,In-house,Late escalation,Late escalation,True,3,0.2
+AML00259,R15,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00260,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00261,R05,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00262,R08,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00263,R23,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00264,R24,Vendor B,No error,No error,True,0,0.2
+AML00265,R14,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00266,R11,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00267,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00268,R15,Vendor B,Wrong risk rating,Weak source of funds,False,4,1.8
+AML00269,R15,Vendor A,Incomplete KYC docs,No error,False,3,1.35
+AML00270,R08,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00271,R01,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00272,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00273,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00274,R11,Vendor B,No error,No error,True,0,0.2
+AML00275,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00276,R12,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00277,R19,In-house,No error,No error,True,0,0.2
+AML00278,R02,Vendor B,Missed adverse media,Weak source of funds,False,5,2.25
+AML00279,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00280,R07,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00281,R12,Vendor A,No error,No error,True,0,0.2
+AML00282,R17,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00283,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00284,R11,Vendor B,No error,No error,True,0,0.2
+AML00285,R23,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00286,R04,In-house,No error,Wrong risk rating,False,0,0.0
+AML00287,R14,Vendor B,No error,No error,True,0,0.2
+AML00288,R14,In-house,No error,No error,True,0,0.2
+AML00289,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00290,R20,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00291,R07,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00292,R23,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00293,R08,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00294,R14,Vendor B,No error,No error,True,0,0.2
+AML00295,R13,Vendor B,Wrong risk rating,No error,False,4,1.8
+AML00296,R21,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00297,R11,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00298,R07,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00299,R01,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00300,R09,Vendor B,Weak source of funds,No error,False,4,1.8
+AML00301,R20,In-house,No error,No error,True,0,0.2
+AML00302,R01,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00303,R22,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00304,R14,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00305,R04,Vendor B,Wrong risk rating,Missed adverse media,False,4,1.8
+AML00306,R08,Vendor B,No error,No error,True,0,0.2
+AML00307,R14,Vendor B,No error,No error,True,0,0.2
+AML00308,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00309,R03,Vendor B,No error,No error,True,0,0.2
+AML00310,R16,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00311,R17,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00312,R03,Vendor B,No error,No error,True,0,0.2
+AML00313,R07,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00314,R06,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00315,R16,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00316,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00317,R18,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00318,R23,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00319,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00320,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00321,R03,Vendor B,No error,No error,True,0,0.2
+AML00322,R15,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00323,R22,In-house,No error,No error,True,0,0.2
+AML00324,R24,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00325,R06,Vendor A,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00326,R06,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00327,R01,Vendor B,No error,No error,True,0,0.2
+AML00328,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00329,R14,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML00330,R14,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00331,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00332,R08,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00333,R20,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00334,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00335,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00336,R24,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00337,R08,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00338,R05,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00339,R23,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00340,R16,In-house,Missed adverse media,Sanctions name variant,False,5,2.25
+AML00341,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00342,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00343,R13,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00344,R22,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00345,R07,Vendor A,No error,No error,True,0,0.2
+AML00346,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00347,R23,In-house,Missed adverse media,Weak source of funds,False,5,2.25
+AML00348,R05,Vendor A,No error,No error,True,0,0.2
+AML00349,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00350,R13,Vendor A,Incomplete KYC docs,No error,False,3,1.35
+AML00351,R02,Vendor B,No error,No error,True,0,0.2
+AML00352,R08,Vendor A,No error,No error,True,0,0.2
+AML00353,R11,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00354,R24,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00355,R24,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00356,R04,In-house,No error,Weak source of funds,False,0,0.0
+AML00357,R22,Vendor B,No error,No error,True,0,0.2
+AML00358,R03,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00359,R18,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00360,R21,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00361,R22,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00362,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00363,R22,In-house,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML00364,R03,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00365,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00366,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00367,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00368,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00369,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00370,R09,Vendor B,No error,No error,True,0,0.2
+AML00371,R16,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00372,R10,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00373,R09,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00374,R22,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00375,R03,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00376,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00377,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00378,R10,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00379,R07,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00380,R01,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00381,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00382,R23,Vendor B,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML00383,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00384,R01,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00385,R03,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00386,R02,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00387,R20,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00388,R22,Vendor A,No error,No error,True,0,0.2
+AML00389,R04,Vendor A,No error,No error,True,0,0.2
+AML00390,R18,Vendor A,No error,No error,True,0,0.2
+AML00391,R05,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00392,R09,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00393,R15,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00394,R18,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00395,R21,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00396,R02,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00397,R05,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00398,R07,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00399,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00400,R24,In-house,Late escalation,Late escalation,True,3,0.2
+AML00401,R19,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00402,R08,Vendor B,No error,No error,True,0,0.2
+AML00403,R24,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00404,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00405,R13,Vendor A,Weak source of funds,Late escalation,False,4,1.8
+AML00406,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00407,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00408,R23,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00409,R01,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00410,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00411,R06,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00412,R07,In-house,No error,No error,True,0,0.2
+AML00413,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00414,R01,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00415,R17,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00416,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00417,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00418,R08,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00419,R13,Vendor A,Late escalation,Wrong risk rating,False,3,1.35
+AML00420,R23,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00421,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00422,R19,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00423,R14,Vendor A,No error,No error,True,0,0.2
+AML00424,R11,Vendor A,No error,No error,True,0,0.2
+AML00425,R05,Vendor B,No error,No error,True,0,0.2
+AML00426,R21,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00427,R20,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00428,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00429,R18,Vendor B,No error,No error,True,0,0.2
+AML00430,R03,Vendor B,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00431,R18,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00432,R20,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00433,R04,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00434,R11,In-house,Missed adverse media,No error,False,5,2.25
+AML00435,R03,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00436,R14,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00437,R23,In-house,No error,Wrong risk rating,False,0,0.0
+AML00438,R02,Vendor A,Sanctions name variant,Weak source of funds,False,5,2.25
+AML00439,R10,Vendor B,No error,No error,True,0,0.2
+AML00440,R24,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00441,R08,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00442,R04,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00443,R12,Vendor A,No error,No error,True,0,0.2
+AML00444,R13,Vendor A,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML00445,R16,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00446,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00447,R23,In-house,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00448,R13,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00449,R07,In-house,Late escalation,Weak source of funds,False,3,1.35
+AML00450,R24,Vendor A,No error,No error,True,0,0.2
+AML00451,R23,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00452,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00453,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00454,R15,In-house,No error,No error,True,0,0.2
+AML00455,R14,Vendor B,No error,No error,True,0,0.2
+AML00456,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00457,R16,In-house,No error,No error,True,0,0.2
+AML00458,R21,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00459,R03,Vendor A,No error,No error,True,0,0.2
+AML00460,R18,Vendor A,No error,No error,True,0,0.2
+AML00461,R04,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00462,R18,In-house,Weak source of funds,Missed adverse media,False,4,1.8
+AML00463,R11,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00464,R01,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00465,R24,In-house,No error,No error,True,0,0.2
+AML00466,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00467,R15,Vendor A,Wrong risk rating,Weak source of funds,False,4,1.8
+AML00468,R05,Vendor A,No error,No error,True,0,0.2
+AML00469,R23,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00470,R18,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00471,R20,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00472,R11,In-house,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00473,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00474,R16,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00475,R19,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00476,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00477,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00478,R16,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00479,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00480,R07,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00481,R20,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00482,R07,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00483,R20,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00484,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00485,R06,Vendor A,No error,No error,True,0,0.2
+AML00486,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00487,R13,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00488,R19,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00489,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00490,R23,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00491,R21,In-house,Late escalation,Late escalation,True,3,0.2
+AML00492,R19,Vendor A,No error,No error,True,0,0.2
+AML00493,R15,Vendor B,Weak source of funds,No error,False,4,1.8
+AML00494,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00495,R10,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00496,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00497,R09,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00498,R23,In-house,Wrong risk rating,Missed adverse media,False,4,1.8
+AML00499,R11,Vendor B,No error,No error,True,0,0.2
+AML00500,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00501,R16,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00502,R24,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00503,R21,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00504,R07,Vendor B,No error,No error,True,0,0.2
+AML00505,R11,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00506,R13,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00507,R06,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00508,R07,In-house,No error,No error,True,0,0.2
+AML00509,R06,Vendor A,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00510,R24,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00511,R18,Vendor A,No error,No error,True,0,0.2
+AML00512,R21,In-house,Late escalation,Late escalation,True,3,0.2
+AML00513,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00514,R24,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00515,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00516,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00517,R02,Vendor B,No error,Wrong risk rating,False,0,0.0
+AML00518,R12,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00519,R15,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00520,R09,Vendor A,No error,No error,True,0,0.2
+AML00521,R04,Vendor A,No error,No error,True,0,0.2
+AML00522,R05,Vendor B,No error,No error,True,0,0.2
+AML00523,R20,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00524,R08,Vendor B,No error,No error,True,0,0.2
+AML00525,R08,Vendor A,Weak source of funds,Late escalation,False,4,1.8
+AML00526,R23,Vendor A,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00527,R04,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00528,R22,Vendor A,No error,No error,True,0,0.2
+AML00529,R23,Vendor A,No error,No error,True,0,0.2
+AML00530,R15,In-house,Late escalation,Incomplete KYC docs,False,3,1.35
+AML00531,R04,Vendor A,Wrong risk rating,Late escalation,False,4,1.8
+AML00532,R04,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00533,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00534,R14,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00535,R04,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00536,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00537,R03,Vendor A,No error,No error,True,0,0.2
+AML00538,R13,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00539,R01,In-house,No error,No error,True,0,0.2
+AML00540,R18,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00541,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00542,R05,Vendor A,Missed adverse media,Sanctions name variant,False,5,2.25
+AML00543,R05,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00544,R20,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00545,R02,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00546,R11,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00547,R15,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00548,R13,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00549,R17,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00550,R20,Vendor B,Weak source of funds,Late escalation,False,4,1.8
+AML00551,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00552,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00553,R08,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00554,R24,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00555,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00556,R18,Vendor A,No error,No error,True,0,0.2
+AML00557,R22,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00558,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00559,R21,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00560,R13,Vendor A,Incomplete KYC docs,No error,False,3,1.35
+AML00561,R02,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00562,R12,Vendor A,No error,No error,True,0,0.2
+AML00563,R05,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00564,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00565,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00566,R06,In-house,Missed adverse media,Wrong risk rating,False,5,2.25
+AML00567,R06,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00568,R16,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00569,R14,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00570,R23,Vendor B,No error,No error,True,0,0.2
+AML00571,R10,In-house,Late escalation,Late escalation,True,3,0.2
+AML00572,R07,Vendor B,No error,No error,True,0,0.2
+AML00573,R02,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00574,R01,Vendor B,No error,No error,True,0,0.2
+AML00575,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00576,R23,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00577,R13,Vendor B,No error,No error,True,0,0.2
+AML00578,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00579,R03,Vendor B,No error,No error,True,0,0.2
+AML00580,R03,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00581,R21,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00582,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00583,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00584,R10,Vendor A,No error,Weak source of funds,False,0,0.0
+AML00585,R23,In-house,No error,No error,True,0,0.2
+AML00586,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00587,R03,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00588,R21,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00589,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00590,R20,In-house,Missed adverse media,Incomplete KYC docs,False,5,2.25
+AML00591,R22,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00592,R06,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00593,R24,Vendor B,No error,No error,True,0,0.2
+AML00594,R08,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00595,R20,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00596,R14,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00597,R19,Vendor A,No error,No error,True,0,0.2
+AML00598,R16,Vendor B,Weak source of funds,Late escalation,False,4,1.8
+AML00599,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00600,R15,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00601,R19,Vendor B,No error,No error,True,0,0.2
+AML00602,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00603,R04,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00604,R20,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00605,R13,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00606,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00607,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00608,R24,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00609,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00610,R21,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00611,R12,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00612,R19,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00613,R10,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00614,R17,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00615,R16,Vendor B,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML00616,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00617,R07,Vendor B,Missed adverse media,Weak source of funds,False,5,2.25
+AML00618,R02,Vendor B,No error,Sanctions name variant,False,0,0.0
+AML00619,R04,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00620,R11,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00621,R12,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00622,R04,Vendor B,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML00623,R11,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00624,R15,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00625,R06,Vendor A,No error,No error,True,0,0.2
+AML00626,R09,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00627,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00628,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00629,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00630,R18,Vendor B,No error,No error,True,0,0.2
+AML00631,R08,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00632,R11,Vendor B,Late escalation,Missed adverse media,False,3,1.35
+AML00633,R10,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00634,R05,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00635,R17,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00636,R06,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00637,R08,Vendor B,No error,No error,True,0,0.2
+AML00638,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00639,R23,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00640,R17,Vendor A,No error,Missed adverse media,False,0,0.0
+AML00641,R22,Vendor B,No error,No error,True,0,0.2
+AML00642,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00643,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00644,R19,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00645,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00646,R12,Vendor A,No error,No error,True,0,0.2
+AML00647,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00648,R24,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00649,R21,In-house,No error,No error,True,0,0.2
+AML00650,R12,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00651,R16,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00652,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00653,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00654,R14,In-house,No error,No error,True,0,0.2
+AML00655,R13,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00656,R19,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00657,R16,Vendor A,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML00658,R02,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML00659,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00660,R05,Vendor B,No error,Weak source of funds,False,0,0.0
+AML00661,R18,In-house,No error,No error,True,0,0.2
+AML00662,R01,In-house,Weak source of funds,Late escalation,False,4,1.8
+AML00663,R05,Vendor B,No error,No error,True,0,0.2
+AML00664,R15,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00665,R17,In-house,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00666,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00667,R21,Vendor A,No error,No error,True,0,0.2
+AML00668,R23,Vendor B,No error,No error,True,0,0.2
+AML00669,R04,In-house,Late escalation,Late escalation,True,3,0.2
+AML00670,R23,Vendor A,No error,No error,True,0,0.2
+AML00671,R15,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00672,R16,In-house,No error,No error,True,0,0.2
+AML00673,R03,In-house,No error,No error,True,0,0.2
+AML00674,R15,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00675,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00676,R14,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00677,R03,Vendor A,No error,No error,True,0,0.2
+AML00678,R13,Vendor B,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00679,R23,Vendor B,Late escalation,Incomplete KYC docs,False,3,1.35
+AML00680,R18,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00681,R04,Vendor B,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML00682,R24,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00683,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00684,R05,Vendor A,No error,No error,True,0,0.2
+AML00685,R20,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00686,R10,Vendor A,No error,No error,True,0,0.2
+AML00687,R15,Vendor A,Weak source of funds,No error,False,4,1.8
+AML00688,R11,In-house,No error,No error,True,0,0.2
+AML00689,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00690,R24,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00691,R20,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00692,R23,Vendor B,Missed adverse media,Wrong risk rating,False,5,2.25
+AML00693,R23,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00694,R03,Vendor A,No error,No error,True,0,0.2
+AML00695,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00696,R18,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00697,R15,Vendor A,Wrong risk rating,Missed adverse media,False,4,1.8
+AML00698,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00699,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00700,R13,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00701,R15,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00702,R05,In-house,No error,No error,True,0,0.2
+AML00703,R05,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00704,R04,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00705,R14,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00706,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00707,R14,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00708,R12,In-house,No error,No error,True,0,0.2
+AML00709,R12,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00710,R17,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00711,R13,Vendor A,No error,Incomplete KYC docs,False,0,0.0
+AML00712,R18,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00713,R19,Vendor B,No error,No error,True,0,0.2
+AML00714,R23,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00715,R20,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00716,R13,Vendor B,No error,No error,True,0,0.2
+AML00717,R12,Vendor B,No error,No error,True,0,0.2
+AML00718,R06,Vendor B,No error,No error,True,0,0.2
+AML00719,R15,In-house,Sanctions name variant,No error,False,5,2.25
+AML00720,R04,Vendor B,No error,No error,True,0,0.2
+AML00721,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00722,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00723,R03,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00724,R19,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00725,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00726,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00727,R03,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00728,R12,Vendor A,No error,No error,True,0,0.2
+AML00729,R16,Vendor B,No error,Weak source of funds,False,0,0.0
+AML00730,R18,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00731,R11,Vendor B,No error,No error,True,0,0.2
+AML00732,R23,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00733,R19,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00734,R05,Vendor B,No error,No error,True,0,0.2
+AML00735,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00736,R18,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00737,R09,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00738,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00739,R22,Vendor A,No error,No error,True,0,0.2
+AML00740,R20,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00741,R19,Vendor B,Missed adverse media,Sanctions name variant,False,5,2.25
+AML00742,R16,Vendor B,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML00743,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00744,R20,In-house,Late escalation,Late escalation,True,3,0.2
+AML00745,R09,In-house,No error,No error,True,0,0.2
+AML00746,R13,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00747,R08,In-house,No error,No error,True,0,0.2
+AML00748,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00749,R04,In-house,No error,No error,True,0,0.2
+AML00750,R24,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00751,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00752,R03,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00753,R23,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00754,R14,In-house,No error,Weak source of funds,False,0,0.0
+AML00755,R11,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00756,R18,Vendor B,No error,No error,True,0,0.2
+AML00757,R10,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00758,R04,In-house,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00759,R18,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00760,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00761,R14,Vendor B,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML00762,R23,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00763,R23,Vendor A,No error,No error,True,0,0.2
+AML00764,R09,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00765,R19,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00766,R15,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00767,R12,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00768,R04,Vendor B,Weak source of funds,Late escalation,False,4,1.8
+AML00769,R10,Vendor B,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00770,R16,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00771,R24,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00772,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00773,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00774,R21,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00775,R23,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00776,R11,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00777,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00778,R07,Vendor B,No error,No error,True,0,0.2
+AML00779,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00780,R22,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00781,R16,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00782,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00783,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00784,R12,Vendor B,No error,No error,True,0,0.2
+AML00785,R15,In-house,No error,No error,True,0,0.2
+AML00786,R01,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00787,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00788,R14,In-house,Late escalation,Late escalation,True,3,0.2
+AML00789,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00790,R03,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00791,R11,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00792,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00793,R20,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00794,R11,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00795,R08,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00796,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00797,R12,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00798,R08,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00799,R11,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00800,R01,In-house,No error,No error,True,0,0.2
+AML00801,R08,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00802,R13,In-house,Missed adverse media,Sanctions name variant,False,5,2.25
+AML00803,R23,Vendor B,Weak source of funds,No error,False,4,1.8
+AML00804,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00805,R19,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00806,R14,Vendor B,No error,No error,True,0,0.2
+AML00807,R03,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00808,R10,Vendor A,No error,No error,True,0,0.2
+AML00809,R24,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00810,R02,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00811,R22,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00812,R17,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00813,R07,Vendor B,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00814,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00815,R21,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00816,R02,Vendor A,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML00817,R03,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00818,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00819,R24,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00820,R01,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00821,R16,Vendor A,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00822,R04,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00823,R16,Vendor A,Weak source of funds,Late escalation,False,4,1.8
+AML00824,R15,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00825,R03,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00826,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00827,R22,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00828,R21,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00829,R01,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00830,R06,Vendor A,Sanctions name variant,No error,False,5,2.25
+AML00831,R06,Vendor B,No error,No error,True,0,0.2
+AML00832,R11,Vendor A,No error,No error,True,0,0.2
+AML00833,R04,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00834,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00835,R19,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00836,R20,In-house,No error,No error,True,0,0.2
+AML00837,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00838,R01,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00839,R22,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00840,R07,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00841,R16,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00842,R22,Vendor B,No error,No error,True,0,0.2
+AML00843,R01,In-house,No error,No error,True,0,0.2
+AML00844,R01,In-house,Missed adverse media,Wrong risk rating,False,5,2.25
+AML00845,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00846,R04,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00847,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00848,R20,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00849,R15,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00850,R24,In-house,No error,No error,True,0,0.2
+AML00851,R20,Vendor A,No error,No error,True,0,0.2
+AML00852,R24,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00853,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00854,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00855,R21,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00856,R06,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00857,R02,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00858,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00859,R20,Vendor A,No error,No error,True,0,0.2
+AML00860,R24,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00861,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00862,R03,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00863,R19,Vendor A,No error,No error,True,0,0.2
+AML00864,R21,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00865,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00866,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00867,R21,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00868,R11,Vendor A,No error,No error,True,0,0.2
+AML00869,R01,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00870,R11,In-house,No error,No error,True,0,0.2
+AML00871,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00872,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00873,R03,In-house,Missed adverse media,Sanctions name variant,False,5,2.25
+AML00874,R17,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00875,R13,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00876,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00877,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00878,R14,Vendor A,No error,No error,True,0,0.2
+AML00879,R16,Vendor A,No error,No error,True,0,0.2
+AML00880,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00881,R21,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00882,R11,Vendor B,No error,No error,True,0,0.2
+AML00883,R04,Vendor A,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00884,R20,Vendor B,No error,No error,True,0,0.2
+AML00885,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00886,R02,Vendor A,Late escalation,Sanctions name variant,False,3,1.35
+AML00887,R05,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML00888,R01,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00889,R07,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00890,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00891,R18,In-house,No error,No error,True,0,0.2
+AML00892,R13,Vendor B,No error,Incomplete KYC docs,False,0,0.0
+AML00893,R24,Vendor A,Missed adverse media,Incomplete KYC docs,False,5,2.25
+AML00894,R18,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00895,R15,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00896,R13,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00897,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00898,R02,Vendor A,No error,No error,True,0,0.2
+AML00899,R15,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00900,R01,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00901,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00902,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00903,R22,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00904,R12,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00905,R18,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00906,R10,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00907,R05,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00908,R09,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00909,R03,Vendor A,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML00910,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00911,R05,Vendor B,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00912,R10,Vendor A,No error,No error,True,0,0.2
+AML00913,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00914,R15,Vendor A,Missed adverse media,Late escalation,False,5,2.25
+AML00915,R12,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00916,R14,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00917,R19,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00918,R07,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00919,R16,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00920,R21,Vendor A,Missed adverse media,Incomplete KYC docs,False,5,2.25
+AML00921,R14,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00922,R11,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00923,R04,Vendor A,No error,No error,True,0,0.2
+AML00924,R06,Vendor A,Late escalation,Incomplete KYC docs,False,3,1.35
+AML00925,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00926,R13,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00927,R08,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00928,R11,Vendor A,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00929,R14,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML00930,R13,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00931,R17,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00932,R07,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00933,R16,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00934,R11,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00935,R23,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00936,R04,Vendor A,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML00937,R04,In-house,No error,No error,True,0,0.2
+AML00938,R12,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00939,R13,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00940,R17,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00941,R10,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00942,R22,In-house,No error,No error,True,0,0.2
+AML00943,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00944,R04,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00945,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00946,R24,Vendor A,No error,No error,True,0,0.2
+AML00947,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00948,R23,In-house,Late escalation,Late escalation,True,3,0.2
+AML00949,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00950,R03,Vendor B,Missed adverse media,No error,False,5,2.25
+AML00951,R08,Vendor A,Wrong risk rating,Weak source of funds,False,4,1.8
+AML00952,R15,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00953,R11,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00954,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00955,R15,In-house,Late escalation,Sanctions name variant,False,3,1.35
+AML00956,R10,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00957,R16,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00958,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00959,R10,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML00960,R04,Vendor B,No error,No error,True,0,0.2
+AML00961,R10,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00962,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00963,R06,Vendor B,No error,No error,True,0,0.2
+AML00964,R23,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML00965,R15,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00966,R15,In-house,Late escalation,Late escalation,True,3,0.2
+AML00967,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML00968,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00969,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00970,R08,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00971,R11,Vendor A,No error,No error,True,0,0.2
+AML00972,R12,Vendor B,Weak source of funds,Sanctions name variant,False,4,1.8
+AML00973,R12,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00974,R04,Vendor A,No error,No error,True,0,0.2
+AML00975,R06,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00976,R03,Vendor B,No error,No error,True,0,0.2
+AML00977,R14,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00978,R09,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00979,R14,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML00980,R15,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00981,R17,In-house,No error,Sanctions name variant,False,0,0.0
+AML00982,R14,In-house,No error,No error,True,0,0.2
+AML00983,R16,Vendor A,No error,Late escalation,False,0,0.0
+AML00984,R15,Vendor B,Wrong risk rating,Late escalation,False,4,1.8
+AML00985,R16,Vendor A,Late escalation,No error,False,3,1.35
+AML00986,R15,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00987,R08,Vendor B,No error,No error,True,0,0.2
+AML00988,R06,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML00989,R19,In-house,No error,No error,True,0,0.2
+AML00990,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00991,R14,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00992,R05,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML00993,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML00994,R13,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00995,R16,In-house,No error,No error,True,0,0.2
+AML00996,R13,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML00997,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML00998,R24,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML00999,R13,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01000,R20,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01001,R18,In-house,No error,No error,True,0,0.2
+AML01002,R14,In-house,No error,No error,True,0,0.2
+AML01003,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01004,R04,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01005,R23,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01006,R21,Vendor B,No error,No error,True,0,0.2
+AML01007,R13,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01008,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01009,R13,Vendor A,No error,No error,True,0,0.2
+AML01010,R07,In-house,No error,No error,True,0,0.2
+AML01011,R20,Vendor B,Sanctions name variant,Wrong risk rating,False,5,2.25
+AML01012,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01013,R08,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01014,R13,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01015,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01016,R10,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01017,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01018,R01,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01019,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01020,R02,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01021,R02,Vendor B,No error,No error,True,0,0.2
+AML01022,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01023,R21,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML01024,R20,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01025,R02,Vendor A,Wrong risk rating,No error,False,4,1.8
+AML01026,R02,Vendor B,No error,No error,True,0,0.2
+AML01027,R07,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01028,R14,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01029,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01030,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01031,R05,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01032,R18,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01033,R08,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01034,R02,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01035,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01036,R22,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01037,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01038,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01039,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01040,R17,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01041,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01042,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01043,R09,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01044,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01045,R04,Vendor A,No error,No error,True,0,0.2
+AML01046,R06,Vendor A,No error,No error,True,0,0.2
+AML01047,R15,Vendor B,Weak source of funds,Sanctions name variant,False,4,1.8
+AML01048,R17,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01049,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01050,R13,Vendor B,No error,Late escalation,False,0,0.0
+AML01051,R09,In-house,No error,Late escalation,False,0,0.0
+AML01052,R13,Vendor A,Missed adverse media,Wrong risk rating,False,5,2.25
+AML01053,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01054,R02,In-house,Incomplete KYC docs,No error,False,3,1.35
+AML01055,R24,Vendor B,No error,No error,True,0,0.2
+AML01056,R11,In-house,No error,No error,True,0,0.2
+AML01057,R19,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01058,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01059,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01060,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01061,R17,In-house,No error,No error,True,0,0.2
+AML01062,R04,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01063,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01064,R19,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01065,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01066,R23,In-house,No error,No error,True,0,0.2
+AML01067,R16,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01068,R09,Vendor B,No error,No error,True,0,0.2
+AML01069,R01,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01070,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01071,R06,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01072,R19,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01073,R13,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01074,R12,In-house,Wrong risk rating,No error,False,4,1.8
+AML01075,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01076,R18,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01077,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01078,R11,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01079,R21,Vendor B,No error,No error,True,0,0.2
+AML01080,R23,Vendor B,No error,No error,True,0,0.2
+AML01081,R24,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01082,R23,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01083,R14,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01084,R05,Vendor A,No error,No error,True,0,0.2
+AML01085,R21,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01086,R20,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01087,R24,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01088,R16,Vendor A,No error,No error,True,0,0.2
+AML01089,R04,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01090,R13,In-house,Incomplete KYC docs,No error,False,3,1.35
+AML01091,R11,Vendor B,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01092,R21,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01093,R10,Vendor A,No error,No error,True,0,0.2
+AML01094,R08,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01095,R02,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01096,R21,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01097,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01098,R01,Vendor A,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML01099,R11,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01100,R12,In-house,No error,No error,True,0,0.2
+AML01101,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01102,R23,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01103,R04,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01104,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01105,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01106,R06,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01107,R22,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01108,R23,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01109,R02,In-house,Sanctions name variant,No error,False,5,2.25
+AML01110,R16,In-house,No error,No error,True,0,0.2
+AML01111,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01112,R05,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01113,R08,Vendor A,No error,No error,True,0,0.2
+AML01114,R05,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01115,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01116,R24,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01117,R15,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01118,R18,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01119,R12,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01120,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01121,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01122,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01123,R06,Vendor A,Wrong risk rating,Missed adverse media,False,4,1.8
+AML01124,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01125,R21,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01126,R21,Vendor A,No error,No error,True,0,0.2
+AML01127,R16,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01128,R14,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01129,R16,Vendor B,Incomplete KYC docs,No error,False,3,1.35
+AML01130,R10,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01131,R17,Vendor A,No error,No error,True,0,0.2
+AML01132,R20,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01133,R19,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01134,R15,Vendor B,No error,No error,True,0,0.2
+AML01135,R02,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01136,R18,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01137,R09,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01138,R18,Vendor B,Missed adverse media,Sanctions name variant,False,5,2.25
+AML01139,R13,Vendor A,Wrong risk rating,Missed adverse media,False,4,1.8
+AML01140,R22,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01141,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01142,R23,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01143,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01144,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01145,R12,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01146,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01147,R19,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01148,R17,Vendor A,No error,No error,True,0,0.2
+AML01149,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01150,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01151,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01152,R11,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01153,R22,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01154,R08,Vendor B,No error,No error,True,0,0.2
+AML01155,R15,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01156,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01157,R21,Vendor B,No error,No error,True,0,0.2
+AML01158,R10,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01159,R09,Vendor A,No error,No error,True,0,0.2
+AML01160,R14,In-house,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML01161,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01162,R21,Vendor B,No error,No error,True,0,0.2
+AML01163,R13,In-house,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML01164,R13,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01165,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01166,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01167,R10,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01168,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01169,R23,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01170,R16,Vendor B,Wrong risk rating,Missed adverse media,False,4,1.8
+AML01171,R16,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01172,R10,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01173,R05,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01174,R01,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01175,R09,Vendor A,Missed adverse media,Weak source of funds,False,5,2.25
+AML01176,R08,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01177,R05,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01178,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01179,R01,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01180,R15,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01181,R23,Vendor A,No error,No error,True,0,0.2
+AML01182,R17,Vendor A,No error,No error,True,0,0.2
+AML01183,R11,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01184,R11,Vendor A,No error,No error,True,0,0.2
+AML01185,R08,In-house,No error,Wrong risk rating,False,0,0.0
+AML01186,R04,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01187,R15,Vendor A,Late escalation,Wrong risk rating,False,3,1.35
+AML01188,R14,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01189,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01190,R10,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01191,R07,In-house,Missed adverse media,No error,False,5,2.25
+AML01192,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01193,R17,Vendor A,No error,No error,True,0,0.2
+AML01194,R13,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01195,R16,In-house,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01196,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01197,R24,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01198,R20,Vendor A,No error,No error,True,0,0.2
+AML01199,R15,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01200,R22,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01201,R12,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01202,R24,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01203,R19,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01204,R16,In-house,No error,Missed adverse media,False,0,0.0
+AML01205,R22,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01206,R13,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01207,R18,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01208,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01209,R24,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01210,R15,Vendor B,Incomplete KYC docs,No error,False,3,1.35
+AML01211,R19,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01212,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01213,R21,Vendor B,No error,Sanctions name variant,False,0,0.0
+AML01214,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01215,R03,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01216,R13,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01217,R18,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01218,R20,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01219,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01220,R16,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01221,R14,Vendor A,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01222,R24,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01223,R16,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01224,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01225,R24,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01226,R03,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01227,R24,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01228,R04,Vendor B,No error,Weak source of funds,False,0,0.0
+AML01229,R07,In-house,No error,No error,True,0,0.2
+AML01230,R20,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01231,R18,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01232,R24,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01233,R18,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01234,R16,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01235,R09,In-house,No error,No error,True,0,0.2
+AML01236,R01,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01237,R03,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01238,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01239,R01,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01240,R13,In-house,No error,No error,True,0,0.2
+AML01241,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01242,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01243,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01244,R22,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01245,R24,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01246,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01247,R12,Vendor B,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML01248,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01249,R24,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01250,R06,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01251,R10,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01252,R02,Vendor B,No error,Late escalation,False,0,0.0
+AML01253,R20,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01254,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01255,R03,Vendor B,No error,No error,True,0,0.2
+AML01256,R06,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01257,R14,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01258,R13,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01259,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01260,R07,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01261,R23,Vendor B,No error,Sanctions name variant,False,0,0.0
+AML01262,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01263,R20,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01264,R06,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01265,R01,Vendor B,Missed adverse media,Sanctions name variant,False,5,2.25
+AML01266,R02,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01267,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01268,R23,Vendor B,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML01269,R02,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01270,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01271,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01272,R23,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01273,R17,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01274,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01275,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01276,R16,Vendor A,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01277,R19,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01278,R01,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01279,R21,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01280,R18,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01281,R18,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01282,R10,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01283,R20,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01284,R10,In-house,No error,No error,True,0,0.2
+AML01285,R02,Vendor A,No error,No error,True,0,0.2
+AML01286,R22,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01287,R06,In-house,Wrong risk rating,Late escalation,False,4,1.8
+AML01288,R03,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01289,R15,Vendor B,No error,No error,True,0,0.2
+AML01290,R06,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01291,R21,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01292,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01293,R01,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01294,R23,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01295,R13,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01296,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01297,R17,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01298,R13,In-house,No error,Wrong risk rating,False,0,0.0
+AML01299,R01,Vendor B,No error,No error,True,0,0.2
+AML01300,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01301,R10,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01302,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01303,R22,In-house,No error,No error,True,0,0.2
+AML01304,R15,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01305,R17,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01306,R07,In-house,No error,Incomplete KYC docs,False,0,0.0
+AML01307,R06,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01308,R10,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01309,R21,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01310,R13,Vendor B,Missed adverse media,Wrong risk rating,False,5,2.25
+AML01311,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01312,R19,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01313,R21,Vendor A,No error,No error,True,0,0.2
+AML01314,R22,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01315,R08,In-house,No error,No error,True,0,0.2
+AML01316,R18,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01317,R15,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01318,R11,Vendor B,No error,Wrong risk rating,False,0,0.0
+AML01319,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01320,R03,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01321,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01322,R14,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01323,R22,Vendor B,No error,No error,True,0,0.2
+AML01324,R21,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01325,R05,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01326,R17,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01327,R03,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01328,R17,In-house,Late escalation,Late escalation,True,3,0.2
+AML01329,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01330,R11,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01331,R18,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01332,R11,Vendor B,No error,No error,True,0,0.2
+AML01333,R20,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01334,R13,In-house,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML01335,R24,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01336,R16,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01337,R08,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01338,R19,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01339,R10,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01340,R13,Vendor B,No error,No error,True,0,0.2
+AML01341,R04,Vendor B,Missed adverse media,Wrong risk rating,False,5,2.25
+AML01342,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01343,R14,Vendor A,No error,No error,True,0,0.2
+AML01344,R05,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01345,R24,Vendor A,No error,No error,True,0,0.2
+AML01346,R21,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01347,R17,Vendor A,No error,No error,True,0,0.2
+AML01348,R18,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01349,R15,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01350,R02,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01351,R10,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01352,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01353,R22,In-house,No error,No error,True,0,0.2
+AML01354,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01355,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01356,R09,Vendor A,No error,No error,True,0,0.2
+AML01357,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01358,R03,Vendor B,Sanctions name variant,Missed adverse media,False,5,2.25
+AML01359,R09,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01360,R02,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01361,R02,Vendor B,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01362,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01363,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01364,R14,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01365,R01,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01366,R08,Vendor A,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML01367,R11,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01368,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01369,R16,In-house,Wrong risk rating,No error,False,4,1.8
+AML01370,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01371,R09,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01372,R11,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01373,R11,In-house,No error,No error,True,0,0.2
+AML01374,R22,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01375,R24,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01376,R24,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01377,R19,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01378,R13,Vendor A,No error,No error,True,0,0.2
+AML01379,R13,In-house,No error,No error,True,0,0.2
+AML01380,R24,Vendor A,No error,No error,True,0,0.2
+AML01381,R07,In-house,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01382,R09,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01383,R22,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01384,R10,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01385,R06,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01386,R14,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01387,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01388,R22,Vendor B,No error,No error,True,0,0.2
+AML01389,R22,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01390,R08,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01391,R13,In-house,No error,No error,True,0,0.2
+AML01392,R24,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01393,R18,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01394,R06,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01395,R15,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01396,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01397,R16,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01398,R01,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01399,R08,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01400,R21,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01401,R06,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01402,R08,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01403,R08,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01404,R05,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01405,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01406,R09,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01407,R21,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01408,R01,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01409,R07,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML01410,R02,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01411,R14,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01412,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01413,R20,In-house,Late escalation,Late escalation,True,3,0.2
+AML01414,R15,Vendor A,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01415,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01416,R16,Vendor A,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML01417,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01418,R21,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01419,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01420,R23,In-house,No error,No error,True,0,0.2
+AML01421,R24,In-house,No error,No error,True,0,0.2
+AML01422,R15,Vendor A,No error,No error,True,0,0.2
+AML01423,R17,In-house,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML01424,R07,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01425,R20,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01426,R17,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01427,R22,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01428,R07,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01429,R19,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01430,R12,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01431,R05,Vendor B,No error,Wrong risk rating,False,0,0.0
+AML01432,R05,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01433,R14,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01434,R08,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01435,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01436,R11,Vendor B,No error,No error,True,0,0.2
+AML01437,R16,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01438,R08,In-house,No error,No error,True,0,0.2
+AML01439,R23,Vendor A,Late escalation,Sanctions name variant,False,3,1.35
+AML01440,R19,Vendor B,Weak source of funds,Missed adverse media,False,4,1.8
+AML01441,R13,In-house,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01442,R23,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01443,R11,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01444,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01445,R01,In-house,No error,Incomplete KYC docs,False,0,0.0
+AML01446,R23,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01447,R24,In-house,No error,No error,True,0,0.2
+AML01448,R18,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01449,R03,In-house,No error,No error,True,0,0.2
+AML01450,R08,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01451,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01452,R02,In-house,Incomplete KYC docs,No error,False,3,1.35
+AML01453,R06,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01454,R14,Vendor B,No error,No error,True,0,0.2
+AML01455,R02,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01456,R24,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML01457,R11,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01458,R07,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01459,R13,Vendor A,Missed adverse media,Wrong risk rating,False,5,2.25
+AML01460,R19,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01461,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01462,R02,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01463,R02,Vendor A,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01464,R21,Vendor B,No error,No error,True,0,0.2
+AML01465,R03,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01466,R16,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01467,R10,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01468,R19,Vendor B,Weak source of funds,Missed adverse media,False,4,1.8
+AML01469,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01470,R22,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01471,R17,Vendor B,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML01472,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01473,R05,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01474,R24,Vendor B,No error,No error,True,0,0.2
+AML01475,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01476,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01477,R10,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01478,R06,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01479,R10,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01480,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01481,R01,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01482,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01483,R03,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01484,R10,Vendor A,No error,No error,True,0,0.2
+AML01485,R21,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01486,R04,Vendor A,No error,No error,True,0,0.2
+AML01487,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01488,R03,Vendor A,No error,No error,True,0,0.2
+AML01489,R13,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01490,R07,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01491,R12,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01492,R01,In-house,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML01493,R08,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01494,R10,In-house,No error,No error,True,0,0.2
+AML01495,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01496,R14,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01497,R19,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01498,R12,Vendor A,No error,No error,True,0,0.2
+AML01499,R21,In-house,No error,No error,True,0,0.2
+AML01500,R13,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01501,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01502,R06,Vendor A,Missed adverse media,No error,False,5,2.25
+AML01503,R08,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01504,R15,Vendor B,No error,No error,True,0,0.2
+AML01505,R06,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01506,R22,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01507,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01508,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01509,R17,Vendor B,No error,No error,True,0,0.2
+AML01510,R09,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01511,R06,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01512,R18,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01513,R08,Vendor A,No error,No error,True,0,0.2
+AML01514,R06,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01515,R23,Vendor A,No error,Late escalation,False,0,0.0
+AML01516,R12,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01517,R02,In-house,Late escalation,Late escalation,True,3,0.2
+AML01518,R12,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01519,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01520,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01521,R18,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01522,R05,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01523,R04,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01524,R15,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01525,R02,Vendor B,Missed adverse media,Weak source of funds,False,5,2.25
+AML01526,R08,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01527,R04,Vendor A,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01528,R01,Vendor A,No error,No error,True,0,0.2
+AML01529,R23,In-house,No error,Weak source of funds,False,0,0.0
+AML01530,R03,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01531,R01,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01532,R23,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01533,R05,Vendor A,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML01534,R20,Vendor A,No error,No error,True,0,0.2
+AML01535,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01536,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01537,R03,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01538,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01539,R15,Vendor B,No error,Weak source of funds,False,0,0.0
+AML01540,R12,Vendor A,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML01541,R06,In-house,Incomplete KYC docs,No error,False,3,1.35
+AML01542,R03,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01543,R14,In-house,No error,No error,True,0,0.2
+AML01544,R06,Vendor A,Sanctions name variant,Late escalation,False,5,2.25
+AML01545,R15,In-house,No error,Missed adverse media,False,0,0.0
+AML01546,R17,Vendor A,No error,No error,True,0,0.2
+AML01547,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01548,R12,Vendor B,No error,No error,True,0,0.2
+AML01549,R01,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01550,R07,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01551,R21,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01552,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01553,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01554,R11,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01555,R04,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01556,R22,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01557,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01558,R24,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01559,R21,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01560,R07,Vendor B,No error,No error,True,0,0.2
+AML01561,R07,In-house,No error,No error,True,0,0.2
+AML01562,R06,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01563,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01564,R14,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01565,R11,In-house,Late escalation,Late escalation,True,3,0.2
+AML01566,R24,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01567,R15,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01568,R22,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01569,R24,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01570,R02,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01571,R09,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01572,R18,In-house,No error,No error,True,0,0.2
+AML01573,R20,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01574,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01575,R08,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01576,R14,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01577,R20,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01578,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01579,R15,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01580,R08,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01581,R06,Vendor A,Sanctions name variant,Weak source of funds,False,5,2.25
+AML01582,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01583,R10,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01584,R16,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01585,R08,Vendor B,No error,No error,True,0,0.2
+AML01586,R20,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01587,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01588,R21,In-house,No error,No error,True,0,0.2
+AML01589,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01590,R18,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01591,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01592,R10,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01593,R01,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01594,R17,In-house,No error,No error,True,0,0.2
+AML01595,R04,Vendor B,No error,No error,True,0,0.2
+AML01596,R16,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01597,R18,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01598,R21,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01599,R17,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01600,R08,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01601,R18,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01602,R20,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01603,R08,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01604,R03,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01605,R22,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01606,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01607,R15,Vendor B,No error,No error,True,0,0.2
+AML01608,R06,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01609,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01610,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01611,R04,In-house,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01612,R17,Vendor B,No error,No error,True,0,0.2
+AML01613,R17,Vendor A,No error,Late escalation,False,0,0.0
+AML01614,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01615,R05,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01616,R20,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01617,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01618,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01619,R24,In-house,Missed adverse media,Late escalation,False,5,2.25
+AML01620,R07,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01621,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01622,R23,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01623,R01,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01624,R14,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01625,R24,Vendor B,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML01626,R14,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01627,R15,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01628,R10,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01629,R04,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01630,R14,Vendor A,No error,Sanctions name variant,False,0,0.0
+AML01631,R22,Vendor B,No error,No error,True,0,0.2
+AML01632,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01633,R22,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01634,R10,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01635,R13,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01636,R04,Vendor B,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01637,R15,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01638,R05,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01639,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01640,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01641,R02,Vendor B,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01642,R11,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01643,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01644,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01645,R08,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01646,R09,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01647,R16,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01648,R24,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01649,R21,Vendor A,No error,No error,True,0,0.2
+AML01650,R05,Vendor A,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML01651,R01,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01652,R02,In-house,Weak source of funds,Missed adverse media,False,4,1.8
+AML01653,R15,Vendor A,No error,No error,True,0,0.2
+AML01654,R04,In-house,Late escalation,Late escalation,True,3,0.2
+AML01655,R06,In-house,No error,No error,True,0,0.2
+AML01656,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01657,R21,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01658,R21,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01659,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01660,R15,Vendor B,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML01661,R15,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01662,R05,Vendor A,Weak source of funds,No error,False,4,1.8
+AML01663,R14,Vendor A,No error,No error,True,0,0.2
+AML01664,R13,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01665,R10,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01666,R19,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01667,R17,Vendor B,No error,No error,True,0,0.2
+AML01668,R13,In-house,No error,No error,True,0,0.2
+AML01669,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01670,R19,Vendor B,No error,No error,True,0,0.2
+AML01671,R14,Vendor B,No error,Missed adverse media,False,0,0.0
+AML01672,R07,Vendor A,No error,No error,True,0,0.2
+AML01673,R19,Vendor A,No error,No error,True,0,0.2
+AML01674,R18,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01675,R24,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01676,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01677,R11,Vendor B,Late escalation,Wrong risk rating,False,3,1.35
+AML01678,R23,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01679,R13,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01680,R23,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML01681,R01,Vendor A,Sanctions name variant,Weak source of funds,False,5,2.25
+AML01682,R01,Vendor B,No error,No error,True,0,0.2
+AML01683,R20,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01684,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01685,R13,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01686,R11,Vendor A,No error,No error,True,0,0.2
+AML01687,R10,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01688,R23,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01689,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01690,R19,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01691,R22,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01692,R16,Vendor B,No error,No error,True,0,0.2
+AML01693,R10,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01694,R04,In-house,Late escalation,Late escalation,True,3,0.2
+AML01695,R17,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01696,R12,In-house,No error,No error,True,0,0.2
+AML01697,R04,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01698,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01699,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01700,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01701,R05,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01702,R17,Vendor A,Late escalation,Weak source of funds,False,3,1.35
+AML01703,R05,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01704,R23,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01705,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01706,R24,In-house,No error,No error,True,0,0.2
+AML01707,R22,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01708,R06,In-house,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01709,R06,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01710,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01711,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01712,R22,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01713,R18,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01714,R16,Vendor B,Sanctions name variant,Late escalation,False,5,2.25
+AML01715,R22,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01716,R16,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01717,R10,In-house,No error,No error,True,0,0.2
+AML01718,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01719,R13,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01720,R03,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01721,R18,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01722,R16,Vendor A,No error,No error,True,0,0.2
+AML01723,R18,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01724,R13,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01725,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01726,R23,Vendor B,Wrong risk rating,Incomplete KYC docs,False,4,1.8
+AML01727,R14,Vendor B,No error,Incomplete KYC docs,False,0,0.0
+AML01728,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01729,R03,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01730,R19,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01731,R22,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01732,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01733,R21,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01734,R21,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01735,R20,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01736,R13,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01737,R03,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01738,R01,Vendor A,No error,No error,True,0,0.2
+AML01739,R05,Vendor A,Weak source of funds,No error,False,4,1.8
+AML01740,R11,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01741,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01742,R11,In-house,No error,No error,True,0,0.2
+AML01743,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01744,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01745,R24,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01746,R24,Vendor A,Late escalation,No error,False,3,1.35
+AML01747,R10,In-house,Late escalation,Late escalation,True,3,0.2
+AML01748,R20,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01749,R18,In-house,Weak source of funds,Sanctions name variant,False,4,1.8
+AML01750,R23,Vendor A,No error,No error,True,0,0.2
+AML01751,R22,In-house,Late escalation,Sanctions name variant,False,3,1.35
+AML01752,R16,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01753,R10,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01754,R16,Vendor B,No error,No error,True,0,0.2
+AML01755,R08,Vendor A,No error,No error,True,0,0.2
+AML01756,R09,Vendor A,Wrong risk rating,Weak source of funds,False,4,1.8
+AML01757,R15,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01758,R14,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01759,R14,In-house,No error,No error,True,0,0.2
+AML01760,R10,In-house,Wrong risk rating,No error,False,4,1.8
+AML01761,R10,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01762,R01,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01763,R15,Vendor B,No error,Sanctions name variant,False,0,0.0
+AML01764,R14,Vendor A,No error,No error,True,0,0.2
+AML01765,R23,Vendor B,No error,No error,True,0,0.2
+AML01766,R13,Vendor A,Incomplete KYC docs,Sanctions name variant,False,3,1.35
+AML01767,R12,Vendor A,No error,No error,True,0,0.2
+AML01768,R02,Vendor B,No error,Missed adverse media,False,0,0.0
+AML01769,R05,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01770,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01771,R10,Vendor B,No error,No error,True,0,0.2
+AML01772,R09,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01773,R10,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01774,R19,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01775,R04,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01776,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01777,R04,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01778,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01779,R17,In-house,No error,No error,True,0,0.2
+AML01780,R02,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01781,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01782,R01,Vendor A,No error,No error,True,0,0.2
+AML01783,R23,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01784,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01785,R06,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01786,R05,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01787,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01788,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01789,R19,Vendor B,No error,Weak source of funds,False,0,0.0
+AML01790,R15,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01791,R22,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01792,R09,Vendor A,No error,No error,True,0,0.2
+AML01793,R07,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01794,R12,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01795,R05,Vendor B,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML01796,R24,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01797,R05,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01798,R12,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01799,R13,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01800,R02,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01801,R12,Vendor B,Weak source of funds,Missed adverse media,False,4,1.8
+AML01802,R11,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01803,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01804,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01805,R02,In-house,Late escalation,Late escalation,True,3,0.2
+AML01806,R01,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01807,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01808,R03,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01809,R24,In-house,No error,No error,True,0,0.2
+AML01810,R06,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01811,R16,In-house,Late escalation,Late escalation,True,3,0.2
+AML01812,R17,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01813,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01814,R22,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01815,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01816,R06,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01817,R07,Vendor A,No error,Late escalation,False,0,0.0
+AML01818,R04,Vendor A,Weak source of funds,Late escalation,False,4,1.8
+AML01819,R08,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01820,R08,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01821,R19,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01822,R08,Vendor B,No error,No error,True,0,0.2
+AML01823,R22,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01824,R19,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML01825,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01826,R03,Vendor A,No error,Late escalation,False,0,0.0
+AML01827,R24,In-house,No error,Late escalation,False,0,0.0
+AML01828,R15,Vendor B,No error,Wrong risk rating,False,0,0.0
+AML01829,R24,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01830,R09,In-house,Sanctions name variant,Weak source of funds,False,5,2.25
+AML01831,R23,Vendor A,Incomplete KYC docs,Missed adverse media,False,3,1.35
+AML01832,R15,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01833,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01834,R10,In-house,Late escalation,Late escalation,True,3,0.2
+AML01835,R04,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01836,R23,Vendor B,No error,No error,True,0,0.2
+AML01837,R08,Vendor A,Weak source of funds,No error,False,4,1.8
+AML01838,R06,Vendor A,No error,Incomplete KYC docs,False,0,0.0
+AML01839,R14,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01840,R11,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01841,R03,In-house,No error,No error,True,0,0.2
+AML01842,R20,In-house,No error,No error,True,0,0.2
+AML01843,R21,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01844,R18,Vendor B,No error,No error,True,0,0.2
+AML01845,R15,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01846,R10,Vendor B,No error,Wrong risk rating,False,0,0.0
+AML01847,R14,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01848,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01849,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01850,R02,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01851,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01852,R11,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01853,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01854,R03,Vendor B,No error,No error,True,0,0.2
+AML01855,R21,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01856,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01857,R15,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01858,R13,Vendor A,Weak source of funds,Missed adverse media,False,4,1.8
+AML01859,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01860,R18,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01861,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01862,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01863,R09,In-house,Late escalation,Sanctions name variant,False,3,1.35
+AML01864,R21,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01865,R10,Vendor B,No error,No error,True,0,0.2
+AML01866,R03,Vendor B,No error,No error,True,0,0.2
+AML01867,R19,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01868,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01869,R19,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01870,R02,Vendor A,Wrong risk rating,Late escalation,False,4,1.8
+AML01871,R05,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01872,R15,In-house,No error,No error,True,0,0.2
+AML01873,R23,Vendor B,Weak source of funds,Incomplete KYC docs,False,4,1.8
+AML01874,R10,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01875,R03,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01876,R06,Vendor A,Weak source of funds,No error,False,4,1.8
+AML01877,R22,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01878,R18,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01879,R03,Vendor A,No error,No error,True,0,0.2
+AML01880,R10,Vendor A,Missed adverse media,Incomplete KYC docs,False,5,2.25
+AML01881,R07,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01882,R05,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01883,R21,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01884,R15,In-house,No error,No error,True,0,0.2
+AML01885,R05,Vendor A,No error,No error,True,0,0.2
+AML01886,R16,Vendor A,No error,No error,True,0,0.2
+AML01887,R10,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01888,R02,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01889,R11,In-house,Late escalation,Late escalation,True,3,0.2
+AML01890,R05,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01891,R06,In-house,Wrong risk rating,Missed adverse media,False,4,1.8
+AML01892,R22,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01893,R18,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01894,R04,Vendor B,No error,No error,True,0,0.2
+AML01895,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01896,R14,Vendor A,No error,No error,True,0,0.2
+AML01897,R21,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01898,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01899,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01900,R13,In-house,Weak source of funds,Wrong risk rating,False,4,1.8
+AML01901,R13,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01902,R18,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML01903,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01904,R08,Vendor B,No error,No error,True,0,0.2
+AML01905,R06,Vendor B,Sanctions name variant,Missed adverse media,False,5,2.25
+AML01906,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01907,R04,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01908,R01,Vendor A,No error,Incomplete KYC docs,False,0,0.0
+AML01909,R23,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01910,R02,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01911,R22,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01912,R01,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01913,R19,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01914,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01915,R13,Vendor B,No error,Weak source of funds,False,0,0.0
+AML01916,R07,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01917,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01918,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01919,R13,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01920,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01921,R13,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01922,R20,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01923,R11,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01924,R09,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01925,R04,Vendor A,No error,No error,True,0,0.2
+AML01926,R09,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01927,R04,Vendor A,Weak source of funds,Missed adverse media,False,4,1.8
+AML01928,R05,Vendor B,No error,No error,True,0,0.2
+AML01929,R23,In-house,No error,No error,True,0,0.2
+AML01930,R03,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01931,R12,In-house,No error,No error,True,0,0.2
+AML01932,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01933,R23,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01934,R04,Vendor B,No error,No error,True,0,0.2
+AML01935,R04,In-house,Late escalation,Weak source of funds,False,3,1.35
+AML01936,R09,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01937,R14,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01938,R24,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01939,R05,Vendor A,Missed adverse media,Wrong risk rating,False,5,2.25
+AML01940,R04,Vendor A,No error,No error,True,0,0.2
+AML01941,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01942,R21,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01943,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01944,R10,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01945,R03,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01946,R04,Vendor B,No error,No error,True,0,0.2
+AML01947,R23,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01948,R01,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01949,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01950,R22,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01951,R15,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01952,R02,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01953,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01954,R24,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01955,R10,Vendor A,No error,No error,True,0,0.2
+AML01956,R13,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01957,R13,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01958,R16,In-house,Wrong risk rating,Weak source of funds,False,4,1.8
+AML01959,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01960,R21,In-house,No error,No error,True,0,0.2
+AML01961,R24,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01962,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01963,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01964,R20,Vendor B,No error,No error,True,0,0.2
+AML01965,R18,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML01966,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01967,R12,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01968,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML01969,R04,Vendor B,No error,No error,True,0,0.2
+AML01970,R20,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01971,R23,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01972,R17,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01973,R09,In-house,No error,No error,True,0,0.2
+AML01974,R14,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01975,R02,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML01976,R23,In-house,No error,No error,True,0,0.2
+AML01977,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01978,R02,Vendor A,No error,Late escalation,False,0,0.0
+AML01979,R20,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML01980,R16,In-house,Wrong risk rating,Weak source of funds,False,4,1.8
+AML01981,R15,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01982,R02,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML01983,R19,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01984,R16,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML01985,R20,Vendor A,No error,No error,True,0,0.2
+AML01986,R20,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01987,R06,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML01988,R06,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01989,R23,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01990,R13,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01991,R11,Vendor A,No error,No error,True,0,0.2
+AML01992,R07,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01993,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML01994,R19,Vendor B,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML01995,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML01996,R14,Vendor B,No error,No error,True,0,0.2
+AML01997,R24,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML01998,R07,Vendor A,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML01999,R07,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02000,R22,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02001,R02,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02002,R10,In-house,No error,No error,True,0,0.2
+AML02003,R11,Vendor B,No error,No error,True,0,0.2
+AML02004,R20,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02005,R04,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02006,R11,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02007,R04,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02008,R19,Vendor A,Incomplete KYC docs,No error,False,3,1.35
+AML02009,R16,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02010,R12,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02011,R10,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02012,R04,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02013,R23,Vendor B,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML02014,R16,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02015,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02016,R10,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02017,R18,Vendor A,No error,No error,True,0,0.2
+AML02018,R18,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02019,R12,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02020,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02021,R16,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02022,R16,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02023,R15,Vendor B,Wrong risk rating,Late escalation,False,4,1.8
+AML02024,R02,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02025,R12,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02026,R15,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02027,R23,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02028,R13,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02029,R09,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02030,R14,Vendor B,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML02031,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02032,R03,Vendor B,Incomplete KYC docs,Late escalation,False,3,1.35
+AML02033,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02034,R24,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02035,R21,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02036,R15,In-house,Weak source of funds,Wrong risk rating,False,4,1.8
+AML02037,R01,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02038,R24,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02039,R11,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02040,R07,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02041,R22,Vendor B,No error,No error,True,0,0.2
+AML02042,R18,In-house,No error,No error,True,0,0.2
+AML02043,R18,Vendor A,Sanctions name variant,Weak source of funds,False,5,2.25
+AML02044,R07,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02045,R24,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02046,R11,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02047,R13,In-house,Missed adverse media,Weak source of funds,False,5,2.25
+AML02048,R19,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02049,R16,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02050,R05,In-house,No error,No error,True,0,0.2
+AML02051,R08,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02052,R09,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02053,R23,Vendor B,Sanctions name variant,Missed adverse media,False,5,2.25
+AML02054,R18,Vendor A,Weak source of funds,Missed adverse media,False,4,1.8
+AML02055,R09,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02056,R18,Vendor A,No error,No error,True,0,0.2
+AML02057,R18,Vendor A,No error,No error,True,0,0.2
+AML02058,R10,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02059,R10,Vendor A,Late escalation,Weak source of funds,False,3,1.35
+AML02060,R22,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02061,R14,Vendor B,Missed adverse media,No error,False,5,2.25
+AML02062,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02063,R18,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02064,R15,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02065,R13,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02066,R18,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02067,R22,In-house,No error,No error,True,0,0.2
+AML02068,R08,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02069,R11,Vendor A,No error,No error,True,0,0.2
+AML02070,R05,In-house,Wrong risk rating,Missed adverse media,False,4,1.8
+AML02071,R16,Vendor B,No error,No error,True,0,0.2
+AML02072,R10,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02073,R09,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02074,R17,Vendor B,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML02075,R10,In-house,No error,No error,True,0,0.2
+AML02076,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02077,R11,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02078,R07,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02079,R04,Vendor A,Sanctions name variant,No error,False,5,2.25
+AML02080,R20,Vendor B,No error,Wrong risk rating,False,0,0.0
+AML02081,R03,Vendor A,Sanctions name variant,No error,False,5,2.25
+AML02082,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02083,R17,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02084,R04,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02085,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02086,R18,Vendor B,Missed adverse media,Weak source of funds,False,5,2.25
+AML02087,R16,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02088,R08,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02089,R01,Vendor B,No error,No error,True,0,0.2
+AML02090,R22,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02091,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02092,R20,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02093,R05,Vendor B,No error,No error,True,0,0.2
+AML02094,R04,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02095,R19,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02096,R23,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02097,R21,Vendor B,No error,No error,True,0,0.2
+AML02098,R19,Vendor B,No error,No error,True,0,0.2
+AML02099,R06,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02100,R22,In-house,No error,No error,True,0,0.2
+AML02101,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02102,R05,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02103,R04,In-house,Late escalation,Late escalation,True,3,0.2
+AML02104,R21,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02105,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02106,R19,Vendor A,No error,No error,True,0,0.2
+AML02107,R04,Vendor A,No error,No error,True,0,0.2
+AML02108,R07,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02109,R07,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02110,R07,In-house,Late escalation,Late escalation,True,3,0.2
+AML02111,R17,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02112,R22,Vendor B,No error,No error,True,0,0.2
+AML02113,R22,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02114,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02115,R05,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02116,R24,Vendor B,No error,No error,True,0,0.2
+AML02117,R14,Vendor A,No error,No error,True,0,0.2
+AML02118,R14,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02119,R17,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02120,R19,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02121,R23,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02122,R14,Vendor B,Missed adverse media,Sanctions name variant,False,5,2.25
+AML02123,R15,In-house,No error,Sanctions name variant,False,0,0.0
+AML02124,R18,Vendor B,No error,No error,True,0,0.2
+AML02125,R07,In-house,No error,No error,True,0,0.2
+AML02126,R08,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02127,R16,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02128,R02,Vendor B,No error,Sanctions name variant,False,0,0.0
+AML02129,R08,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02130,R18,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02131,R24,Vendor A,No error,No error,True,0,0.2
+AML02132,R13,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02133,R10,Vendor A,No error,No error,True,0,0.2
+AML02134,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02135,R17,Vendor A,No error,Incomplete KYC docs,False,0,0.0
+AML02136,R14,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02137,R01,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02138,R13,Vendor A,No error,No error,True,0,0.2
+AML02139,R10,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02140,R17,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02141,R22,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02142,R24,Vendor A,No error,No error,True,0,0.2
+AML02143,R15,Vendor A,No error,No error,True,0,0.2
+AML02144,R09,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02145,R11,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02146,R05,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02147,R23,Vendor B,No error,No error,True,0,0.2
+AML02148,R21,In-house,No error,No error,True,0,0.2
+AML02149,R21,Vendor A,No error,No error,True,0,0.2
+AML02150,R08,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02151,R08,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02152,R21,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02153,R14,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02154,R17,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02155,R12,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02156,R11,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02157,R16,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02158,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02159,R09,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02160,R20,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02161,R06,Vendor A,No error,Sanctions name variant,False,0,0.0
+AML02162,R10,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02163,R22,Vendor B,No error,No error,True,0,0.2
+AML02164,R23,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02165,R23,Vendor A,Incomplete KYC docs,No error,False,3,1.35
+AML02166,R08,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02167,R21,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02168,R23,Vendor A,Sanctions name variant,Missed adverse media,False,5,2.25
+AML02169,R24,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02170,R01,In-house,No error,Weak source of funds,False,0,0.0
+AML02171,R18,Vendor A,No error,No error,True,0,0.2
+AML02172,R24,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02173,R19,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02174,R06,Vendor B,Weak source of funds,No error,False,4,1.8
+AML02175,R19,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02176,R03,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02177,R12,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02178,R16,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02179,R11,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02180,R17,Vendor A,No error,No error,True,0,0.2
+AML02181,R06,In-house,No error,No error,True,0,0.2
+AML02182,R15,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02183,R16,Vendor B,No error,No error,True,0,0.2
+AML02184,R16,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02185,R07,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02186,R08,Vendor B,No error,No error,True,0,0.2
+AML02187,R07,In-house,No error,No error,True,0,0.2
+AML02188,R12,Vendor B,No error,No error,True,0,0.2
+AML02189,R15,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02190,R09,Vendor A,No error,No error,True,0,0.2
+AML02191,R10,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02192,R07,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02193,R06,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02194,R16,Vendor B,Late escalation,Missed adverse media,False,3,1.35
+AML02195,R20,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02196,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02197,R21,Vendor A,No error,No error,True,0,0.2
+AML02198,R14,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02199,R05,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02200,R09,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02201,R01,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02202,R01,Vendor B,Late escalation,Late escalation,True,3,0.2
+AML02203,R09,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02204,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02205,R20,In-house,Late escalation,Late escalation,True,3,0.2
+AML02206,R04,Vendor B,Late escalation,No error,False,3,1.35
+AML02207,R21,Vendor A,No error,No error,True,0,0.2
+AML02208,R06,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02209,R04,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02210,R17,Vendor B,Incomplete KYC docs,Late escalation,False,3,1.35
+AML02211,R19,Vendor A,Missed adverse media,No error,False,5,2.25
+AML02212,R15,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02213,R03,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02214,R03,Vendor A,Incomplete KYC docs,Late escalation,False,3,1.35
+AML02215,R10,Vendor A,No error,No error,True,0,0.2
+AML02216,R11,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02217,R24,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02218,R07,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02219,R05,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02220,R23,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02221,R04,Vendor A,No error,Wrong risk rating,False,0,0.0
+AML02222,R01,Vendor B,Late escalation,No error,False,3,1.35
+AML02223,R11,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02224,R10,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02225,R15,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02226,R22,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02227,R23,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02228,R07,In-house,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML02229,R24,In-house,No error,No error,True,0,0.2
+AML02230,R16,Vendor B,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML02231,R02,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02232,R23,In-house,Sanctions name variant,Wrong risk rating,False,5,2.25
+AML02233,R04,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02234,R15,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02235,R19,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02236,R06,Vendor A,No error,No error,True,0,0.2
+AML02237,R07,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02238,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02239,R22,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02240,R06,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02241,R16,Vendor A,Sanctions name variant,Wrong risk rating,False,5,2.25
+AML02242,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02243,R03,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02244,R18,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02245,R20,Vendor A,No error,No error,True,0,0.2
+AML02246,R14,Vendor B,No error,No error,True,0,0.2
+AML02247,R05,In-house,Weak source of funds,Late escalation,False,4,1.8
+AML02248,R04,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02249,R11,In-house,No error,No error,True,0,0.2
+AML02250,R13,Vendor B,No error,No error,True,0,0.2
+AML02251,R14,Vendor B,No error,No error,True,0,0.2
+AML02252,R06,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02253,R13,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02254,R08,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02255,R17,In-house,No error,Incomplete KYC docs,False,0,0.0
+AML02256,R20,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02257,R16,In-house,Incomplete KYC docs,Weak source of funds,False,3,1.35
+AML02258,R01,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02259,R24,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02260,R01,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02261,R24,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02262,R01,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02263,R13,Vendor A,Late escalation,Weak source of funds,False,3,1.35
+AML02264,R03,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02265,R03,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02266,R17,Vendor B,No error,No error,True,0,0.2
+AML02267,R18,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02268,R03,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02269,R24,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02270,R08,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02271,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02272,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02273,R12,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02274,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02275,R11,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02276,R06,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02277,R02,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02278,R09,In-house,Late escalation,Late escalation,True,3,0.2
+AML02279,R17,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02280,R19,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02281,R09,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02282,R08,In-house,No error,No error,True,0,0.2
+AML02283,R19,Vendor B,No error,No error,True,0,0.2
+AML02284,R17,Vendor B,Incomplete KYC docs,Wrong risk rating,False,3,1.35
+AML02285,R20,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02286,R22,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02287,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02288,R23,Vendor A,No error,No error,True,0,0.2
+AML02289,R10,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02290,R10,Vendor B,No error,No error,True,0,0.2
+AML02291,R08,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02292,R06,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02293,R18,Vendor B,No error,No error,True,0,0.2
+AML02294,R18,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02295,R20,In-house,Late escalation,Late escalation,True,3,0.2
+AML02296,R05,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02297,R12,In-house,No error,No error,True,0,0.2
+AML02298,R06,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02299,R22,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02300,R07,Vendor B,No error,No error,True,0,0.2
+AML02301,R04,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02302,R14,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02303,R22,Vendor B,No error,No error,True,0,0.2
+AML02304,R22,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02305,R03,Vendor B,No error,No error,True,0,0.2
+AML02306,R08,Vendor B,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML02307,R04,In-house,Wrong risk rating,Sanctions name variant,False,4,1.8
+AML02308,R08,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02309,R13,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02310,R07,In-house,No error,Sanctions name variant,False,0,0.0
+AML02311,R02,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02312,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02313,R02,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02314,R06,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02315,R01,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02316,R03,Vendor B,No error,No error,True,0,0.2
+AML02317,R11,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02318,R21,Vendor B,No error,Weak source of funds,False,0,0.0
+AML02319,R19,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02320,R03,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02321,R01,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02322,R09,Vendor A,Late escalation,Late escalation,True,3,0.2
+AML02323,R16,Vendor A,Sanctions name variant,Late escalation,False,5,2.25
+AML02324,R18,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02325,R20,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02326,R09,Vendor A,No error,No error,True,0,0.2
+AML02327,R05,Vendor A,No error,No error,True,0,0.2
+AML02328,R01,In-house,No error,Missed adverse media,False,0,0.0
+AML02329,R04,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02330,R02,Vendor A,No error,No error,True,0,0.2
+AML02331,R21,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02332,R07,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02333,R20,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02334,R14,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02335,R13,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02336,R11,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02337,R20,Vendor B,Sanctions name variant,Late escalation,False,5,2.25
+AML02338,R02,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02339,R03,Vendor A,No error,No error,True,0,0.2
+AML02340,R11,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02341,R10,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02342,R14,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02343,R18,Vendor A,No error,No error,True,0,0.2
+AML02344,R15,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02345,R07,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02346,R08,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02347,R19,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02348,R05,Vendor A,Sanctions name variant,Late escalation,False,5,2.25
+AML02349,R13,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02350,R13,In-house,Sanctions name variant,Weak source of funds,False,5,2.25
+AML02351,R19,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02352,R18,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02353,R12,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02354,R08,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02355,R09,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02356,R10,Vendor B,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02357,R06,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02358,R16,Vendor B,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02359,R06,Vendor B,Sanctions name variant,No error,False,5,2.25
+AML02360,R16,Vendor B,Missed adverse media,Missed adverse media,True,5,0.2
+AML02361,R19,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02362,R24,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02363,R03,Vendor A,Sanctions name variant,Incomplete KYC docs,False,5,2.25
+AML02364,R19,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02365,R03,In-house,Weak source of funds,Weak source of funds,True,4,0.2
+AML02366,R09,In-house,Late escalation,Weak source of funds,False,3,1.35
+AML02367,R05,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02368,R04,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02369,R05,Vendor A,No error,No error,True,0,0.2
+AML02370,R02,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02371,R20,Vendor A,Missed adverse media,Missed adverse media,True,5,0.2
+AML02372,R02,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02373,R10,Vendor B,No error,No error,True,0,0.2
+AML02374,R17,Vendor A,No error,No error,True,0,0.2
+AML02375,R24,Vendor A,Weak source of funds,Weak source of funds,True,4,0.2
+AML02376,R21,In-house,Late escalation,Late escalation,True,3,0.2
+AML02377,R04,Vendor A,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02378,R24,Vendor B,Weak source of funds,Weak source of funds,True,4,0.2
+AML02379,R16,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02380,R05,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02381,R11,In-house,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02382,R23,Vendor B,No error,No error,True,0,0.2
+AML02383,R10,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02384,R05,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02385,R22,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02386,R23,Vendor A,Missed adverse media,Incomplete KYC docs,False,5,2.25
+AML02387,R24,Vendor B,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02388,R23,In-house,No error,No error,True,0,0.2
+AML02389,R21,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02390,R11,In-house,Missed adverse media,Missed adverse media,True,5,0.2
+AML02391,R05,Vendor A,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02392,R15,In-house,No error,No error,True,0,0.2
+AML02393,R06,Vendor A,No error,No error,True,0,0.2
+AML02394,R12,Vendor A,Incomplete KYC docs,Incomplete KYC docs,True,3,0.2
+AML02395,R16,In-house,Sanctions name variant,Sanctions name variant,True,5,0.2
+AML02396,R23,In-house,Wrong risk rating,Wrong risk rating,True,4,0.2
+AML02397,R07,In-house,No error,No error,True,0,0.2
+AML02398,R07,In-house,No error,No error,True,0,0.2
+AML02399,R18,Vendor B,No error,No error,True,0,0.2

@@ -1,0 +1,1801 @@
+grant_id,employee,system,role,last_login_days,terminated,mfa,sod_conflict,stale,failure
+G00000,149,ERP,Creator,39,False,True,False,False,False
+G00001,525,Treasury,Viewer,8,False,True,False,False,False
+G00002,460,Treasury,Approver,40,False,True,False,False,False
+G00003,341,Payroll,Viewer,27,False,True,False,False,False
+G00004,338,ERP,Viewer,99,False,True,False,True,True
+G00005,572,ERP,Viewer,0,False,True,False,False,False
+G00006,147,ERP,Admin,5,False,False,True,False,True
+G00007,483,Treasury,Creator,26,False,True,False,False,False
+G00008,210,ERP,Creator,40,False,False,False,False,True
+G00009,151,Procurement,Admin,33,False,False,True,False,True
+G00010,389,Payroll,Approver,55,False,True,False,False,False
+G00011,636,CRM,Creator,12,False,True,False,False,False
+G00012,504,Cloud IAM,Viewer,22,False,True,False,False,False
+G00013,518,Treasury,Approver,26,False,True,False,False,False
+G00014,494,Procurement,Viewer,53,False,True,False,False,False
+G00015,532,ERP,Creator,112,False,True,False,True,True
+G00016,382,Payroll,Viewer,49,False,True,False,False,False
+G00017,170,Payroll,Creator,2,False,True,False,False,False
+G00018,561,ERP,Creator,24,True,True,False,False,True
+G00019,347,Payroll,Creator,36,True,True,False,False,True
+G00020,375,Payroll,Superuser,5,False,True,True,False,True
+G00021,303,Cloud IAM,Creator,9,False,True,False,False,False
+G00022,200,Payroll,Creator,37,False,False,False,False,True
+G00023,609,Procurement,Creator,26,False,False,False,False,True
+G00024,529,Cloud IAM,Viewer,81,False,True,False,False,False
+G00025,454,Procurement,Admin,68,False,True,True,False,True
+G00026,321,ERP,Creator,99,False,True,False,True,True
+G00027,552,Procurement,Creator,7,False,True,False,False,False
+G00028,399,CRM,Superuser,71,False,True,False,False,False
+G00029,343,Procurement,Creator,6,False,True,False,False,False
+G00030,347,Treasury,Creator,5,False,True,False,False,False
+G00031,224,Procurement,Superuser,15,False,True,True,False,True
+G00032,150,CRM,Creator,8,False,True,False,False,False
+G00033,405,ERP,Approver,58,False,False,False,False,True
+G00034,588,Treasury,Approver,4,False,True,False,False,False
+G00035,135,ERP,Admin,71,False,True,True,False,True
+G00036,572,Procurement,Admin,15,True,False,True,False,True
+G00037,555,Payroll,Creator,72,False,True,False,False,False
+G00038,252,Payroll,Viewer,32,False,True,False,False,False
+G00039,447,CRM,Viewer,48,False,True,False,False,False
+G00040,190,Treasury,Admin,2,False,False,True,False,True
+G00041,516,ERP,Creator,65,False,True,False,False,False
+G00042,485,Cloud IAM,Approver,19,False,True,False,False,False
+G00043,294,Procurement,Superuser,7,False,True,True,False,True
+G00044,137,Cloud IAM,Approver,18,False,True,False,False,False
+G00045,633,CRM,Viewer,23,False,True,False,False,False
+G00046,345,Treasury,Approver,13,False,True,False,False,False
+G00047,591,CRM,Viewer,33,False,True,False,False,False
+G00048,472,CRM,Creator,75,False,True,False,False,False
+G00049,528,ERP,Viewer,26,False,True,False,False,False
+G00050,517,ERP,Approver,7,False,True,False,False,False
+G00051,207,Payroll,Viewer,24,False,True,False,False,False
+G00052,300,Treasury,Creator,16,False,True,False,False,False
+G00053,356,ERP,Viewer,4,False,True,False,False,False
+G00054,373,ERP,Viewer,10,False,False,False,False,True
+G00055,124,Procurement,Superuser,21,False,False,True,False,True
+G00056,400,Treasury,Approver,39,False,True,False,False,False
+G00057,184,CRM,Approver,89,False,True,False,False,False
+G00058,508,CRM,Approver,1,False,True,False,False,False
+G00059,475,Cloud IAM,Approver,8,False,True,False,False,False
+G00060,607,Cloud IAM,Creator,12,False,True,False,False,False
+G00061,509,Payroll,Superuser,75,False,False,True,False,True
+G00062,301,Procurement,Superuser,32,False,True,True,False,True
+G00063,632,Treasury,Creator,15,False,True,False,False,False
+G00064,325,Procurement,Viewer,21,False,False,False,False,True
+G00065,279,Treasury,Viewer,33,False,True,False,False,False
+G00066,598,ERP,Superuser,12,False,True,True,False,True
+G00067,303,Cloud IAM,Approver,76,False,True,False,False,False
+G00068,141,ERP,Creator,70,False,True,False,False,False
+G00069,358,Cloud IAM,Viewer,32,False,False,False,False,True
+G00070,537,ERP,Approver,110,False,True,False,True,True
+G00071,204,Payroll,Creator,0,False,True,False,False,False
+G00072,354,CRM,Superuser,165,False,True,False,True,True
+G00073,171,Procurement,Superuser,195,False,False,True,True,True
+G00074,477,Treasury,Viewer,7,False,True,False,False,False
+G00075,361,ERP,Viewer,15,False,True,False,False,False
+G00076,281,Payroll,Approver,24,False,True,False,False,False
+G00077,224,Procurement,Approver,5,True,False,False,False,True
+G00078,410,Cloud IAM,Creator,42,False,True,False,False,False
+G00079,468,ERP,Creator,10,False,True,False,False,False
+G00080,617,Treasury,Creator,44,False,False,False,False,True
+G00081,340,Payroll,Viewer,34,False,True,False,False,False
+G00082,188,Payroll,Creator,29,False,True,False,False,False
+G00083,557,Procurement,Viewer,7,False,True,False,False,False
+G00084,446,CRM,Approver,20,False,True,False,False,False
+G00085,485,Payroll,Approver,68,False,True,False,False,False
+G00086,153,CRM,Approver,85,False,True,False,False,False
+G00087,271,Treasury,Approver,5,False,True,False,False,False
+G00088,522,ERP,Viewer,3,False,True,False,False,False
+G00089,557,Treasury,Creator,23,False,True,False,False,False
+G00090,339,Payroll,Approver,4,False,False,False,False,True
+G00091,542,Payroll,Viewer,83,False,True,False,False,False
+G00092,562,Procurement,Creator,88,False,True,False,False,False
+G00093,313,Cloud IAM,Admin,59,False,True,False,False,False
+G00094,593,ERP,Approver,20,False,True,False,False,False
+G00095,258,Procurement,Approver,5,False,True,False,False,False
+G00096,231,CRM,Viewer,1,False,True,False,False,False
+G00097,475,Procurement,Approver,52,False,True,False,False,False
+G00098,450,Cloud IAM,Admin,47,False,True,False,False,False
+G00099,176,Treasury,Admin,17,False,True,True,False,True
+G00100,558,CRM,Creator,47,False,False,False,False,True
+G00101,209,CRM,Admin,38,False,True,False,False,False
+G00102,542,Cloud IAM,Viewer,3,False,True,False,False,False
+G00103,104,Payroll,Approver,12,False,True,False,False,False
+G00104,538,Payroll,Creator,53,False,True,False,False,False
+G00105,532,Payroll,Creator,30,False,True,False,False,False
+G00106,529,Payroll,Creator,80,False,False,False,False,True
+G00107,465,ERP,Admin,21,False,False,True,False,True
+G00108,359,ERP,Viewer,112,False,True,False,True,True
+G00109,487,Procurement,Viewer,74,True,True,False,False,True
+G00110,252,ERP,Admin,85,False,True,True,False,True
+G00111,529,Procurement,Approver,44,False,True,False,False,False
+G00112,405,ERP,Viewer,4,False,True,False,False,False
+G00113,352,Cloud IAM,Creator,15,False,True,False,False,False
+G00114,378,Payroll,Approver,145,False,True,False,True,True
+G00115,412,CRM,Approver,13,False,False,False,False,True
+G00116,120,Payroll,Viewer,40,False,True,False,False,False
+G00117,176,Treasury,Viewer,100,False,True,False,True,True
+G00118,235,Treasury,Creator,91,False,True,False,True,True
+G00119,162,CRM,Superuser,70,False,True,False,False,False
+G00120,341,Treasury,Creator,75,False,False,False,False,True
+G00121,467,CRM,Approver,60,False,True,False,False,False
+G00122,459,Cloud IAM,Creator,67,False,True,False,False,False
+G00123,359,Treasury,Creator,26,False,True,False,False,False
+G00124,570,Treasury,Approver,65,False,True,False,False,False
+G00125,410,ERP,Admin,26,False,True,True,False,True
+G00126,143,Treasury,Creator,97,False,True,False,True,True
+G00127,520,ERP,Viewer,27,False,True,False,False,False
+G00128,416,Payroll,Admin,67,False,True,True,False,True
+G00129,449,Procurement,Creator,32,False,True,False,False,False
+G00130,410,ERP,Viewer,5,False,True,False,False,False
+G00131,404,Treasury,Creator,138,True,True,False,True,True
+G00132,149,Procurement,Viewer,20,False,True,False,False,False
+G00133,407,Procurement,Viewer,14,False,False,False,False,True
+G00134,537,ERP,Viewer,3,False,True,False,False,False
+G00135,267,ERP,Admin,27,False,True,True,False,True
+G00136,431,Treasury,Creator,24,False,False,False,False,True
+G00137,116,CRM,Creator,103,False,True,False,True,True
+G00138,291,Procurement,Approver,60,False,True,False,False,False
+G00139,340,Payroll,Admin,8,False,True,True,False,True
+G00140,640,ERP,Approver,22,False,True,False,False,False
+G00141,218,Payroll,Creator,40,False,True,False,False,False
+G00142,252,Procurement,Creator,117,False,True,False,True,True
+G00143,324,ERP,Approver,2,False,True,False,False,False
+G00144,645,Treasury,Viewer,19,False,False,False,False,True
+G00145,569,ERP,Superuser,10,False,True,True,False,True
+G00146,119,ERP,Approver,35,False,True,False,False,False
+G00147,228,Procurement,Superuser,33,False,True,True,False,True
+G00148,551,ERP,Admin,58,False,True,True,False,True
+G00149,132,Payroll,Superuser,30,False,True,True,False,True
+G00150,570,Procurement,Superuser,39,False,True,True,False,True
+G00151,254,CRM,Admin,35,False,True,False,False,False
+G00152,604,ERP,Viewer,6,False,True,False,False,False
+G00153,261,Treasury,Superuser,12,False,True,True,False,True
+G00154,338,Procurement,Viewer,14,False,True,False,False,False
+G00155,464,Treasury,Superuser,243,False,False,True,True,True
+G00156,169,CRM,Creator,5,False,True,False,False,False
+G00157,406,CRM,Admin,7,False,True,False,False,False
+G00158,377,CRM,Viewer,0,False,True,False,False,False
+G00159,531,Payroll,Creator,31,False,True,False,False,False
+G00160,647,Procurement,Creator,63,False,True,False,False,False
+G00161,465,Procurement,Creator,58,False,True,False,False,False
+G00162,325,ERP,Creator,35,True,True,False,False,True
+G00163,323,Cloud IAM,Approver,36,False,True,False,False,False
+G00164,329,Cloud IAM,Viewer,27,False,False,False,False,True
+G00165,547,Cloud IAM,Admin,33,False,True,False,False,False
+G00166,276,Treasury,Viewer,51,False,True,False,False,False
+G00167,191,Treasury,Viewer,208,False,False,False,True,True
+G00168,283,Procurement,Creator,104,False,True,False,True,True
+G00169,112,ERP,Creator,78,False,True,False,False,False
+G00170,158,Cloud IAM,Approver,106,False,True,False,True,True
+G00171,149,Procurement,Superuser,6,False,True,True,False,True
+G00172,524,Cloud IAM,Viewer,78,False,True,False,False,False
+G00173,497,Treasury,Creator,114,False,True,False,True,True
+G00174,483,CRM,Approver,3,False,True,False,False,False
+G00175,354,ERP,Approver,17,False,True,False,False,False
+G00176,494,Procurement,Creator,63,False,True,False,False,False
+G00177,188,Treasury,Superuser,13,False,False,True,False,True
+G00178,595,ERP,Viewer,15,False,False,False,False,True
+G00179,375,Cloud IAM,Approver,67,False,True,False,False,False
+G00180,615,CRM,Viewer,65,False,True,False,False,False
+G00181,183,CRM,Creator,5,False,True,False,False,False
+G00182,373,ERP,Viewer,21,False,True,False,False,False
+G00183,482,Cloud IAM,Approver,22,False,True,False,False,False
+G00184,372,CRM,Creator,6,False,True,False,False,False
+G00185,345,Cloud IAM,Superuser,14,False,True,False,False,False
+G00186,191,Cloud IAM,Approver,1,False,True,False,False,False
+G00187,309,Payroll,Viewer,14,False,True,False,False,False
+G00188,231,Payroll,Superuser,26,False,True,True,False,True
+G00189,265,Procurement,Approver,18,False,True,False,False,False
+G00190,476,CRM,Admin,68,False,True,False,False,False
+G00191,446,Treasury,Viewer,69,False,True,False,False,False
+G00192,433,Payroll,Approver,37,False,False,False,False,True
+G00193,298,CRM,Admin,16,False,True,False,False,False
+G00194,627,Cloud IAM,Creator,1,False,True,False,False,False
+G00195,148,ERP,Viewer,6,False,True,False,False,False
+G00196,288,CRM,Approver,66,False,True,False,False,False
+G00197,164,Procurement,Approver,3,False,True,False,False,False
+G00198,286,Payroll,Viewer,1,False,True,False,False,False
+G00199,629,Payroll,Creator,22,True,True,False,False,True
+G00200,301,Procurement,Viewer,83,False,True,False,False,False
+G00201,599,ERP,Creator,50,False,False,False,False,True
+G00202,372,Treasury,Superuser,77,False,False,True,False,True
+G00203,484,Treasury,Viewer,19,False,True,False,False,False
+G00204,351,Cloud IAM,Admin,29,False,True,False,False,False
+G00205,246,ERP,Viewer,23,False,True,False,False,False
+G00206,520,Treasury,Creator,52,False,True,False,False,False
+G00207,633,ERP,Approver,24,False,True,False,False,False
+G00208,244,Cloud IAM,Approver,58,False,True,False,False,False
+G00209,528,CRM,Viewer,21,False,True,False,False,False
+G00210,243,Treasury,Admin,18,False,True,True,False,True
+G00211,494,Treasury,Approver,33,False,True,False,False,False
+G00212,533,ERP,Approver,10,False,True,False,False,False
+G00213,347,Procurement,Creator,329,False,True,False,True,True
+G00214,505,CRM,Creator,31,False,True,False,False,False
+G00215,249,Payroll,Creator,36,False,True,False,False,False
+G00216,143,Treasury,Approver,35,False,True,False,False,False
+G00217,153,Cloud IAM,Admin,1,False,False,False,False,True
+G00218,345,Cloud IAM,Creator,38,False,True,False,False,False
+G00219,596,Treasury,Creator,60,False,False,False,False,True
+G00220,170,Payroll,Viewer,32,False,True,False,False,False
+G00221,350,CRM,Admin,38,False,True,False,False,False
+G00222,487,CRM,Admin,32,False,True,False,False,False
+G00223,211,CRM,Approver,68,True,True,False,False,True
+G00224,496,ERP,Creator,21,False,True,False,False,False
+G00225,268,Treasury,Creator,15,False,True,False,False,False
+G00226,544,CRM,Viewer,26,False,True,False,False,False
+G00227,418,Procurement,Creator,33,False,True,False,False,False
+G00228,400,CRM,Creator,27,False,False,False,False,True
+G00229,197,Treasury,Creator,28,False,False,False,False,True
+G00230,354,CRM,Admin,38,False,True,False,False,False
+G00231,571,Payroll,Creator,1,False,True,False,False,False
+G00232,110,ERP,Creator,169,False,False,False,True,True
+G00233,517,Cloud IAM,Creator,27,False,True,False,False,False
+G00234,371,Procurement,Admin,35,False,True,True,False,True
+G00235,495,Procurement,Viewer,69,False,True,False,False,False
+G00236,464,CRM,Superuser,26,False,True,False,False,False
+G00237,337,ERP,Admin,45,False,True,True,False,True
+G00238,269,Procurement,Creator,155,False,True,False,True,True
+G00239,445,Treasury,Viewer,37,False,True,False,False,False
+G00240,177,Payroll,Approver,77,False,True,False,False,False
+G00241,421,Procurement,Viewer,53,False,True,False,False,False
+G00242,152,Cloud IAM,Viewer,26,False,True,False,False,False
+G00243,457,Cloud IAM,Superuser,30,False,True,False,False,False
+G00244,445,Payroll,Superuser,8,False,False,True,False,True
+G00245,146,Procurement,Admin,37,False,True,True,False,True
+G00246,516,Treasury,Creator,27,False,True,False,False,False
+G00247,328,CRM,Creator,22,False,True,False,False,False
+G00248,532,Cloud IAM,Approver,9,False,True,False,False,False
+G00249,122,CRM,Approver,28,False,True,False,False,False
+G00250,198,Payroll,Superuser,102,False,True,True,True,True
+G00251,371,Payroll,Admin,8,False,True,True,False,True
+G00252,203,Treasury,Creator,33,False,True,False,False,False
+G00253,281,Procurement,Viewer,13,False,True,False,False,False
+G00254,463,Cloud IAM,Approver,17,False,False,False,False,True
+G00255,179,Treasury,Creator,1,False,True,False,False,False
+G00256,472,Cloud IAM,Superuser,90,False,True,False,False,False
+G00257,156,Cloud IAM,Creator,5,False,True,False,False,False
+G00258,196,Treasury,Approver,33,False,True,False,False,False
+G00259,423,Treasury,Admin,34,False,True,True,False,True
+G00260,536,Procurement,Superuser,43,False,True,True,False,True
+G00261,193,CRM,Approver,8,False,True,False,False,False
+G00262,264,ERP,Creator,69,False,True,False,False,False
+G00263,608,Cloud IAM,Admin,20,False,True,False,False,False
+G00264,644,CRM,Creator,25,False,True,False,False,False
+G00265,419,CRM,Superuser,7,False,True,False,False,False
+G00266,345,Cloud IAM,Creator,9,False,True,False,False,False
+G00267,290,Procurement,Superuser,2,False,True,True,False,True
+G00268,436,Payroll,Approver,0,False,True,False,False,False
+G00269,425,Treasury,Creator,89,False,True,False,False,False
+G00270,262,Payroll,Viewer,1,False,True,False,False,False
+G00271,112,CRM,Creator,26,False,True,False,False,False
+G00272,183,Treasury,Approver,107,False,True,False,True,True
+G00273,627,Treasury,Viewer,28,False,False,False,False,True
+G00274,329,Cloud IAM,Creator,6,False,True,False,False,False
+G00275,365,Treasury,Creator,111,False,True,False,True,True
+G00276,356,Treasury,Superuser,56,False,True,True,False,True
+G00277,530,Treasury,Approver,0,False,True,False,False,False
+G00278,135,Payroll,Approver,68,False,False,False,False,True
+G00279,145,ERP,Admin,54,False,True,True,False,True
+G00280,251,Cloud IAM,Creator,82,False,True,False,False,False
+G00281,367,ERP,Approver,47,False,False,False,False,True
+G00282,469,Payroll,Viewer,10,False,True,False,False,False
+G00283,369,Cloud IAM,Approver,48,False,True,False,False,False
+G00284,342,ERP,Viewer,56,False,True,False,False,False
+G00285,615,CRM,Approver,73,False,True,False,False,False
+G00286,188,Cloud IAM,Creator,22,False,True,False,False,False
+G00287,414,CRM,Creator,25,False,True,False,False,False
+G00288,398,Payroll,Viewer,34,True,False,False,False,True
+G00289,360,ERP,Creator,30,False,True,False,False,False
+G00290,544,Procurement,Creator,26,False,True,False,False,False
+G00291,246,Payroll,Viewer,14,False,True,False,False,False
+G00292,624,Cloud IAM,Creator,7,False,True,False,False,False
+G00293,282,Payroll,Approver,48,False,False,False,False,True
+G00294,399,ERP,Viewer,68,False,True,False,False,False
+G00295,386,Cloud IAM,Creator,32,False,True,False,False,False
+G00296,567,Procurement,Admin,30,False,True,True,False,True
+G00297,341,Procurement,Creator,122,False,False,False,True,True
+G00298,256,Cloud IAM,Approver,53,False,False,False,False,True
+G00299,111,Payroll,Approver,28,False,True,False,False,False
+G00300,300,Procurement,Viewer,23,False,True,False,False,False
+G00301,554,Cloud IAM,Approver,21,False,True,False,False,False
+G00302,105,Payroll,Viewer,38,False,True,False,False,False
+G00303,592,ERP,Superuser,38,False,False,True,False,True
+G00304,398,Procurement,Creator,71,False,True,False,False,False
+G00305,177,Payroll,Viewer,10,False,True,False,False,False
+G00306,266,Cloud IAM,Viewer,72,False,False,False,False,True
+G00307,404,ERP,Superuser,51,False,False,True,False,True
+G00308,273,Payroll,Creator,18,False,True,False,False,False
+G00309,159,Payroll,Approver,13,False,False,False,False,True
+G00310,466,Payroll,Creator,50,False,True,False,False,False
+G00311,469,Cloud IAM,Creator,32,False,True,False,False,False
+G00312,165,Procurement,Approver,7,False,True,False,False,False
+G00313,254,Procurement,Creator,26,True,False,False,False,True
+G00314,234,Cloud IAM,Admin,54,False,False,False,False,True
+G00315,462,Payroll,Superuser,53,False,True,True,False,True
+G00316,501,Procurement,Approver,37,False,True,False,False,False
+G00317,499,CRM,Admin,52,False,True,False,False,False
+G00318,616,CRM,Admin,41,False,True,False,False,False
+G00319,522,Cloud IAM,Approver,37,False,True,False,False,False
+G00320,276,Cloud IAM,Approver,14,False,True,False,False,False
+G00321,159,Procurement,Admin,56,False,True,True,False,True
+G00322,438,CRM,Approver,31,False,True,False,False,False
+G00323,603,CRM,Approver,66,False,True,False,False,False
+G00324,636,Cloud IAM,Creator,51,False,True,False,False,False
+G00325,226,Payroll,Creator,1,False,False,False,False,True
+G00326,230,Payroll,Approver,26,False,True,False,False,False
+G00327,120,CRM,Approver,20,False,True,False,False,False
+G00328,177,ERP,Admin,14,False,True,True,False,True
+G00329,405,Payroll,Admin,38,False,False,True,False,True
+G00330,400,Cloud IAM,Approver,12,False,True,False,False,False
+G00331,304,Procurement,Viewer,7,False,True,False,False,False
+G00332,270,CRM,Superuser,7,False,True,False,False,False
+G00333,556,Treasury,Superuser,8,False,False,True,False,True
+G00334,353,Treasury,Creator,36,False,True,False,False,False
+G00335,544,Cloud IAM,Creator,122,False,True,False,True,True
+G00336,629,CRM,Approver,17,False,True,False,False,False
+G00337,274,ERP,Viewer,76,False,True,False,False,False
+G00338,211,CRM,Viewer,8,False,False,False,False,True
+G00339,624,Treasury,Viewer,18,False,False,False,False,True
+G00340,449,Cloud IAM,Viewer,75,False,True,False,False,False
+G00341,260,Procurement,Creator,52,False,True,False,False,False
+G00342,442,Procurement,Viewer,54,False,False,False,False,True
+G00343,383,CRM,Viewer,65,False,False,False,False,True
+G00344,598,Treasury,Approver,125,False,True,False,True,True
+G00345,240,Treasury,Superuser,48,False,True,True,False,True
+G00346,645,Payroll,Admin,6,False,True,True,False,True
+G00347,614,Procurement,Superuser,69,False,False,True,False,True
+G00348,199,Procurement,Viewer,62,False,True,False,False,False
+G00349,190,Procurement,Admin,72,False,True,True,False,True
+G00350,393,Payroll,Viewer,15,False,True,False,False,False
+G00351,124,Payroll,Admin,34,False,True,True,False,True
+G00352,264,Procurement,Viewer,3,False,True,False,False,False
+G00353,339,CRM,Viewer,15,False,True,False,False,False
+G00354,633,Cloud IAM,Creator,26,False,True,False,False,False
+G00355,645,Treasury,Viewer,20,False,True,False,False,False
+G00356,183,Treasury,Admin,70,False,True,True,False,True
+G00357,590,CRM,Approver,19,False,True,False,False,False
+G00358,150,Cloud IAM,Creator,194,False,True,False,True,True
+G00359,511,Treasury,Admin,16,False,True,True,False,True
+G00360,565,Cloud IAM,Creator,31,False,True,False,False,False
+G00361,589,Payroll,Approver,3,False,True,False,False,False
+G00362,222,Treasury,Creator,37,False,True,False,False,False
+G00363,591,Procurement,Creator,21,False,True,False,False,False
+G00364,163,Procurement,Viewer,163,False,False,False,True,True
+G00365,385,Procurement,Approver,30,False,False,False,False,True
+G00366,358,Payroll,Viewer,3,False,True,False,False,False
+G00367,273,Procurement,Creator,4,False,True,False,False,False
+G00368,112,Procurement,Approver,3,False,True,False,False,False
+G00369,524,Procurement,Creator,17,False,True,False,False,False
+G00370,284,ERP,Creator,15,False,False,False,False,True
+G00371,463,Cloud IAM,Approver,148,False,True,False,True,True
+G00372,325,Procurement,Creator,8,False,True,False,False,False
+G00373,305,Cloud IAM,Approver,46,False,True,False,False,False
+G00374,587,Payroll,Creator,21,False,True,False,False,False
+G00375,151,Cloud IAM,Creator,48,False,False,False,False,True
+G00376,505,ERP,Creator,15,False,True,False,False,False
+G00377,510,Treasury,Viewer,2,False,True,False,False,False
+G00378,308,CRM,Approver,9,False,True,False,False,False
+G00379,244,Treasury,Superuser,18,False,False,True,False,True
+G00380,102,Cloud IAM,Viewer,95,False,True,False,True,True
+G00381,615,Payroll,Superuser,52,False,True,True,False,True
+G00382,621,CRM,Viewer,10,False,True,False,False,False
+G00383,232,CRM,Approver,25,False,True,False,False,False
+G00384,117,CRM,Creator,16,False,True,False,False,False
+G00385,167,Payroll,Approver,0,False,True,False,False,False
+G00386,137,Payroll,Viewer,6,False,True,False,False,False
+G00387,557,Payroll,Creator,54,False,True,False,False,False
+G00388,590,Treasury,Approver,39,False,True,False,False,False
+G00389,184,CRM,Superuser,20,False,True,False,False,False
+G00390,510,Treasury,Admin,46,True,True,True,False,True
+G00391,198,Treasury,Creator,76,False,True,False,False,False
+G00392,301,Payroll,Viewer,73,False,True,False,False,False
+G00393,429,Payroll,Admin,6,False,True,True,False,True
+G00394,495,CRM,Creator,108,False,True,False,True,True
+G00395,581,Cloud IAM,Viewer,7,False,True,False,False,False
+G00396,124,Payroll,Admin,57,False,True,True,False,True
+G00397,208,Procurement,Creator,4,False,True,False,False,False
+G00398,254,CRM,Approver,9,False,True,False,False,False
+G00399,270,Payroll,Viewer,59,True,False,False,False,True
+G00400,648,Treasury,Admin,14,False,True,True,False,True
+G00401,527,ERP,Superuser,13,False,False,True,False,True
+G00402,276,ERP,Viewer,115,False,True,False,True,True
+G00403,634,Treasury,Approver,7,False,True,False,False,False
+G00404,374,Treasury,Approver,40,False,True,False,False,False
+G00405,375,Cloud IAM,Creator,78,False,True,False,False,False
+G00406,338,ERP,Viewer,39,False,True,False,False,False
+G00407,179,Procurement,Creator,22,False,True,False,False,False
+G00408,613,Payroll,Approver,1,False,False,False,False,True
+G00409,107,ERP,Admin,49,False,True,True,False,True
+G00410,195,Cloud IAM,Superuser,49,False,False,False,False,True
+G00411,226,Cloud IAM,Creator,37,False,True,False,False,False
+G00412,253,CRM,Viewer,35,False,True,False,False,False
+G00413,172,ERP,Creator,52,False,True,False,False,False
+G00414,109,ERP,Superuser,6,False,True,True,False,True
+G00415,472,Treasury,Admin,20,False,False,True,False,True
+G00416,633,Treasury,Admin,94,False,False,True,True,True
+G00417,167,Procurement,Superuser,3,False,False,True,False,True
+G00418,263,Payroll,Superuser,132,False,False,True,True,True
+G00419,378,Payroll,Approver,63,False,True,False,False,False
+G00420,610,Procurement,Creator,18,False,True,False,False,False
+G00421,481,ERP,Creator,28,False,True,False,False,False
+G00422,521,ERP,Creator,53,False,True,False,False,False
+G00423,419,Treasury,Approver,3,False,True,False,False,False
+G00424,329,Treasury,Viewer,32,False,True,False,False,False
+G00425,209,CRM,Approver,42,False,True,False,False,False
+G00426,575,Procurement,Viewer,72,False,True,False,False,False
+G00427,542,Procurement,Admin,79,False,True,True,False,True
+G00428,113,Payroll,Admin,126,False,True,True,True,True
+G00429,493,Procurement,Viewer,33,False,True,False,False,False
+G00430,146,CRM,Approver,84,False,True,False,False,False
+G00431,506,ERP,Viewer,12,False,True,False,False,False
+G00432,554,Procurement,Admin,34,True,True,True,False,True
+G00433,172,ERP,Superuser,45,False,True,True,False,True
+G00434,338,CRM,Viewer,25,False,True,False,False,False
+G00435,168,Cloud IAM,Viewer,39,False,True,False,False,False
+G00436,412,Payroll,Approver,103,False,True,False,True,True
+G00437,610,Payroll,Approver,46,False,True,False,False,False
+G00438,144,Treasury,Creator,29,False,True,False,False,False
+G00439,318,Procurement,Creator,97,True,True,False,True,True
+G00440,635,Payroll,Approver,106,False,True,False,True,True
+G00441,265,CRM,Admin,36,False,True,False,False,False
+G00442,172,Treasury,Creator,29,False,True,False,False,False
+G00443,368,ERP,Approver,74,False,True,False,False,False
+G00444,379,Cloud IAM,Creator,119,False,True,False,True,True
+G00445,464,Cloud IAM,Approver,24,False,True,False,False,False
+G00446,272,CRM,Approver,26,False,True,False,False,False
+G00447,625,Payroll,Viewer,78,False,True,False,False,False
+G00448,386,ERP,Creator,30,False,True,False,False,False
+G00449,257,Treasury,Creator,31,False,True,False,False,False
+G00450,628,CRM,Creator,47,False,True,False,False,False
+G00451,608,CRM,Viewer,6,False,True,False,False,False
+G00452,374,Payroll,Creator,38,False,True,False,False,False
+G00453,113,CRM,Creator,4,False,True,False,False,False
+G00454,428,Payroll,Superuser,3,False,True,True,False,True
+G00455,405,Cloud IAM,Creator,65,False,True,False,False,False
+G00456,181,Cloud IAM,Viewer,36,False,True,False,False,False
+G00457,448,CRM,Viewer,0,False,True,False,False,False
+G00458,562,ERP,Admin,35,False,True,True,False,True
+G00459,158,Procurement,Creator,42,True,False,False,False,True
+G00460,497,ERP,Viewer,9,False,True,False,False,False
+G00461,177,Procurement,Superuser,9,False,True,True,False,True
+G00462,511,ERP,Creator,3,False,True,False,False,False
+G00463,330,CRM,Admin,24,False,True,False,False,False
+G00464,103,ERP,Creator,44,False,True,False,False,False
+G00465,631,ERP,Approver,151,False,True,False,True,True
+G00466,191,Cloud IAM,Viewer,11,False,True,False,False,False
+G00467,427,Cloud IAM,Creator,44,False,True,False,False,False
+G00468,199,ERP,Viewer,23,False,True,False,False,False
+G00469,613,Procurement,Viewer,41,False,True,False,False,False
+G00470,506,Payroll,Viewer,60,False,True,False,False,False
+G00471,542,Payroll,Creator,21,False,True,False,False,False
+G00472,337,Payroll,Viewer,4,False,True,False,False,False
+G00473,357,Treasury,Viewer,67,False,True,False,False,False
+G00474,448,Payroll,Viewer,33,False,True,False,False,False
+G00475,531,Treasury,Admin,103,False,True,True,True,True
+G00476,565,Payroll,Creator,9,False,True,False,False,False
+G00477,109,ERP,Approver,6,False,True,False,False,False
+G00478,464,Treasury,Viewer,8,False,True,False,False,False
+G00479,160,Cloud IAM,Viewer,183,False,True,False,True,True
+G00480,258,Cloud IAM,Creator,82,False,True,False,False,False
+G00481,556,Treasury,Approver,13,False,False,False,False,True
+G00482,237,Payroll,Approver,16,True,True,False,False,True
+G00483,538,Cloud IAM,Viewer,44,False,True,False,False,False
+G00484,354,Cloud IAM,Approver,25,False,True,False,False,False
+G00485,227,Cloud IAM,Admin,14,False,True,False,False,False
+G00486,283,Procurement,Viewer,17,False,True,False,False,False
+G00487,391,Cloud IAM,Viewer,93,False,True,False,True,True
+G00488,520,Procurement,Approver,50,False,True,False,False,False
+G00489,433,Treasury,Approver,93,False,True,False,True,True
+G00490,613,Treasury,Superuser,119,False,False,True,True,True
+G00491,577,Payroll,Viewer,48,False,True,False,False,False
+G00492,514,Payroll,Creator,44,False,True,False,False,False
+G00493,431,Cloud IAM,Approver,7,False,False,False,False,True
+G00494,259,Cloud IAM,Approver,32,False,True,False,False,False
+G00495,326,Cloud IAM,Admin,16,False,True,False,False,False
+G00496,165,Payroll,Viewer,111,False,True,False,True,True
+G00497,305,Treasury,Admin,14,False,True,True,False,True
+G00498,609,Payroll,Admin,18,True,True,True,False,True
+G00499,334,Procurement,Viewer,114,False,False,False,True,True
+G00500,162,Payroll,Superuser,175,False,True,True,True,True
+G00501,458,ERP,Viewer,44,False,True,False,False,False
+G00502,629,CRM,Creator,37,False,True,False,False,False
+G00503,577,Procurement,Creator,15,False,True,False,False,False
+G00504,250,Procurement,Creator,65,False,True,False,False,False
+G00505,349,ERP,Approver,31,False,True,False,False,False
+G00506,392,Payroll,Creator,34,False,False,False,False,True
+G00507,236,ERP,Creator,30,False,True,False,False,False
+G00508,247,Payroll,Creator,28,False,True,False,False,False
+G00509,230,CRM,Viewer,14,False,True,False,False,False
+G00510,647,Payroll,Superuser,189,False,True,True,True,True
+G00511,510,ERP,Admin,59,False,False,True,False,True
+G00512,562,CRM,Creator,183,False,True,False,True,True
+G00513,549,ERP,Approver,203,False,True,False,True,True
+G00514,627,Payroll,Creator,20,False,True,False,False,False
+G00515,157,ERP,Approver,29,False,False,False,False,True
+G00516,584,ERP,Approver,68,False,True,False,False,False
+G00517,136,Treasury,Viewer,18,False,True,False,False,False
+G00518,361,Procurement,Creator,115,False,True,False,True,True
+G00519,426,Cloud IAM,Viewer,28,False,True,False,False,False
+G00520,296,ERP,Admin,20,False,True,True,False,True
+G00521,180,ERP,Admin,24,False,True,True,False,True
+G00522,205,Treasury,Creator,3,False,True,False,False,False
+G00523,553,CRM,Admin,16,False,False,False,False,True
+G00524,275,Cloud IAM,Approver,182,False,True,False,True,True
+G00525,270,Cloud IAM,Superuser,24,False,True,False,False,False
+G00526,607,Treasury,Approver,21,False,True,False,False,False
+G00527,179,Payroll,Approver,40,False,True,False,False,False
+G00528,603,ERP,Creator,38,False,True,False,False,False
+G00529,606,ERP,Creator,5,False,True,False,False,False
+G00530,429,ERP,Creator,48,False,True,False,False,False
+G00531,191,Procurement,Creator,5,False,True,False,False,False
+G00532,185,Payroll,Viewer,10,False,True,False,False,False
+G00533,256,Cloud IAM,Approver,2,False,True,False,False,False
+G00534,417,CRM,Creator,69,False,True,False,False,False
+G00535,184,CRM,Viewer,56,False,False,False,False,True
+G00536,350,Treasury,Viewer,19,False,True,False,False,False
+G00537,163,Cloud IAM,Creator,48,False,True,False,False,False
+G00538,397,ERP,Creator,100,False,True,False,True,True
+G00539,111,ERP,Admin,8,False,True,True,False,True
+G00540,489,Treasury,Approver,21,False,True,False,False,False
+G00541,130,Treasury,Admin,4,False,True,True,False,True
+G00542,207,CRM,Viewer,0,False,True,False,False,False
+G00543,196,Cloud IAM,Approver,7,False,True,False,False,False
+G00544,557,CRM,Viewer,45,False,True,False,False,False
+G00545,129,Payroll,Admin,35,False,True,True,False,True
+G00546,336,Payroll,Viewer,23,False,False,False,False,True
+G00547,425,Cloud IAM,Viewer,39,False,True,False,False,False
+G00548,383,Payroll,Admin,84,False,True,True,False,True
+G00549,474,CRM,Admin,37,False,True,False,False,False
+G00550,541,CRM,Admin,62,True,True,False,False,True
+G00551,316,Cloud IAM,Viewer,28,False,True,False,False,False
+G00552,555,Cloud IAM,Approver,2,False,True,False,False,False
+G00553,274,Treasury,Creator,23,False,True,False,False,False
+G00554,641,Payroll,Creator,88,False,True,False,False,False
+G00555,377,Treasury,Viewer,41,False,True,False,False,False
+G00556,504,Treasury,Creator,204,False,False,False,True,True
+G00557,581,Payroll,Creator,44,False,True,False,False,False
+G00558,535,CRM,Superuser,73,False,True,False,False,False
+G00559,568,Payroll,Approver,81,False,True,False,False,False
+G00560,395,CRM,Viewer,34,False,True,False,False,False
+G00561,123,Cloud IAM,Admin,29,False,True,False,False,False
+G00562,371,Procurement,Creator,44,False,False,False,False,True
+G00563,199,ERP,Viewer,79,False,True,False,False,False
+G00564,589,Cloud IAM,Viewer,62,False,True,False,False,False
+G00565,230,ERP,Viewer,59,False,True,False,False,False
+G00566,225,Treasury,Approver,7,False,True,False,False,False
+G00567,237,Payroll,Creator,23,False,True,False,False,False
+G00568,453,ERP,Creator,54,False,False,False,False,True
+G00569,414,Payroll,Creator,29,False,True,False,False,False
+G00570,621,ERP,Creator,113,False,True,False,True,True
+G00571,328,Cloud IAM,Approver,2,True,True,False,False,True
+G00572,255,ERP,Approver,16,False,True,False,False,False
+G00573,127,Treasury,Approver,2,False,True,False,False,False
+G00574,103,Cloud IAM,Creator,15,False,True,False,False,False
+G00575,305,Procurement,Approver,0,False,True,False,False,False
+G00576,609,Procurement,Viewer,184,False,True,False,True,True
+G00577,388,ERP,Creator,45,False,True,False,False,False
+G00578,591,Procurement,Approver,39,False,False,False,False,True
+G00579,155,CRM,Viewer,40,True,True,False,False,True
+G00580,151,Payroll,Viewer,17,False,True,False,False,False
+G00581,558,Treasury,Approver,8,False,True,False,False,False
+G00582,158,Procurement,Approver,48,False,True,False,False,False
+G00583,128,Treasury,Admin,6,False,True,True,False,True
+G00584,322,Payroll,Admin,2,False,True,True,False,True
+G00585,608,Procurement,Viewer,19,False,True,False,False,False
+G00586,479,Procurement,Superuser,41,False,True,True,False,True
+G00587,154,Procurement,Admin,4,False,True,True,False,True
+G00588,560,Procurement,Viewer,82,False,True,False,False,False
+G00589,563,Procurement,Admin,37,False,True,True,False,True
+G00590,540,Treasury,Creator,120,False,True,False,True,True
+G00591,596,Payroll,Viewer,1,False,True,False,False,False
+G00592,231,CRM,Creator,0,True,True,False,False,True
+G00593,638,Payroll,Admin,13,True,True,True,False,True
+G00594,276,Treasury,Creator,1,False,True,False,False,False
+G00595,541,CRM,Superuser,72,False,True,False,False,False
+G00596,418,Procurement,Approver,59,False,True,False,False,False
+G00597,528,Payroll,Approver,23,False,True,False,False,False
+G00598,445,Payroll,Approver,8,False,True,False,False,False
+G00599,453,Cloud IAM,Creator,36,False,True,False,False,False
+G00600,438,ERP,Creator,36,False,True,False,False,False
+G00601,528,CRM,Viewer,72,False,True,False,False,False
+G00602,506,Cloud IAM,Viewer,9,False,True,False,False,False
+G00603,174,CRM,Viewer,61,False,True,False,False,False
+G00604,554,Treasury,Viewer,52,False,True,False,False,False
+G00605,394,Cloud IAM,Approver,25,False,True,False,False,False
+G00606,277,Treasury,Creator,2,False,True,False,False,False
+G00607,382,Cloud IAM,Approver,5,False,True,False,False,False
+G00608,631,Treasury,Approver,5,False,True,False,False,False
+G00609,571,ERP,Superuser,35,False,True,True,False,True
+G00610,558,CRM,Viewer,86,True,True,False,False,True
+G00611,354,ERP,Superuser,48,False,True,True,False,True
+G00612,531,Procurement,Creator,12,False,True,False,False,False
+G00613,311,CRM,Creator,42,False,True,False,False,False
+G00614,477,Treasury,Creator,51,False,True,False,False,False
+G00615,451,Treasury,Admin,181,False,True,True,True,True
+G00616,237,CRM,Approver,2,False,False,False,False,True
+G00617,246,Payroll,Creator,37,False,False,False,False,True
+G00618,133,Payroll,Admin,99,False,True,True,True,True
+G00619,176,Treasury,Superuser,2,True,True,True,False,True
+G00620,338,Payroll,Approver,13,False,True,False,False,False
+G00621,362,Cloud IAM,Approver,43,False,True,False,False,False
+G00622,190,ERP,Viewer,22,False,True,False,False,False
+G00623,329,Cloud IAM,Admin,31,False,True,False,False,False
+G00624,432,Treasury,Viewer,30,False,True,False,False,False
+G00625,227,CRM,Viewer,51,False,True,False,False,False
+G00626,286,ERP,Admin,19,False,True,True,False,True
+G00627,302,Treasury,Viewer,54,False,True,False,False,False
+G00628,377,Cloud IAM,Viewer,68,False,True,False,False,False
+G00629,301,Payroll,Viewer,40,False,False,False,False,True
+G00630,505,ERP,Viewer,16,False,True,False,False,False
+G00631,280,CRM,Viewer,97,False,True,False,True,True
+G00632,338,ERP,Creator,1,False,True,False,False,False
+G00633,308,Payroll,Approver,30,False,True,False,False,False
+G00634,200,Treasury,Viewer,62,False,True,False,False,False
+G00635,477,CRM,Superuser,21,False,True,False,False,False
+G00636,229,CRM,Creator,17,False,False,False,False,True
+G00637,263,Cloud IAM,Viewer,5,False,True,False,False,False
+G00638,536,Procurement,Creator,26,False,True,False,False,False
+G00639,621,ERP,Viewer,120,False,True,False,True,True
+G00640,468,Treasury,Superuser,1,False,False,True,False,True
+G00641,603,ERP,Approver,2,False,True,False,False,False
+G00642,569,ERP,Approver,103,False,False,False,True,True
+G00643,364,Payroll,Creator,229,False,True,False,True,True
+G00644,523,CRM,Creator,42,False,True,False,False,False
+G00645,280,Procurement,Creator,223,False,True,False,True,True
+G00646,353,Cloud IAM,Admin,35,False,True,False,False,False
+G00647,394,CRM,Creator,36,False,True,False,False,False
+G00648,628,Cloud IAM,Creator,58,False,False,False,False,True
+G00649,566,Payroll,Creator,169,False,True,False,True,True
+G00650,369,Procurement,Viewer,15,False,True,False,False,False
+G00651,458,Procurement,Viewer,34,False,False,False,False,True
+G00652,211,ERP,Viewer,121,False,False,False,True,True
+G00653,542,Treasury,Viewer,113,False,False,False,True,True
+G00654,404,Cloud IAM,Viewer,101,False,False,False,True,True
+G00655,392,Treasury,Creator,54,False,True,False,False,False
+G00656,521,Procurement,Creator,54,False,False,False,False,True
+G00657,448,Procurement,Admin,35,True,True,True,False,True
+G00658,139,Treasury,Approver,3,False,True,False,False,False
+G00659,258,ERP,Creator,19,False,True,False,False,False
+G00660,197,Treasury,Viewer,62,False,True,False,False,False
+G00661,504,Payroll,Viewer,21,False,True,False,False,False
+G00662,119,Treasury,Admin,15,False,True,True,False,True
+G00663,211,CRM,Creator,0,False,True,False,False,False
+G00664,428,Treasury,Approver,74,False,True,False,False,False
+G00665,482,Payroll,Viewer,34,True,True,False,False,True
+G00666,376,Payroll,Viewer,21,False,True,False,False,False
+G00667,573,Cloud IAM,Creator,49,False,True,False,False,False
+G00668,605,ERP,Creator,7,False,True,False,False,False
+G00669,172,Payroll,Approver,94,False,True,False,True,True
+G00670,623,Procurement,Creator,37,False,True,False,False,False
+G00671,437,ERP,Viewer,90,False,True,False,False,False
+G00672,449,Treasury,Viewer,1,False,True,False,False,False
+G00673,152,Payroll,Creator,8,False,True,False,False,False
+G00674,442,ERP,Creator,5,False,True,False,False,False
+G00675,499,Treasury,Admin,11,False,True,True,False,True
+G00676,419,CRM,Approver,55,False,True,False,False,False
+G00677,146,Payroll,Approver,5,False,True,False,False,False
+G00678,387,ERP,Creator,138,False,True,False,True,True
+G00679,614,ERP,Superuser,43,False,True,True,False,True
+G00680,497,CRM,Creator,69,False,True,False,False,False
+G00681,175,Procurement,Approver,141,False,True,False,True,True
+G00682,627,Payroll,Admin,19,False,True,True,False,True
+G00683,627,Payroll,Approver,54,False,True,False,False,False
+G00684,193,Treasury,Viewer,3,False,False,False,False,True
+G00685,540,Treasury,Creator,2,False,True,False,False,False
+G00686,323,Payroll,Viewer,30,False,True,False,False,False
+G00687,426,ERP,Viewer,47,False,False,False,False,True
+G00688,344,CRM,Admin,55,False,True,False,False,False
+G00689,530,Treasury,Creator,89,False,True,False,False,False
+G00690,648,Treasury,Superuser,75,False,False,True,False,True
+G00691,537,Payroll,Creator,39,False,True,False,False,False
+G00692,612,Procurement,Admin,28,False,True,True,False,True
+G00693,620,CRM,Superuser,21,False,True,False,False,False
+G00694,149,Treasury,Viewer,0,False,True,False,False,False
+G00695,239,Payroll,Creator,51,False,True,False,False,False
+G00696,497,Cloud IAM,Creator,86,True,True,False,False,True
+G00697,424,Procurement,Approver,66,False,False,False,False,True
+G00698,127,ERP,Viewer,19,False,True,False,False,False
+G00699,152,Procurement,Creator,28,False,True,False,False,False
+G00700,386,Cloud IAM,Admin,21,False,True,False,False,False
+G00701,438,ERP,Viewer,26,False,True,False,False,False
+G00702,192,Cloud IAM,Superuser,35,False,True,False,False,False
+G00703,194,ERP,Viewer,4,False,True,False,False,False
+G00704,171,ERP,Approver,12,False,True,False,False,False
+G00705,410,ERP,Admin,5,False,True,True,False,True
+G00706,104,Treasury,Superuser,0,False,True,True,False,True
+G00707,414,CRM,Superuser,16,False,True,False,False,False
+G00708,361,Treasury,Creator,24,False,True,False,False,False
+G00709,356,ERP,Viewer,22,False,True,False,False,False
+G00710,473,Payroll,Creator,1,False,True,False,False,False
+G00711,387,Procurement,Creator,77,False,True,False,False,False
+G00712,500,Procurement,Admin,7,False,True,True,False,True
+G00713,520,Cloud IAM,Admin,41,False,False,False,False,True
+G00714,606,ERP,Approver,43,False,True,False,False,False
+G00715,539,Cloud IAM,Viewer,5,False,False,False,False,True
+G00716,384,Cloud IAM,Approver,1,False,False,False,False,True
+G00717,370,CRM,Approver,1,False,True,False,False,False
+G00718,229,ERP,Creator,14,True,True,False,False,True
+G00719,429,Procurement,Approver,38,False,False,False,False,True
+G00720,176,Treasury,Approver,6,False,False,False,False,True
+G00721,612,ERP,Creator,3,False,False,False,False,True
+G00722,564,Payroll,Creator,40,False,True,False,False,False
+G00723,165,Treasury,Viewer,7,False,True,False,False,False
+G00724,532,ERP,Viewer,74,False,False,False,False,True
+G00725,164,Payroll,Approver,30,False,False,False,False,True
+G00726,496,Treasury,Viewer,39,False,True,False,False,False
+G00727,148,Procurement,Viewer,93,False,True,False,True,True
+G00728,368,ERP,Viewer,7,False,True,False,False,False
+G00729,461,CRM,Viewer,36,False,False,False,False,True
+G00730,500,Procurement,Viewer,18,False,True,False,False,False
+G00731,330,Cloud IAM,Viewer,6,False,False,False,False,True
+G00732,606,Procurement,Viewer,40,False,True,False,False,False
+G00733,525,Payroll,Admin,1,False,True,True,False,True
+G00734,214,Cloud IAM,Superuser,84,False,True,False,False,False
+G00735,469,Procurement,Creator,51,False,True,False,False,False
+G00736,501,Payroll,Viewer,177,False,True,False,True,True
+G00737,283,Treasury,Creator,27,False,False,False,False,True
+G00738,506,CRM,Admin,113,False,True,False,True,True
+G00739,594,Treasury,Creator,9,False,False,False,False,True
+G00740,549,Payroll,Creator,33,False,True,False,False,False
+G00741,519,Procurement,Creator,33,False,True,False,False,False
+G00742,448,Procurement,Approver,52,False,True,False,False,False
+G00743,248,Treasury,Approver,130,False,True,False,True,True
+G00744,537,Cloud IAM,Creator,71,False,True,False,False,False
+G00745,300,Treasury,Creator,3,False,True,False,False,False
+G00746,392,Cloud IAM,Superuser,37,True,True,False,False,True
+G00747,272,CRM,Approver,17,False,True,False,False,False
+G00748,272,Treasury,Approver,6,True,False,False,False,True
+G00749,186,ERP,Approver,29,False,True,False,False,False
+G00750,628,CRM,Creator,22,False,True,False,False,False
+G00751,181,Payroll,Creator,1,False,True,False,False,False
+G00752,147,Payroll,Viewer,35,False,True,False,False,False
+G00753,614,Payroll,Superuser,4,False,True,True,False,True
+G00754,405,Procurement,Approver,62,False,True,False,False,False
+G00755,340,ERP,Viewer,13,False,True,False,False,False
+G00756,505,Cloud IAM,Admin,40,False,True,False,False,False
+G00757,310,Procurement,Approver,8,False,True,False,False,False
+G00758,170,ERP,Creator,103,False,True,False,True,True
+G00759,501,CRM,Admin,2,False,True,False,False,False
+G00760,196,CRM,Creator,98,False,False,False,True,True
+G00761,404,Treasury,Viewer,8,False,True,False,False,False
+G00762,621,Cloud IAM,Viewer,7,False,True,False,False,False
+G00763,614,Treasury,Creator,41,False,True,False,False,False
+G00764,298,Treasury,Creator,35,False,True,False,False,False
+G00765,529,Treasury,Creator,142,False,True,False,True,True
+G00766,436,Cloud IAM,Admin,30,False,False,False,False,True
+G00767,363,CRM,Admin,10,False,True,False,False,False
+G00768,176,Treasury,Viewer,39,False,True,False,False,False
+G00769,306,Procurement,Superuser,35,False,True,True,False,True
+G00770,458,Cloud IAM,Admin,35,False,True,False,False,False
+G00771,642,Procurement,Creator,153,False,True,False,True,True
+G00772,102,Cloud IAM,Viewer,13,False,True,False,False,False
+G00773,494,Treasury,Viewer,24,False,False,False,False,True
+G00774,565,Cloud IAM,Creator,78,False,True,False,False,False
+G00775,623,Payroll,Creator,47,False,True,False,False,False
+G00776,333,Payroll,Viewer,10,False,True,False,False,False
+G00777,165,Treasury,Viewer,63,False,True,False,False,False
+G00778,249,Procurement,Approver,8,False,True,False,False,False
+G00779,567,CRM,Superuser,48,False,True,False,False,False
+G00780,582,Treasury,Admin,87,True,True,True,False,True
+G00781,450,Treasury,Viewer,64,False,True,False,False,False
+G00782,167,Payroll,Admin,0,False,False,True,False,True
+G00783,167,CRM,Approver,32,False,True,False,False,False
+G00784,362,Treasury,Admin,7,False,True,True,False,True
+G00785,423,CRM,Creator,17,False,False,False,False,True
+G00786,117,Treasury,Approver,62,False,True,False,False,False
+G00787,477,Payroll,Approver,8,False,True,False,False,False
+G00788,399,Procurement,Creator,119,False,True,False,True,True
+G00789,106,Treasury,Creator,1,False,True,False,False,False
+G00790,152,ERP,Viewer,8,False,False,False,False,True
+G00791,349,Treasury,Viewer,2,False,True,False,False,False
+G00792,497,CRM,Viewer,30,False,False,False,False,True
+G00793,553,ERP,Approver,12,False,True,False,False,False
+G00794,337,Payroll,Approver,31,False,True,False,False,False
+G00795,262,ERP,Viewer,93,False,True,False,True,True
+G00796,632,CRM,Admin,43,False,True,False,False,False
+G00797,352,Cloud IAM,Creator,2,False,False,False,False,True
+G00798,273,Procurement,Superuser,0,False,True,True,False,True
+G00799,343,Treasury,Superuser,48,False,True,True,False,True
+G00800,106,Procurement,Creator,4,False,True,False,False,False
+G00801,266,Payroll,Viewer,33,False,True,False,False,False
+G00802,383,Cloud IAM,Creator,108,False,False,False,True,True
+G00803,605,CRM,Viewer,36,False,True,False,False,False
+G00804,506,Cloud IAM,Admin,58,False,True,False,False,False
+G00805,529,Cloud IAM,Approver,21,False,True,False,False,False
+G00806,399,CRM,Creator,22,True,True,False,False,True
+G00807,160,Payroll,Approver,1,True,False,False,False,True
+G00808,315,CRM,Viewer,7,False,True,False,False,False
+G00809,648,Cloud IAM,Creator,2,False,True,False,False,False
+G00810,124,Procurement,Viewer,17,False,True,False,False,False
+G00811,583,Procurement,Viewer,49,True,True,False,False,True
+G00812,476,Payroll,Creator,6,True,False,False,False,True
+G00813,256,CRM,Viewer,80,False,True,False,False,False
+G00814,527,ERP,Approver,33,False,True,False,False,False
+G00815,560,Cloud IAM,Creator,40,False,True,False,False,False
+G00816,123,Procurement,Approver,76,False,False,False,False,True
+G00817,158,ERP,Viewer,30,False,False,False,False,True
+G00818,466,CRM,Viewer,41,False,True,False,False,False
+G00819,649,Procurement,Viewer,34,False,True,False,False,False
+G00820,113,Procurement,Viewer,3,False,True,False,False,False
+G00821,466,Treasury,Superuser,9,False,True,True,False,True
+G00822,175,ERP,Approver,71,False,True,False,False,False
+G00823,457,Procurement,Superuser,155,False,True,True,True,True
+G00824,442,Procurement,Creator,7,False,False,False,False,True
+G00825,149,CRM,Creator,23,False,True,False,False,False
+G00826,474,Procurement,Creator,13,False,True,False,False,False
+G00827,593,ERP,Creator,46,False,True,False,False,False
+G00828,574,CRM,Approver,35,False,True,False,False,False
+G00829,115,ERP,Approver,1,False,True,False,False,False
+G00830,235,Procurement,Admin,154,False,True,True,True,True
+G00831,232,Cloud IAM,Creator,115,False,False,False,True,True
+G00832,349,Procurement,Viewer,56,False,True,False,False,False
+G00833,178,CRM,Viewer,34,False,True,False,False,False
+G00834,569,ERP,Creator,15,False,True,False,False,False
+G00835,527,ERP,Creator,22,False,True,False,False,False
+G00836,544,Treasury,Creator,18,False,True,False,False,False
+G00837,209,Cloud IAM,Approver,22,False,False,False,False,True
+G00838,108,ERP,Viewer,3,False,True,False,False,False
+G00839,600,Procurement,Approver,84,False,True,False,False,False
+G00840,258,Payroll,Viewer,38,False,True,False,False,False
+G00841,460,Treasury,Viewer,25,False,True,False,False,False
+G00842,600,Payroll,Creator,54,False,True,False,False,False
+G00843,119,Treasury,Viewer,55,False,True,False,False,False
+G00844,103,Treasury,Approver,1,False,True,False,False,False
+G00845,102,ERP,Viewer,7,False,True,False,False,False
+G00846,185,CRM,Viewer,29,False,True,False,False,False
+G00847,128,Cloud IAM,Viewer,76,False,True,False,False,False
+G00848,550,Procurement,Viewer,79,False,True,False,False,False
+G00849,433,Payroll,Viewer,16,False,True,False,False,False
+G00850,639,Procurement,Superuser,62,False,False,True,False,True
+G00851,540,Procurement,Creator,0,False,True,False,False,False
+G00852,629,Procurement,Viewer,53,False,True,False,False,False
+G00853,231,Treasury,Viewer,26,False,False,False,False,True
+G00854,258,Procurement,Creator,14,False,True,False,False,False
+G00855,567,CRM,Superuser,35,False,True,False,False,False
+G00856,234,ERP,Creator,40,False,True,False,False,False
+G00857,131,Payroll,Creator,126,False,True,False,True,True
+G00858,468,Cloud IAM,Admin,154,False,True,False,True,True
+G00859,540,ERP,Approver,25,False,True,False,False,False
+G00860,632,Treasury,Viewer,78,False,True,False,False,False
+G00861,610,Cloud IAM,Creator,22,False,True,False,False,False
+G00862,166,ERP,Creator,43,False,False,False,False,True
+G00863,524,Treasury,Approver,10,False,True,False,False,False
+G00864,565,Payroll,Creator,6,False,True,False,False,False
+G00865,483,CRM,Viewer,34,False,True,False,False,False
+G00866,550,Payroll,Viewer,17,False,True,False,False,False
+G00867,560,Procurement,Admin,15,False,True,True,False,True
+G00868,345,ERP,Creator,2,False,True,False,False,False
+G00869,122,Procurement,Creator,5,False,False,False,False,True
+G00870,350,Cloud IAM,Creator,49,False,True,False,False,False
+G00871,210,Procurement,Creator,49,False,True,False,False,False
+G00872,162,Procurement,Creator,28,False,True,False,False,False
+G00873,168,Payroll,Creator,38,False,True,False,False,False
+G00874,483,Procurement,Creator,2,False,True,False,False,False
+G00875,377,CRM,Creator,75,False,True,False,False,False
+G00876,396,Procurement,Creator,38,False,True,False,False,False
+G00877,509,Procurement,Viewer,51,False,True,False,False,False
+G00878,401,CRM,Viewer,8,False,True,False,False,False
+G00879,446,Treasury,Creator,46,False,True,False,False,False
+G00880,147,ERP,Viewer,47,False,True,False,False,False
+G00881,568,ERP,Viewer,17,False,True,False,False,False
+G00882,346,Treasury,Approver,155,False,True,False,True,True
+G00883,185,Cloud IAM,Creator,17,False,True,False,False,False
+G00884,547,CRM,Approver,98,False,True,False,True,True
+G00885,504,Treasury,Viewer,75,False,True,False,False,False
+G00886,129,Payroll,Approver,104,False,True,False,True,True
+G00887,206,CRM,Viewer,25,False,True,False,False,False
+G00888,108,CRM,Approver,9,False,True,False,False,False
+G00889,248,Procurement,Creator,8,False,True,False,False,False
+G00890,154,Cloud IAM,Superuser,60,False,True,False,False,False
+G00891,490,CRM,Creator,33,False,False,False,False,True
+G00892,387,Procurement,Viewer,26,False,True,False,False,False
+G00893,639,Treasury,Superuser,24,False,False,True,False,True
+G00894,512,Procurement,Viewer,1,False,False,False,False,True
+G00895,436,Treasury,Approver,18,False,True,False,False,False
+G00896,380,ERP,Viewer,114,False,True,False,True,True
+G00897,129,Treasury,Admin,43,False,True,True,False,True
+G00898,138,ERP,Creator,10,False,True,False,False,False
+G00899,438,ERP,Viewer,78,False,True,False,False,False
+G00900,102,Procurement,Viewer,49,False,True,False,False,False
+G00901,123,Cloud IAM,Creator,137,False,True,False,True,True
+G00902,220,Payroll,Creator,14,False,True,False,False,False
+G00903,586,Procurement,Viewer,10,False,True,False,False,False
+G00904,352,ERP,Viewer,98,False,True,False,True,True
+G00905,490,Payroll,Creator,23,False,False,False,False,True
+G00906,326,Cloud IAM,Viewer,18,False,True,False,False,False
+G00907,195,Payroll,Approver,52,False,True,False,False,False
+G00908,304,Cloud IAM,Approver,19,False,False,False,False,True
+G00909,150,Procurement,Viewer,10,False,True,False,False,False
+G00910,523,ERP,Superuser,56,False,True,True,False,True
+G00911,200,ERP,Approver,37,False,True,False,False,False
+G00912,307,Procurement,Approver,6,False,True,False,False,False
+G00913,639,CRM,Approver,54,False,False,False,False,True
+G00914,425,CRM,Viewer,7,False,True,False,False,False
+G00915,352,Treasury,Approver,2,False,True,False,False,False
+G00916,398,Treasury,Creator,44,False,True,False,False,False
+G00917,531,Cloud IAM,Superuser,11,False,True,False,False,False
+G00918,239,CRM,Admin,38,False,True,False,False,False
+G00919,450,ERP,Creator,285,False,True,False,True,True
+G00920,579,CRM,Creator,135,False,True,False,True,True
+G00921,414,Cloud IAM,Viewer,12,False,True,False,False,False
+G00922,345,ERP,Creator,16,False,True,False,False,False
+G00923,179,Treasury,Creator,53,False,False,False,False,True
+G00924,236,Cloud IAM,Approver,0,False,True,False,False,False
+G00925,620,CRM,Viewer,39,False,True,False,False,False
+G00926,397,ERP,Viewer,13,False,True,False,False,False
+G00927,265,ERP,Approver,44,False,True,False,False,False
+G00928,330,CRM,Creator,51,False,True,False,False,False
+G00929,417,Treasury,Viewer,48,False,True,False,False,False
+G00930,395,Procurement,Admin,2,False,True,True,False,True
+G00931,484,CRM,Approver,6,False,False,False,False,True
+G00932,241,Procurement,Creator,92,False,False,False,True,True
+G00933,457,Payroll,Approver,6,False,True,False,False,False
+G00934,343,Treasury,Approver,28,False,True,False,False,False
+G00935,617,ERP,Creator,81,False,True,False,False,False
+G00936,186,CRM,Approver,0,False,True,False,False,False
+G00937,181,Payroll,Creator,9,False,True,False,False,False
+G00938,353,Treasury,Viewer,48,False,True,False,False,False
+G00939,379,Treasury,Creator,5,False,False,False,False,True
+G00940,479,Payroll,Admin,36,True,True,True,False,True
+G00941,322,ERP,Viewer,80,False,True,False,False,False
+G00942,602,CRM,Approver,39,False,True,False,False,False
+G00943,360,Procurement,Viewer,88,False,True,False,False,False
+G00944,171,Payroll,Creator,16,False,True,False,False,False
+G00945,165,Treasury,Viewer,57,False,True,False,False,False
+G00946,635,Payroll,Approver,84,False,True,False,False,False
+G00947,173,Cloud IAM,Approver,14,False,False,False,False,True
+G00948,621,Treasury,Creator,84,True,True,False,False,True
+G00949,252,Procurement,Admin,4,False,False,True,False,True
+G00950,151,Payroll,Approver,38,False,True,False,False,False
+G00951,267,ERP,Viewer,7,False,True,False,False,False
+G00952,438,CRM,Viewer,54,False,True,False,False,False
+G00953,335,CRM,Admin,34,False,True,False,False,False
+G00954,532,Procurement,Viewer,50,False,True,False,False,False
+G00955,436,Procurement,Viewer,75,False,True,False,False,False
+G00956,320,Procurement,Viewer,30,False,True,False,False,False
+G00957,449,CRM,Viewer,11,False,True,False,False,False
+G00958,634,Treasury,Viewer,87,False,True,False,False,False
+G00959,326,Treasury,Creator,124,False,True,False,True,True
+G00960,184,ERP,Viewer,88,False,True,False,False,False
+G00961,324,Treasury,Viewer,6,False,False,False,False,True
+G00962,562,Treasury,Admin,70,False,True,True,False,True
+G00963,219,ERP,Approver,46,True,True,False,False,True
+G00964,622,Payroll,Admin,24,False,True,True,False,True
+G00965,423,CRM,Superuser,5,False,True,False,False,False
+G00966,430,Treasury,Creator,53,False,False,False,False,True
+G00967,274,Procurement,Viewer,48,False,True,False,False,False
+G00968,606,Treasury,Viewer,12,False,True,False,False,False
+G00969,119,Procurement,Superuser,21,False,True,True,False,True
+G00970,264,CRM,Approver,7,False,False,False,False,True
+G00971,330,ERP,Viewer,119,False,True,False,True,True
+G00972,362,Payroll,Viewer,29,False,False,False,False,True
+G00973,360,Cloud IAM,Admin,42,False,True,False,False,False
+G00974,181,CRM,Viewer,38,False,False,False,False,True
+G00975,224,Payroll,Creator,69,False,True,False,False,False
+G00976,152,CRM,Viewer,47,False,True,False,False,False
+G00977,414,Procurement,Creator,13,False,True,False,False,False
+G00978,292,Treasury,Approver,28,False,True,False,False,False
+G00979,411,ERP,Approver,16,False,False,False,False,True
+G00980,424,Payroll,Admin,26,False,False,True,False,True
+G00981,486,Procurement,Admin,49,False,True,True,False,True
+G00982,400,Cloud IAM,Viewer,29,False,False,False,False,True
+G00983,456,Procurement,Creator,41,False,True,False,False,False
+G00984,422,Procurement,Approver,8,False,True,False,False,False
+G00985,458,ERP,Viewer,30,False,True,False,False,False
+G00986,439,Payroll,Viewer,51,False,True,False,False,False
+G00987,273,ERP,Creator,46,False,True,False,False,False
+G00988,235,ERP,Superuser,23,False,True,True,False,True
+G00989,533,Procurement,Creator,10,False,True,False,False,False
+G00990,288,Procurement,Viewer,131,False,True,False,True,True
+G00991,402,ERP,Admin,41,False,True,True,False,True
+G00992,208,Cloud IAM,Viewer,30,False,True,False,False,False
+G00993,337,CRM,Superuser,7,False,True,False,False,False
+G00994,391,ERP,Viewer,59,False,True,False,False,False
+G00995,444,Procurement,Creator,38,False,True,False,False,False
+G00996,389,Procurement,Viewer,11,False,True,False,False,False
+G00997,298,CRM,Creator,0,False,True,False,False,False
+G00998,628,Cloud IAM,Viewer,33,False,True,False,False,False
+G00999,382,Treasury,Viewer,8,False,True,False,False,False
+G01000,544,Cloud IAM,Superuser,22,False,True,False,False,False
+G01001,505,Treasury,Creator,52,False,False,False,False,True
+G01002,407,Procurement,Admin,50,False,True,True,False,True
+G01003,587,ERP,Creator,3,False,False,False,False,True
+G01004,170,Payroll,Admin,18,False,False,True,False,True
+G01005,606,Procurement,Approver,98,False,True,False,True,True
+G01006,567,Payroll,Approver,13,False,True,False,False,False
+G01007,376,Payroll,Viewer,20,False,True,False,False,False
+G01008,503,Cloud IAM,Approver,23,False,True,False,False,False
+G01009,386,Payroll,Approver,0,False,True,False,False,False
+G01010,247,CRM,Admin,57,False,False,False,False,True
+G01011,539,Payroll,Viewer,2,False,True,False,False,False
+G01012,235,Payroll,Viewer,13,False,True,False,False,False
+G01013,272,Procurement,Admin,10,False,True,True,False,True
+G01014,385,Payroll,Admin,37,False,True,True,False,True
+G01015,560,ERP,Creator,19,False,True,False,False,False
+G01016,311,Cloud IAM,Approver,53,False,False,False,False,True
+G01017,371,Procurement,Creator,65,False,True,False,False,False
+G01018,122,ERP,Creator,6,False,True,False,False,False
+G01019,163,Cloud IAM,Superuser,9,False,True,False,False,False
+G01020,130,CRM,Approver,41,False,True,False,False,False
+G01021,139,Cloud IAM,Viewer,70,False,True,False,False,False
+G01022,577,ERP,Admin,137,False,True,True,True,True
+G01023,563,Procurement,Superuser,10,False,True,True,False,True
+G01024,552,CRM,Superuser,81,False,True,False,False,False
+G01025,130,Procurement,Viewer,6,False,False,False,False,True
+G01026,142,Treasury,Creator,22,True,True,False,False,True
+G01027,254,Procurement,Approver,72,False,True,False,False,False
+G01028,410,CRM,Viewer,11,False,True,False,False,False
+G01029,283,ERP,Viewer,7,False,False,False,False,True
+G01030,368,Procurement,Approver,1,False,True,False,False,False
+G01031,195,Cloud IAM,Creator,41,False,True,False,False,False
+G01032,501,Payroll,Creator,37,False,True,False,False,False
+G01033,272,CRM,Viewer,165,True,True,False,True,True
+G01034,136,Treasury,Viewer,29,False,True,False,False,False
+G01035,508,CRM,Viewer,8,False,True,False,False,False
+G01036,596,Procurement,Viewer,20,False,True,False,False,False
+G01037,108,Procurement,Approver,2,False,True,False,False,False
+G01038,340,Payroll,Creator,48,False,True,False,False,False
+G01039,554,Procurement,Admin,57,False,True,True,False,True
+G01040,488,Treasury,Viewer,11,False,True,False,False,False
+G01041,571,Cloud IAM,Creator,13,False,True,False,False,False
+G01042,328,Cloud IAM,Creator,3,False,True,False,False,False
+G01043,304,Treasury,Approver,3,False,True,False,False,False
+G01044,490,Treasury,Approver,24,False,True,False,False,False
+G01045,184,Treasury,Creator,33,False,True,False,False,False
+G01046,231,Procurement,Approver,0,False,True,False,False,False
+G01047,430,Treasury,Admin,48,False,False,True,False,True
+G01048,467,Payroll,Viewer,15,False,False,False,False,True
+G01049,165,Treasury,Creator,36,False,True,False,False,False
+G01050,379,Payroll,Creator,34,False,True,False,False,False
+G01051,300,Treasury,Creator,69,False,True,False,False,False
+G01052,375,ERP,Viewer,88,False,True,False,False,False
+G01053,627,ERP,Approver,85,False,True,False,False,False
+G01054,142,Cloud IAM,Viewer,17,False,False,False,False,True
+G01055,647,ERP,Superuser,42,False,False,True,False,True
+G01056,347,CRM,Viewer,7,False,True,False,False,False
+G01057,524,Cloud IAM,Creator,27,False,True,False,False,False
+G01058,333,Cloud IAM,Viewer,16,False,True,False,False,False
+G01059,271,Treasury,Creator,17,False,True,False,False,False
+G01060,523,Payroll,Creator,66,False,True,False,False,False
+G01061,478,Procurement,Creator,104,False,False,False,True,True
+G01062,179,Procurement,Approver,18,False,False,False,False,True
+G01063,487,CRM,Admin,74,False,True,False,False,False
+G01064,514,ERP,Creator,25,False,True,False,False,False
+G01065,313,ERP,Approver,13,True,True,False,False,True
+G01066,609,Payroll,Creator,21,False,True,False,False,False
+G01067,452,ERP,Creator,15,False,True,False,False,False
+G01068,283,Procurement,Superuser,6,False,True,True,False,True
+G01069,105,Payroll,Admin,2,False,True,True,False,True
+G01070,471,Payroll,Viewer,1,False,True,False,False,False
+G01071,214,Procurement,Creator,56,False,True,False,False,False
+G01072,516,Cloud IAM,Admin,36,False,True,False,False,False
+G01073,388,Payroll,Approver,18,False,True,False,False,False
+G01074,356,Treasury,Admin,27,False,True,True,False,True
+G01075,190,CRM,Approver,192,False,True,False,True,True
+G01076,491,CRM,Approver,24,False,True,False,False,False
+G01077,191,Procurement,Creator,10,False,True,False,False,False
+G01078,329,Procurement,Creator,53,False,True,False,False,False
+G01079,559,Procurement,Admin,5,False,True,True,False,True
+G01080,606,ERP,Approver,39,False,True,False,False,False
+G01081,644,Payroll,Admin,24,False,True,True,False,True
+G01082,626,CRM,Creator,35,False,True,False,False,False
+G01083,405,ERP,Approver,14,False,True,False,False,False
+G01084,210,Treasury,Creator,21,True,True,False,False,True
+G01085,561,ERP,Approver,62,False,True,False,False,False
+G01086,540,Procurement,Admin,3,False,True,True,False,True
+G01087,644,ERP,Superuser,70,False,True,True,False,True
+G01088,458,ERP,Admin,79,False,False,True,False,True
+G01089,177,Payroll,Approver,21,False,False,False,False,True
+G01090,376,ERP,Approver,55,False,True,False,False,False
+G01091,346,CRM,Superuser,43,False,True,False,False,False
+G01092,563,Treasury,Creator,32,False,True,False,False,False
+G01093,315,Procurement,Creator,61,False,True,False,False,False
+G01094,280,Payroll,Superuser,18,False,True,True,False,True
+G01095,144,CRM,Admin,81,False,True,False,False,False
+G01096,559,CRM,Superuser,109,False,False,False,True,True
+G01097,515,CRM,Approver,42,False,True,False,False,False
+G01098,122,Cloud IAM,Viewer,9,False,True,False,False,False
+G01099,338,Payroll,Creator,2,False,False,False,False,True
+G01100,363,CRM,Creator,22,False,True,False,False,False
+G01101,358,Cloud IAM,Superuser,3,False,True,False,False,False
+G01102,605,Procurement,Approver,20,False,True,False,False,False
+G01103,182,CRM,Superuser,109,False,False,False,True,True
+G01104,268,CRM,Creator,63,False,True,False,False,False
+G01105,199,Procurement,Viewer,3,False,True,False,False,False
+G01106,234,CRM,Superuser,10,False,True,False,False,False
+G01107,598,Procurement,Admin,49,False,True,True,False,True
+G01108,617,ERP,Superuser,137,False,True,True,True,True
+G01109,124,Treasury,Creator,58,False,True,False,False,False
+G01110,447,ERP,Viewer,6,False,True,False,False,False
+G01111,228,ERP,Approver,22,False,True,False,False,False
+G01112,205,Treasury,Creator,70,False,True,False,False,False
+G01113,260,Payroll,Viewer,37,False,True,False,False,False
+G01114,206,Treasury,Creator,20,False,True,False,False,False
+G01115,369,Treasury,Approver,269,False,True,False,True,True
+G01116,647,CRM,Approver,56,False,True,False,False,False
+G01117,422,Procurement,Viewer,28,False,True,False,False,False
+G01118,497,Procurement,Admin,50,False,True,True,False,True
+G01119,371,Treasury,Viewer,11,False,True,False,False,False
+G01120,107,Payroll,Superuser,82,False,True,True,False,True
+G01121,146,Cloud IAM,Admin,32,False,True,False,False,False
+G01122,247,ERP,Approver,52,False,True,False,False,False
+G01123,234,CRM,Viewer,235,False,True,False,True,True
+G01124,562,Treasury,Admin,31,True,False,True,False,True
+G01125,563,Payroll,Creator,28,False,True,False,False,False
+G01126,569,CRM,Viewer,34,False,True,False,False,False
+G01127,450,Payroll,Creator,19,False,True,False,False,False
+G01128,405,Payroll,Creator,38,False,True,False,False,False
+G01129,457,CRM,Viewer,3,False,True,False,False,False
+G01130,323,Payroll,Creator,87,False,True,False,False,False
+G01131,468,Cloud IAM,Approver,201,False,True,False,True,True
+G01132,536,ERP,Creator,30,False,True,False,False,False
+G01133,519,Treasury,Viewer,0,False,True,False,False,False
+G01134,437,Cloud IAM,Viewer,15,False,True,False,False,False
+G01135,131,Payroll,Creator,0,False,True,False,False,False
+G01136,498,Cloud IAM,Approver,7,False,False,False,False,True
+G01137,301,Cloud IAM,Admin,106,False,True,False,True,True
+G01138,509,Procurement,Approver,22,True,True,False,False,True
+G01139,396,Payroll,Admin,30,False,True,True,False,True
+G01140,584,Cloud IAM,Superuser,36,False,True,False,False,False
+G01141,286,Procurement,Approver,10,False,True,False,False,False
+G01142,612,Cloud IAM,Viewer,85,False,False,False,False,True
+G01143,564,Payroll,Approver,44,False,True,False,False,False
+G01144,282,Cloud IAM,Approver,46,False,True,False,False,False
+G01145,365,ERP,Creator,33,False,True,False,False,False
+G01146,392,CRM,Approver,55,False,False,False,False,True
+G01147,522,Treasury,Viewer,24,True,True,False,False,True
+G01148,479,CRM,Superuser,67,False,True,False,False,False
+G01149,568,CRM,Viewer,37,False,True,False,False,False
+G01150,303,ERP,Approver,2,False,True,False,False,False
+G01151,377,CRM,Viewer,4,False,True,False,False,False
+G01152,336,Procurement,Approver,21,False,True,False,False,False
+G01153,600,Treasury,Viewer,1,False,True,False,False,False
+G01154,267,Payroll,Creator,3,False,False,False,False,True
+G01155,422,Procurement,Approver,20,False,True,False,False,False
+G01156,166,ERP,Approver,15,False,True,False,False,False
+G01157,567,Treasury,Admin,46,False,True,True,False,True
+G01158,311,CRM,Approver,13,False,True,False,False,False
+G01159,287,Treasury,Viewer,13,False,True,False,False,False
+G01160,420,Procurement,Viewer,20,True,True,False,False,True
+G01161,374,Treasury,Superuser,1,False,False,True,False,True
+G01162,566,Procurement,Admin,45,True,True,True,False,True
+G01163,392,ERP,Creator,59,False,True,False,False,False
+G01164,384,Cloud IAM,Approver,158,False,True,False,True,True
+G01165,157,CRM,Creator,67,False,True,False,False,False
+G01166,112,Payroll,Approver,16,False,False,False,False,True
+G01167,319,Payroll,Approver,66,False,True,False,False,False
+G01168,649,Cloud IAM,Creator,226,False,True,False,True,True
+G01169,604,CRM,Approver,10,False,True,False,False,False
+G01170,445,CRM,Creator,142,False,False,False,True,True
+G01171,446,ERP,Viewer,19,False,True,False,False,False
+G01172,315,CRM,Approver,2,False,True,False,False,False
+G01173,197,Procurement,Superuser,3,False,True,True,False,True
+G01174,104,ERP,Creator,9,False,True,False,False,False
+G01175,286,Treasury,Viewer,49,False,True,False,False,False
+G01176,274,Treasury,Viewer,56,False,False,False,False,True
+G01177,205,Procurement,Viewer,52,False,True,False,False,False
+G01178,242,Payroll,Viewer,22,True,True,False,False,True
+G01179,113,Treasury,Viewer,36,False,True,False,False,False
+G01180,434,Cloud IAM,Creator,54,False,True,False,False,False
+G01181,610,ERP,Approver,34,False,True,False,False,False
+G01182,479,Cloud IAM,Admin,26,False,False,False,False,True
+G01183,346,Cloud IAM,Creator,12,False,True,False,False,False
+G01184,331,Cloud IAM,Admin,21,False,True,False,False,False
+G01185,269,CRM,Approver,65,True,True,False,False,True
+G01186,178,Cloud IAM,Admin,35,False,True,False,False,False
+G01187,429,Cloud IAM,Creator,9,False,True,False,False,False
+G01188,411,Procurement,Approver,11,False,False,False,False,True
+G01189,104,Treasury,Creator,70,False,True,False,False,False
+G01190,328,Treasury,Viewer,106,False,True,False,True,True
+G01191,252,CRM,Viewer,16,False,False,False,False,True
+G01192,193,Payroll,Approver,22,False,True,False,False,False
+G01193,486,Procurement,Creator,0,False,True,False,False,False
+G01194,389,Cloud IAM,Creator,5,False,False,False,False,True
+G01195,448,CRM,Creator,54,False,False,False,False,True
+G01196,492,Payroll,Viewer,180,False,True,False,True,True
+G01197,639,Treasury,Approver,41,False,True,False,False,False
+G01198,541,Treasury,Superuser,36,False,False,True,False,True
+G01199,441,CRM,Admin,67,False,True,False,False,False
+G01200,583,Cloud IAM,Viewer,15,False,True,False,False,False
+G01201,362,Cloud IAM,Creator,35,False,True,False,False,False
+G01202,641,Procurement,Approver,22,False,True,False,False,False
+G01203,518,Procurement,Viewer,21,False,True,False,False,False
+G01204,457,Cloud IAM,Admin,9,False,True,False,False,False
+G01205,596,Treasury,Viewer,26,False,True,False,False,False
+G01206,383,CRM,Creator,32,False,True,False,False,False
+G01207,496,Treasury,Admin,86,False,True,True,False,True
+G01208,256,CRM,Admin,137,False,True,False,True,True
+G01209,629,Cloud IAM,Viewer,4,False,True,False,False,False
+G01210,442,Treasury,Approver,5,False,True,False,False,False
+G01211,530,CRM,Viewer,79,False,True,False,False,False
+G01212,353,ERP,Viewer,37,False,True,False,False,False
+G01213,576,Cloud IAM,Viewer,63,False,True,False,False,False
+G01214,140,Treasury,Approver,4,False,True,False,False,False
+G01215,162,Treasury,Viewer,7,False,True,False,False,False
+G01216,378,CRM,Superuser,36,True,True,False,False,True
+G01217,502,Payroll,Admin,25,False,True,True,False,True
+G01218,545,CRM,Approver,27,False,True,False,False,False
+G01219,342,Cloud IAM,Approver,101,False,True,False,True,True
+G01220,457,Treasury,Creator,61,False,True,False,False,False
+G01221,404,ERP,Viewer,21,False,True,False,False,False
+G01222,628,Treasury,Creator,101,False,True,False,True,True
+G01223,459,Payroll,Creator,26,False,True,False,False,False
+G01224,329,Treasury,Approver,61,False,False,False,False,True
+G01225,633,CRM,Approver,59,False,True,False,False,False
+G01226,158,ERP,Approver,19,False,True,False,False,False
+G01227,641,Cloud IAM,Viewer,48,False,True,False,False,False
+G01228,184,Payroll,Creator,111,False,True,False,True,True
+G01229,258,Procurement,Creator,100,False,False,False,True,True
+G01230,551,Cloud IAM,Viewer,41,False,True,False,False,False
+G01231,503,Payroll,Admin,12,False,False,True,False,True
+G01232,633,CRM,Approver,14,False,True,False,False,False
+G01233,512,ERP,Approver,69,False,True,False,False,False
+G01234,450,ERP,Superuser,33,False,True,True,False,True
+G01235,290,Procurement,Viewer,34,False,False,False,False,True
+G01236,102,Cloud IAM,Creator,2,False,True,False,False,False
+G01237,168,ERP,Admin,13,False,True,True,False,True
+G01238,263,Payroll,Approver,50,False,True,False,False,False
+G01239,122,Payroll,Viewer,12,False,True,False,False,False
+G01240,379,Treasury,Creator,7,False,True,False,False,False
+G01241,527,Payroll,Superuser,17,False,True,True,False,True
+G01242,629,Payroll,Viewer,52,False,True,False,False,False
+G01243,369,CRM,Creator,53,False,True,False,False,False
+G01244,581,Payroll,Viewer,35,False,True,False,False,False
+G01245,642,Procurement,Superuser,28,False,True,True,False,True
+G01246,572,Cloud IAM,Creator,92,False,False,False,True,True
+G01247,355,Cloud IAM,Viewer,83,False,False,False,False,True
+G01248,278,Payroll,Viewer,24,False,True,False,False,False
+G01249,637,Cloud IAM,Approver,97,False,True,False,True,True
+G01250,233,Procurement,Viewer,107,False,True,False,True,True
+G01251,326,Payroll,Admin,48,False,False,True,False,True
+G01252,140,Cloud IAM,Viewer,23,False,True,False,False,False
+G01253,536,Treasury,Viewer,34,False,True,False,False,False
+G01254,457,Cloud IAM,Creator,13,False,False,False,False,True
+G01255,146,Treasury,Creator,81,False,True,False,False,False
+G01256,222,Cloud IAM,Creator,28,False,True,False,False,False
+G01257,405,ERP,Approver,66,False,True,False,False,False
+G01258,397,Treasury,Approver,66,False,True,False,False,False
+G01259,541,Payroll,Approver,2,False,True,False,False,False
+G01260,246,Payroll,Creator,89,False,False,False,False,True
+G01261,608,Payroll,Creator,8,False,True,False,False,False
+G01262,344,Treasury,Approver,14,False,True,False,False,False
+G01263,552,ERP,Viewer,36,False,True,False,False,False
+G01264,231,Cloud IAM,Creator,38,True,True,False,False,True
+G01265,120,CRM,Creator,21,False,True,False,False,False
+G01266,130,Cloud IAM,Creator,21,False,True,False,False,False
+G01267,304,Cloud IAM,Approver,62,False,True,False,False,False
+G01268,624,ERP,Viewer,33,False,True,False,False,False
+G01269,126,ERP,Creator,54,False,True,False,False,False
+G01270,302,Treasury,Admin,94,False,True,True,True,True
+G01271,160,Treasury,Superuser,27,False,False,True,False,True
+G01272,612,Payroll,Viewer,29,False,True,False,False,False
+G01273,471,Cloud IAM,Viewer,21,False,True,False,False,False
+G01274,519,CRM,Viewer,15,True,True,False,False,True
+G01275,492,Cloud IAM,Viewer,83,False,False,False,False,True
+G01276,461,ERP,Approver,6,False,True,False,False,False
+G01277,525,Cloud IAM,Creator,56,False,True,False,False,False
+G01278,104,Payroll,Creator,24,False,True,False,False,False
+G01279,576,Treasury,Approver,26,False,True,False,False,False
+G01280,506,Treasury,Approver,121,False,True,False,True,True
+G01281,506,Cloud IAM,Admin,19,True,False,False,False,True
+G01282,316,Payroll,Viewer,23,False,True,False,False,False
+G01283,540,Payroll,Viewer,12,False,True,False,False,False
+G01284,310,Treasury,Viewer,25,False,True,False,False,False
+G01285,126,Treasury,Approver,10,False,True,False,False,False
+G01286,599,Payroll,Approver,38,False,True,False,False,False
+G01287,228,Payroll,Creator,19,False,True,False,False,False
+G01288,156,Payroll,Creator,26,True,True,False,False,True
+G01289,442,Treasury,Viewer,111,False,True,False,True,True
+G01290,228,Treasury,Viewer,197,False,True,False,True,True
+G01291,571,Treasury,Viewer,8,False,True,False,False,False
+G01292,344,Cloud IAM,Viewer,92,False,True,False,True,True
+G01293,102,Payroll,Superuser,1,False,True,True,False,True
+G01294,623,Procurement,Creator,35,False,True,False,False,False
+G01295,383,Cloud IAM,Admin,138,False,True,False,True,True
+G01296,244,Payroll,Admin,38,False,True,True,False,True
+G01297,472,Payroll,Creator,116,False,False,False,True,True
+G01298,391,Payroll,Approver,58,False,True,False,False,False
+G01299,116,Payroll,Approver,28,False,True,False,False,False
+G01300,517,Treasury,Superuser,40,False,False,True,False,True
+G01301,320,ERP,Approver,38,False,True,False,False,False
+G01302,484,ERP,Superuser,60,False,True,True,False,True
+G01303,592,Treasury,Viewer,24,False,True,False,False,False
+G01304,435,Cloud IAM,Viewer,27,False,False,False,False,True
+G01305,469,Payroll,Viewer,182,False,True,False,True,True
+G01306,240,Procurement,Approver,13,False,True,False,False,False
+G01307,230,Treasury,Viewer,16,False,True,False,False,False
+G01308,328,Procurement,Approver,24,False,True,False,False,False
+G01309,569,Payroll,Superuser,27,False,False,True,False,True
+G01310,388,CRM,Approver,11,False,True,False,False,False
+G01311,291,Cloud IAM,Approver,13,False,True,False,False,False
+G01312,528,ERP,Viewer,2,False,False,False,False,True
+G01313,569,Procurement,Viewer,12,False,True,False,False,False
+G01314,596,Treasury,Creator,49,False,True,False,False,False
+G01315,264,Treasury,Viewer,26,False,True,False,False,False
+G01316,490,CRM,Approver,7,False,True,False,False,False
+G01317,424,CRM,Viewer,0,False,True,False,False,False
+G01318,346,ERP,Approver,16,False,True,False,False,False
+G01319,318,Procurement,Approver,5,False,True,False,False,False
+G01320,163,CRM,Approver,0,False,True,False,False,False
+G01321,251,Procurement,Approver,60,False,True,False,False,False
+G01322,402,Treasury,Approver,54,False,True,False,False,False
+G01323,587,CRM,Creator,11,False,True,False,False,False
+G01324,576,Treasury,Approver,8,False,True,False,False,False
+G01325,203,Procurement,Approver,47,False,True,False,False,False
+G01326,473,Cloud IAM,Creator,24,False,True,False,False,False
+G01327,146,Procurement,Approver,24,False,True,False,False,False
+G01328,471,CRM,Viewer,23,False,True,False,False,False
+G01329,288,Cloud IAM,Superuser,53,False,True,False,False,False
+G01330,347,Treasury,Creator,151,False,False,False,True,True
+G01331,494,Treasury,Viewer,32,False,True,False,False,False
+G01332,333,Cloud IAM,Admin,153,False,True,False,True,True
+G01333,544,ERP,Admin,8,False,True,True,False,True
+G01334,393,Cloud IAM,Viewer,40,False,True,False,False,False
+G01335,649,ERP,Viewer,3,False,True,False,False,False
+G01336,451,CRM,Viewer,39,False,True,False,False,False
+G01337,262,Treasury,Admin,62,False,True,True,False,True
+G01338,526,Treasury,Viewer,9,False,True,False,False,False
+G01339,324,Treasury,Creator,12,False,True,False,False,False
+G01340,393,Treasury,Approver,55,False,True,False,False,False
+G01341,175,Treasury,Approver,16,False,False,False,False,True
+G01342,165,Treasury,Superuser,0,False,True,True,False,True
+G01343,416,CRM,Admin,55,False,True,False,False,False
+G01344,202,Cloud IAM,Viewer,52,False,True,False,False,False
+G01345,648,CRM,Viewer,12,False,True,False,False,False
+G01346,570,CRM,Viewer,120,False,True,False,True,True
+G01347,485,Procurement,Viewer,14,False,True,False,False,False
+G01348,504,Procurement,Viewer,5,False,True,False,False,False
+G01349,427,ERP,Approver,22,False,True,False,False,False
+G01350,133,Cloud IAM,Admin,1,False,True,False,False,False
+G01351,315,Payroll,Creator,26,False,True,False,False,False
+G01352,372,Payroll,Creator,42,False,True,False,False,False
+G01353,603,Cloud IAM,Approver,144,False,True,False,True,True
+G01354,220,ERP,Approver,113,False,True,False,True,True
+G01355,373,Procurement,Approver,37,False,True,False,False,False
+G01356,289,Cloud IAM,Admin,2,False,True,False,False,False
+G01357,173,Procurement,Admin,34,False,True,True,False,True
+G01358,156,Cloud IAM,Viewer,53,False,False,False,False,True
+G01359,300,Procurement,Approver,84,False,True,False,False,False
+G01360,145,ERP,Superuser,110,False,True,True,True,True
+G01361,136,Procurement,Superuser,24,True,True,True,False,True
+G01362,292,ERP,Approver,3,False,True,False,False,False
+G01363,211,Payroll,Viewer,81,False,True,False,False,False
+G01364,405,ERP,Creator,8,True,True,False,False,True
+G01365,109,Treasury,Viewer,46,False,False,False,False,True
+G01366,265,Cloud IAM,Admin,12,False,True,False,False,False
+G01367,349,Payroll,Approver,12,False,False,False,False,True
+G01368,629,Cloud IAM,Admin,107,False,True,False,True,True
+G01369,448,CRM,Creator,37,False,True,False,False,False
+G01370,584,CRM,Superuser,83,False,True,False,False,False
+G01371,288,Procurement,Viewer,18,False,True,False,False,False
+G01372,347,Treasury,Viewer,29,False,True,False,False,False
+G01373,331,Treasury,Superuser,35,False,True,True,False,True
+G01374,588,Procurement,Viewer,79,False,True,False,False,False
+G01375,627,CRM,Admin,27,False,True,False,False,False
+G01376,629,CRM,Viewer,35,False,True,False,False,False
+G01377,513,Payroll,Creator,34,False,True,False,False,False
+G01378,376,Payroll,Admin,40,False,True,True,False,True
+G01379,397,Payroll,Creator,4,False,False,False,False,True
+G01380,639,Payroll,Superuser,19,False,True,True,False,True
+G01381,256,Payroll,Approver,1,False,True,False,False,False
+G01382,290,Cloud IAM,Creator,1,False,True,False,False,False
+G01383,593,ERP,Approver,146,False,True,False,True,True
+G01384,312,CRM,Admin,3,False,True,False,False,False
+G01385,229,Procurement,Admin,45,False,True,True,False,True
+G01386,408,Cloud IAM,Viewer,19,False,True,False,False,False
+G01387,278,Treasury,Viewer,10,False,True,False,False,False
+G01388,589,ERP,Approver,67,False,True,False,False,False
+G01389,599,Procurement,Approver,8,False,False,False,False,True
+G01390,268,ERP,Approver,85,False,False,False,False,True
+G01391,391,Cloud IAM,Admin,19,False,True,False,False,False
+G01392,641,Cloud IAM,Creator,2,False,True,False,False,False
+G01393,508,Payroll,Viewer,16,False,True,False,False,False
+G01394,218,Cloud IAM,Viewer,43,False,True,False,False,False
+G01395,424,Payroll,Creator,18,False,True,False,False,False
+G01396,440,Payroll,Creator,8,False,True,False,False,False
+G01397,459,Cloud IAM,Admin,17,False,True,False,False,False
+G01398,113,Procurement,Approver,7,False,True,False,False,False
+G01399,264,Payroll,Superuser,85,False,True,True,False,True
+G01400,570,Procurement,Viewer,29,False,False,False,False,True
+G01401,232,Procurement,Superuser,36,False,False,True,False,True
+G01402,264,Cloud IAM,Viewer,127,False,True,False,True,True
+G01403,277,ERP,Viewer,10,False,True,False,False,False
+G01404,197,Payroll,Superuser,7,False,True,True,False,True
+G01405,185,Cloud IAM,Creator,10,False,True,False,False,False
+G01406,290,Procurement,Admin,114,False,True,True,True,True
+G01407,580,Cloud IAM,Admin,67,False,False,False,False,True
+G01408,100,Treasury,Admin,144,False,True,True,True,True
+G01409,255,Payroll,Admin,4,False,True,True,False,True
+G01410,133,Procurement,Creator,12,False,False,False,False,True
+G01411,408,Payroll,Viewer,7,False,True,False,False,False
+G01412,237,Treasury,Viewer,55,False,True,False,False,False
+G01413,535,Procurement,Creator,9,False,True,False,False,False
+G01414,421,CRM,Approver,103,True,True,False,True,True
+G01415,531,Payroll,Viewer,17,False,True,False,False,False
+G01416,449,ERP,Creator,91,False,True,False,True,True
+G01417,341,Treasury,Admin,18,False,True,True,False,True
+G01418,573,Procurement,Approver,5,False,True,False,False,False
+G01419,361,Treasury,Approver,49,False,True,False,False,False
+G01420,622,Cloud IAM,Approver,16,False,True,False,False,False
+G01421,647,Payroll,Viewer,5,False,False,False,False,True
+G01422,423,Cloud IAM,Viewer,14,False,True,False,False,False
+G01423,471,Cloud IAM,Viewer,18,False,True,False,False,False
+G01424,240,CRM,Approver,235,False,True,False,True,True
+G01425,548,Cloud IAM,Viewer,44,False,True,False,False,False
+G01426,469,CRM,Viewer,6,False,True,False,False,False
+G01427,596,Treasury,Approver,14,False,True,False,False,False
+G01428,246,Cloud IAM,Viewer,32,False,True,False,False,False
+G01429,533,Procurement,Creator,12,False,True,False,False,False
+G01430,358,Procurement,Creator,17,False,True,False,False,False
+G01431,201,Payroll,Admin,8,False,True,True,False,True
+G01432,194,Cloud IAM,Creator,3,False,True,False,False,False
+G01433,409,ERP,Admin,93,False,True,True,True,True
+G01434,275,CRM,Approver,16,False,True,False,False,False
+G01435,156,CRM,Approver,33,True,True,False,False,True
+G01436,334,Treasury,Superuser,13,False,True,True,False,True
+G01437,459,Procurement,Approver,108,False,True,False,True,True
+G01438,275,Procurement,Creator,28,False,True,False,False,False
+G01439,625,ERP,Approver,4,False,True,False,False,False
+G01440,528,Payroll,Viewer,30,False,True,False,False,False
+G01441,382,Payroll,Creator,38,False,True,False,False,False
+G01442,614,Procurement,Viewer,3,False,True,False,False,False
+G01443,338,CRM,Approver,69,False,True,False,False,False
+G01444,176,Cloud IAM,Admin,29,False,True,False,False,False
+G01445,119,Cloud IAM,Creator,7,False,True,False,False,False
+G01446,615,Cloud IAM,Creator,113,False,True,False,True,True
+G01447,627,ERP,Viewer,58,False,True,False,False,False
+G01448,506,ERP,Viewer,41,False,True,False,False,False
+G01449,156,Treasury,Creator,1,False,True,False,False,False
+G01450,261,Treasury,Superuser,136,False,True,True,True,True
+G01451,122,Cloud IAM,Creator,21,False,True,False,False,False
+G01452,128,ERP,Approver,18,False,True,False,False,False
+G01453,235,Treasury,Creator,2,False,True,False,False,False
+G01454,414,Payroll,Admin,13,False,True,True,False,True
+G01455,136,Payroll,Viewer,81,False,True,False,False,False
+G01456,641,Payroll,Admin,80,False,True,True,False,True
+G01457,350,Payroll,Approver,4,False,True,False,False,False
+G01458,245,CRM,Creator,22,False,True,False,False,False
+G01459,383,Treasury,Admin,54,False,True,True,False,True
+G01460,534,Treasury,Admin,29,False,True,True,False,True
+G01461,271,Treasury,Viewer,11,False,True,False,False,False
+G01462,126,Cloud IAM,Admin,42,False,True,False,False,False
+G01463,128,Procurement,Creator,29,False,False,False,False,True
+G01464,568,CRM,Approver,31,False,False,False,False,True
+G01465,161,CRM,Approver,7,False,True,False,False,False
+G01466,449,Cloud IAM,Approver,23,False,True,False,False,False
+G01467,311,Cloud IAM,Viewer,61,False,True,False,False,False
+G01468,527,ERP,Superuser,29,False,True,True,False,True
+G01469,133,Procurement,Approver,41,False,True,False,False,False
+G01470,593,ERP,Superuser,19,False,True,True,False,True
+G01471,484,Treasury,Creator,70,False,True,False,False,False
+G01472,347,CRM,Viewer,5,False,True,False,False,False
+G01473,213,Treasury,Viewer,52,False,True,False,False,False
+G01474,637,Payroll,Viewer,8,False,True,False,False,False
+G01475,266,Procurement,Viewer,12,False,True,False,False,False
+G01476,369,ERP,Creator,96,False,True,False,True,True
+G01477,316,Payroll,Creator,23,False,True,False,False,False
+G01478,226,Procurement,Approver,25,False,True,False,False,False
+G01479,329,Cloud IAM,Admin,45,False,True,False,False,False
+G01480,183,ERP,Viewer,52,False,True,False,False,False
+G01481,100,Cloud IAM,Admin,44,False,True,False,False,False
+G01482,259,Procurement,Approver,35,False,True,False,False,False
+G01483,161,ERP,Admin,0,False,True,True,False,True
+G01484,328,Treasury,Approver,7,False,True,False,False,False
+G01485,574,Treasury,Viewer,14,False,True,False,False,False
+G01486,189,ERP,Viewer,81,False,True,False,False,False
+G01487,100,Payroll,Creator,114,False,True,False,True,True
+G01488,161,Payroll,Admin,29,False,True,True,False,True
+G01489,379,Payroll,Creator,20,False,True,False,False,False
+G01490,251,Treasury,Creator,144,False,True,False,True,True
+G01491,369,Treasury,Viewer,31,False,True,False,False,False
+G01492,116,Payroll,Creator,55,False,True,False,False,False
+G01493,283,Payroll,Creator,37,False,True,False,False,False
+G01494,325,Payroll,Creator,20,False,True,False,False,False
+G01495,337,Cloud IAM,Superuser,25,False,True,False,False,False
+G01496,403,Payroll,Viewer,46,False,True,False,False,False
+G01497,529,Procurement,Creator,105,False,True,False,True,True
+G01498,356,CRM,Creator,25,False,True,False,False,False
+G01499,562,Cloud IAM,Admin,23,False,True,False,False,False
+G01500,391,CRM,Superuser,2,False,True,False,False,False
+G01501,243,Payroll,Approver,5,False,True,False,False,False
+G01502,225,CRM,Approver,0,False,True,False,False,False
+G01503,277,Payroll,Superuser,6,False,True,True,False,True
+G01504,428,ERP,Viewer,66,False,True,False,False,False
+G01505,233,Payroll,Admin,58,False,False,True,False,True
+G01506,602,Payroll,Admin,67,False,True,True,False,True
+G01507,363,ERP,Admin,1,False,True,True,False,True
+G01508,574,ERP,Creator,49,False,True,False,False,False
+G01509,475,Procurement,Admin,14,False,False,True,False,True
+G01510,283,CRM,Superuser,28,False,True,False,False,False
+G01511,225,Treasury,Superuser,96,False,True,True,True,True
+G01512,509,Procurement,Creator,36,False,True,False,False,False
+G01513,281,Payroll,Creator,5,True,True,False,False,True
+G01514,235,Treasury,Approver,22,False,True,False,False,False
+G01515,611,Procurement,Admin,139,False,True,True,True,True
+G01516,365,CRM,Viewer,102,False,False,False,True,True
+G01517,126,Treasury,Admin,69,False,True,True,False,True
+G01518,372,Payroll,Admin,6,False,True,True,False,True
+G01519,353,ERP,Approver,7,False,True,False,False,False
+G01520,575,ERP,Admin,4,False,False,True,False,True
+G01521,491,ERP,Creator,6,False,True,False,False,False
+G01522,205,Cloud IAM,Viewer,0,False,True,False,False,False
+G01523,182,CRM,Viewer,82,False,True,False,False,False
+G01524,431,Treasury,Creator,53,False,True,False,False,False
+G01525,126,Cloud IAM,Viewer,69,False,True,False,False,False
+G01526,275,ERP,Creator,30,True,True,False,False,True
+G01527,176,Payroll,Viewer,0,False,True,False,False,False
+G01528,111,Treasury,Creator,27,False,False,False,False,True
+G01529,605,Procurement,Approver,2,False,True,False,False,False
+G01530,149,CRM,Superuser,86,False,True,False,False,False
+G01531,105,Procurement,Approver,1,False,True,False,False,False
+G01532,613,Payroll,Admin,16,False,True,True,False,True
+G01533,203,Procurement,Approver,81,False,True,False,False,False
+G01534,549,ERP,Creator,68,False,True,False,False,False
+G01535,117,Payroll,Creator,77,False,True,False,False,False
+G01536,184,CRM,Creator,44,False,True,False,False,False
+G01537,160,ERP,Viewer,9,False,True,False,False,False
+G01538,488,Procurement,Approver,68,False,True,False,False,False
+G01539,441,Procurement,Creator,88,False,True,False,False,False
+G01540,361,CRM,Creator,89,False,True,False,False,False
+G01541,232,Payroll,Viewer,72,False,True,False,False,False
+G01542,148,ERP,Approver,48,False,True,False,False,False
+G01543,413,CRM,Admin,102,False,True,False,True,True
+G01544,226,CRM,Creator,71,False,True,False,False,False
+G01545,424,Cloud IAM,Viewer,3,False,True,False,False,False
+G01546,478,CRM,Viewer,15,True,False,False,False,True
+G01547,567,ERP,Creator,19,False,False,False,False,True
+G01548,371,ERP,Viewer,89,False,True,False,False,False
+G01549,102,Cloud IAM,Creator,36,False,False,False,False,True
+G01550,254,ERP,Admin,2,True,True,True,False,True
+G01551,569,Procurement,Admin,4,False,False,True,False,True
+G01552,393,ERP,Admin,16,False,False,True,False,True
+G01553,440,Cloud IAM,Approver,11,False,True,False,False,False
+G01554,351,Procurement,Creator,7,False,False,False,False,True
+G01555,189,Treasury,Creator,14,True,True,False,False,True
+G01556,593,ERP,Creator,48,True,True,False,False,True
+G01557,525,Procurement,Creator,55,False,False,False,False,True
+G01558,647,Payroll,Viewer,116,False,True,False,True,True
+G01559,570,CRM,Viewer,36,False,True,False,False,False
+G01560,260,Procurement,Approver,17,False,True,False,False,False
+G01561,239,Cloud IAM,Creator,23,False,True,False,False,False
+G01562,236,ERP,Creator,1,False,False,False,False,True
+G01563,605,Cloud IAM,Creator,17,False,False,False,False,True
+G01564,406,ERP,Approver,9,False,True,False,False,False
+G01565,349,Cloud IAM,Approver,5,False,False,False,False,True
+G01566,632,CRM,Viewer,21,False,True,False,False,False
+G01567,431,Payroll,Viewer,6,False,False,False,False,True
+G01568,600,Treasury,Approver,3,True,True,False,False,True
+G01569,641,ERP,Creator,42,False,True,False,False,False
+G01570,143,Procurement,Viewer,64,False,True,False,False,False
+G01571,298,Payroll,Admin,26,False,True,True,False,True
+G01572,503,Payroll,Viewer,0,False,True,False,False,False
+G01573,547,CRM,Approver,20,False,True,False,False,False
+G01574,181,Cloud IAM,Creator,2,False,True,False,False,False
+G01575,275,CRM,Creator,48,False,True,False,False,False
+G01576,401,CRM,Admin,88,False,True,False,False,False
+G01577,539,CRM,Viewer,37,False,True,False,False,False
+G01578,162,Procurement,Creator,11,False,True,False,False,False
+G01579,430,Treasury,Superuser,115,False,True,True,True,True
+G01580,263,Cloud IAM,Approver,47,False,True,False,False,False
+G01581,218,Cloud IAM,Viewer,3,False,True,False,False,False
+G01582,383,Procurement,Superuser,9,False,True,True,False,True
+G01583,327,Procurement,Creator,57,False,True,False,False,False
+G01584,449,Cloud IAM,Approver,9,False,True,False,False,False
+G01585,274,Payroll,Viewer,30,False,True,False,False,False
+G01586,552,Cloud IAM,Creator,20,False,True,False,False,False
+G01587,142,Cloud IAM,Superuser,15,False,False,False,False,True
+G01588,574,Payroll,Creator,5,False,True,False,False,False
+G01589,116,Cloud IAM,Approver,52,False,True,False,False,False
+G01590,504,Payroll,Approver,42,False,True,False,False,False
+G01591,290,CRM,Viewer,91,False,True,False,True,True
+G01592,310,Cloud IAM,Superuser,12,False,True,False,False,False
+G01593,110,Payroll,Admin,2,False,True,True,False,True
+G01594,486,Treasury,Viewer,102,False,False,False,True,True
+G01595,191,Cloud IAM,Superuser,41,False,False,False,False,True
+G01596,462,Treasury,Admin,0,False,True,True,False,True
+G01597,498,Procurement,Admin,198,False,True,True,True,True
+G01598,564,ERP,Viewer,93,False,True,False,True,True
+G01599,489,Cloud IAM,Viewer,19,True,True,False,False,True
+G01600,265,Cloud IAM,Admin,40,False,True,False,False,False
+G01601,506,Procurement,Viewer,14,False,True,False,False,False
+G01602,554,ERP,Creator,12,False,True,False,False,False
+G01603,274,Procurement,Viewer,24,False,True,False,False,False
+G01604,168,Treasury,Viewer,15,False,True,False,False,False
+G01605,589,Treasury,Viewer,16,False,True,False,False,False
+G01606,181,Treasury,Creator,3,False,True,False,False,False
+G01607,426,CRM,Approver,218,False,True,False,True,True
+G01608,229,CRM,Creator,44,False,True,False,False,False
+G01609,169,Treasury,Admin,5,False,False,True,False,True
+G01610,527,ERP,Viewer,6,False,True,False,False,False
+G01611,179,Procurement,Approver,59,False,True,False,False,False
+G01612,468,Payroll,Creator,376,False,True,False,True,True
+G01613,481,ERP,Admin,30,False,True,True,False,True
+G01614,133,CRM,Approver,9,False,False,False,False,True
+G01615,195,Treasury,Approver,203,False,True,False,True,True
+G01616,536,CRM,Viewer,45,False,True,False,False,False
+G01617,379,Procurement,Viewer,13,False,True,False,False,False
+G01618,166,ERP,Admin,34,False,True,True,False,True
+G01619,645,Payroll,Viewer,31,False,False,False,False,True
+G01620,245,CRM,Viewer,55,False,True,False,False,False
+G01621,102,Cloud IAM,Creator,42,False,True,False,False,False
+G01622,608,CRM,Viewer,122,False,True,False,True,True
+G01623,109,Treasury,Creator,73,False,True,False,False,False
+G01624,404,CRM,Approver,19,False,True,False,False,False
+G01625,646,Procurement,Creator,114,False,True,False,True,True
+G01626,417,Treasury,Admin,14,False,True,True,False,True
+G01627,421,Procurement,Viewer,23,False,True,False,False,False
+G01628,313,Cloud IAM,Superuser,2,False,True,False,False,False
+G01629,169,Payroll,Viewer,59,False,True,False,False,False
+G01630,414,Payroll,Creator,39,False,True,False,False,False
+G01631,593,Cloud IAM,Creator,60,False,True,False,False,False
+G01632,150,Payroll,Superuser,150,False,True,True,True,True
+G01633,584,Treasury,Approver,22,False,True,False,False,False
+G01634,328,Payroll,Admin,63,False,True,True,False,True
+G01635,394,CRM,Creator,48,False,True,False,False,False
+G01636,190,Payroll,Approver,100,False,True,False,True,True
+G01637,441,CRM,Approver,131,True,True,False,True,True
+G01638,200,Procurement,Admin,96,False,True,True,True,True
+G01639,250,Cloud IAM,Creator,29,False,False,False,False,True
+G01640,496,Procurement,Approver,9,False,True,False,False,False
+G01641,127,ERP,Approver,5,False,True,False,False,False
+G01642,345,Treasury,Admin,14,False,False,True,False,True
+G01643,427,Payroll,Creator,23,False,True,False,False,False
+G01644,172,Procurement,Viewer,123,False,True,False,True,True
+G01645,262,Cloud IAM,Approver,20,False,True,False,False,False
+G01646,288,Payroll,Viewer,1,False,True,False,False,False
+G01647,464,CRM,Viewer,19,False,True,False,False,False
+G01648,637,CRM,Approver,21,False,True,False,False,False
+G01649,559,Treasury,Viewer,12,False,True,False,False,False
+G01650,204,Treasury,Viewer,35,False,True,False,False,False
+G01651,109,ERP,Creator,23,False,True,False,False,False
+G01652,128,Treasury,Admin,3,False,True,True,False,True
+G01653,427,Treasury,Admin,29,False,True,True,False,True
+G01654,185,Cloud IAM,Superuser,66,False,True,False,False,False
+G01655,227,Procurement,Viewer,48,False,True,False,False,False
+G01656,566,Cloud IAM,Superuser,3,False,False,False,False,True
+G01657,580,ERP,Viewer,115,False,True,False,True,True
+G01658,561,Procurement,Admin,37,False,True,True,False,True
+G01659,239,Treasury,Viewer,29,True,True,False,False,True
+G01660,440,Treasury,Creator,11,False,True,False,False,False
+G01661,435,Procurement,Viewer,80,False,True,False,False,False
+G01662,201,Procurement,Admin,55,False,True,True,False,True
+G01663,404,ERP,Approver,1,False,True,False,False,False
+G01664,388,Treasury,Viewer,4,False,True,False,False,False
+G01665,317,Cloud IAM,Viewer,2,False,False,False,False,True
+G01666,513,CRM,Creator,35,False,True,False,False,False
+G01667,472,Payroll,Approver,268,False,True,False,True,True
+G01668,392,CRM,Approver,115,False,True,False,True,True
+G01669,499,Procurement,Superuser,39,False,True,True,False,True
+G01670,519,Payroll,Creator,170,False,True,False,True,True
+G01671,411,Cloud IAM,Creator,25,False,False,False,False,True
+G01672,247,Cloud IAM,Creator,15,False,True,False,False,False
+G01673,517,Procurement,Creator,30,False,False,False,False,True
+G01674,494,Payroll,Creator,12,False,True,False,False,False
+G01675,640,Payroll,Creator,15,False,True,False,False,False
+G01676,182,CRM,Viewer,33,False,True,False,False,False
+G01677,330,CRM,Viewer,44,False,False,False,False,True
+G01678,608,Treasury,Superuser,79,False,True,True,False,True
+G01679,383,Cloud IAM,Creator,25,False,True,False,False,False
+G01680,618,Cloud IAM,Creator,59,False,True,False,False,False
+G01681,106,Payroll,Viewer,1,False,True,False,False,False
+G01682,119,Cloud IAM,Viewer,11,False,True,False,False,False
+G01683,537,Payroll,Creator,8,False,True,False,False,False
+G01684,297,Treasury,Viewer,41,False,True,False,False,False
+G01685,386,ERP,Viewer,5,False,True,False,False,False
+G01686,335,Treasury,Viewer,200,False,True,False,True,True
+G01687,324,Procurement,Viewer,36,False,True,False,False,False
+G01688,616,Treasury,Approver,86,False,True,False,False,False
+G01689,151,Cloud IAM,Creator,3,False,True,False,False,False
+G01690,524,ERP,Creator,43,False,True,False,False,False
+G01691,589,CRM,Admin,66,False,False,False,False,True
+G01692,461,Treasury,Viewer,40,False,True,False,False,False
+G01693,317,Cloud IAM,Creator,34,False,True,False,False,False
+G01694,188,Procurement,Approver,58,False,True,False,False,False
+G01695,475,CRM,Viewer,138,False,True,False,True,True
+G01696,357,ERP,Viewer,42,False,True,False,False,False
+G01697,182,Treasury,Viewer,85,False,True,False,False,False
+G01698,297,ERP,Creator,20,False,True,False,False,False
+G01699,628,Treasury,Viewer,25,False,True,False,False,False
+G01700,245,ERP,Creator,42,False,True,False,False,False
+G01701,198,CRM,Creator,8,False,True,False,False,False
+G01702,475,Payroll,Admin,8,False,True,True,False,True
+G01703,209,Payroll,Viewer,311,False,True,False,True,True
+G01704,605,ERP,Viewer,103,False,True,False,True,True
+G01705,572,Procurement,Creator,128,False,True,False,True,True
+G01706,640,Procurement,Creator,89,False,False,False,False,True
+G01707,601,Cloud IAM,Viewer,73,True,True,False,False,True
+G01708,234,ERP,Viewer,109,False,False,False,True,True
+G01709,216,Treasury,Approver,46,False,True,False,False,False
+G01710,288,Procurement,Superuser,18,False,True,True,False,True
+G01711,358,CRM,Viewer,94,False,True,False,True,True
+G01712,583,ERP,Superuser,49,False,True,True,False,True
+G01713,503,ERP,Superuser,11,True,True,True,False,True
+G01714,454,Payroll,Viewer,155,False,True,False,True,True
+G01715,583,Procurement,Viewer,63,False,False,False,False,True
+G01716,455,Payroll,Creator,14,False,True,False,False,False
+G01717,308,Procurement,Approver,33,False,True,False,False,False
+G01718,327,Cloud IAM,Creator,46,False,True,False,False,False
+G01719,384,Procurement,Viewer,28,False,True,False,False,False
+G01720,148,Cloud IAM,Creator,80,False,True,False,False,False
+G01721,507,Payroll,Viewer,41,False,True,False,False,False
+G01722,459,Cloud IAM,Admin,22,False,True,False,False,False
+G01723,502,Payroll,Creator,49,False,True,False,False,False
+G01724,393,Payroll,Creator,98,False,True,False,True,True
+G01725,530,Payroll,Creator,3,False,False,False,False,True
+G01726,622,ERP,Admin,9,False,True,True,False,True
+G01727,413,ERP,Approver,56,False,True,False,False,False
+G01728,344,Payroll,Viewer,74,False,False,False,False,True
+G01729,157,ERP,Creator,21,False,True,False,False,False
+G01730,528,Treasury,Admin,11,False,True,True,False,True
+G01731,597,ERP,Admin,217,False,True,True,True,True
+G01732,484,ERP,Creator,19,False,True,False,False,False
+G01733,576,Procurement,Approver,7,False,False,False,False,True
+G01734,573,ERP,Viewer,48,False,True,False,False,False
+G01735,538,ERP,Viewer,44,False,True,False,False,False
+G01736,376,ERP,Approver,6,False,False,False,False,True
+G01737,154,ERP,Creator,43,False,True,False,False,False
+G01738,101,CRM,Approver,2,False,False,False,False,True
+G01739,212,Cloud IAM,Approver,44,False,True,False,False,False
+G01740,337,Cloud IAM,Viewer,15,True,True,False,False,True
+G01741,508,CRM,Creator,19,False,True,False,False,False
+G01742,350,ERP,Viewer,17,False,True,False,False,False
+G01743,112,Cloud IAM,Approver,34,False,True,False,False,False
+G01744,215,ERP,Approver,66,False,True,False,False,False
+G01745,638,CRM,Creator,39,False,True,False,False,False
+G01746,643,Treasury,Creator,13,False,True,False,False,False
+G01747,307,Procurement,Superuser,7,False,True,True,False,True
+G01748,542,Payroll,Admin,70,False,True,True,False,True
+G01749,495,CRM,Viewer,24,False,True,False,False,False
+G01750,612,Treasury,Viewer,41,False,False,False,False,True
+G01751,588,CRM,Creator,21,False,True,False,False,False
+G01752,445,Procurement,Creator,12,False,False,False,False,True
+G01753,317,Cloud IAM,Creator,8,False,True,False,False,False
+G01754,444,Treasury,Approver,11,False,True,False,False,False
+G01755,275,Treasury,Viewer,2,False,True,False,False,False
+G01756,291,Cloud IAM,Creator,99,False,True,False,True,True
+G01757,434,Treasury,Superuser,7,False,True,True,False,True
+G01758,414,Payroll,Viewer,33,False,True,False,False,False
+G01759,419,Treasury,Creator,18,False,False,False,False,True
+G01760,311,ERP,Viewer,68,False,False,False,False,True
+G01761,325,Payroll,Creator,57,False,True,False,False,False
+G01762,105,Treasury,Viewer,0,False,True,False,False,False
+G01763,430,Cloud IAM,Approver,13,False,True,False,False,False
+G01764,416,Cloud IAM,Superuser,59,True,True,False,False,True
+G01765,614,Payroll,Viewer,30,False,True,False,False,False
+G01766,377,Treasury,Viewer,162,False,True,False,True,True
+G01767,357,ERP,Creator,142,False,True,False,True,True
+G01768,137,Cloud IAM,Viewer,50,False,True,False,False,False
+G01769,208,Payroll,Approver,7,False,False,False,False,True
+G01770,285,Cloud IAM,Viewer,41,False,True,False,False,False
+G01771,307,Procurement,Approver,49,False,False,False,False,True
+G01772,299,Cloud IAM,Approver,71,False,True,False,False,False
+G01773,316,Payroll,Creator,101,False,True,False,True,True
+G01774,522,Procurement,Approver,4,False,False,False,False,True
+G01775,172,Cloud IAM,Creator,167,False,True,False,True,True
+G01776,282,CRM,Viewer,7,False,True,False,False,False
+G01777,189,Procurement,Approver,7,False,True,False,False,False
+G01778,269,Procurement,Viewer,12,False,True,False,False,False
+G01779,476,ERP,Admin,73,False,True,True,False,True
+G01780,125,Procurement,Viewer,12,False,True,False,False,False
+G01781,286,Cloud IAM,Viewer,61,False,True,False,False,False
+G01782,113,Payroll,Creator,71,False,True,False,False,False
+G01783,625,Payroll,Viewer,13,False,True,False,False,False
+G01784,499,Cloud IAM,Viewer,38,False,True,False,False,False
+G01785,233,Payroll,Viewer,24,False,True,False,False,False
+G01786,209,Treasury,Creator,137,False,False,False,True,True
+G01787,154,Cloud IAM,Creator,29,False,True,False,False,False
+G01788,360,CRM,Viewer,0,False,True,False,False,False
+G01789,514,Procurement,Approver,32,False,True,False,False,False
+G01790,421,ERP,Viewer,40,False,False,False,False,True
+G01791,584,Payroll,Approver,19,False,True,False,False,False
+G01792,289,Procurement,Viewer,121,False,True,False,True,True
+G01793,252,CRM,Admin,81,False,False,False,False,True
+G01794,362,Payroll,Admin,22,False,True,True,False,True
+G01795,211,Payroll,Superuser,15,False,False,True,False,True
+G01796,636,Treasury,Viewer,14,False,True,False,False,False
+G01797,202,CRM,Viewer,10,False,True,False,False,False
+G01798,363,Payroll,Superuser,105,False,True,True,True,True
+G01799,387,CRM,Creator,20,False,False,False,False,True

@@ -1,0 +1,9 @@
+{
+  "rows": 5150,
+  "duplicate_invoices": 150,
+  "missing_customer": 121,
+  "revenue_outliers": 478,
+  "negative_margin": 1688,
+  "revenue_at_risk_inr_lakh": 463.76,
+  "quality_score_pct": 95.15
+}

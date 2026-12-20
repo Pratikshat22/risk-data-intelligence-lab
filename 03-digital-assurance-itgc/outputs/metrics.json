@@ -1,0 +1,10 @@
+{
+  "grants": 1800,
+  "failure_rate": 0.3717,
+  "sod_conflicts": 262,
+  "stale_access": 199,
+  "terminated_with_access": 73,
+  "no_mfa": 273,
+  "worst_system": "Procurement",
+  "worst_failure_rate": 0.4389
+}
